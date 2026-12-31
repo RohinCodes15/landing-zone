@@ -35,3 +35,7 @@ export const TEAMS = [
 ] as const;
 
 export type TeamCode = (typeof TEAMS)[number]["code"];
+
+export const teamName = (code: string) => TEAMS.find((team) => team.code === code)?.name ?? code;
+
+export const teamPath = (code: string) => `/teams/${code.toLowerCase()}`;

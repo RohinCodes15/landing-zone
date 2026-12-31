@@ -1,7 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
+import { YardStrip } from "@/components/yard-strip";
+import { signed } from "@/lib/format";
+import { ratingReach } from "@/lib/team-ratings";
 import type { TeamRating } from "@/lib/team-ratings";
+import { teamPath } from "@/lib/teams";
 
 const COLUMNS = [
   { key: "name", label: "Team", firstSort: "ascending" },
@@ -12,12 +17,6 @@ const COLUMNS = [
 type SortKey = (typeof COLUMNS)[number]["key"];
 type Direction = "ascending" | "descending";
 
-const yards = new Intl.NumberFormat("en-US", {
-  minimumFractionDigits: 1,
-  maximumFractionDigits: 1,
-  signDisplay: "exceptZero",
-});
-
 function sortTeams(teams: readonly TeamRating[], key: SortKey, direction: Direction) {
   const sign = direction === "ascending" ? 1 : -1;
   return teams.toSorted((a, b) => {
@@ -26,41 +25,11 @@ function sortTeams(teams: readonly TeamRating[], key: SortKey, direction: Direct
   });
 }
 
-/** A strip of field: the center line is league average, with a hash mark every yard. */
-function YardStrip({ value, reach }: { value: number; reach: number }) {
-  const hashes = Array.from({ length: reach * 2 + 1 }, (_, index) => index - reach);
-  return (
-    <svg
-      viewBox={`${-reach} 0 ${reach * 2} 20`}
-      preserveAspectRatio="none"
-      aria-hidden="true"
-      className="h-5 w-full overflow-visible"
-    >
-      {hashes.map((yard) => (
-        <path
-          key={yard}
-          d={`M${yard} 0V3M${yard} 17V20`}
-          vectorEffect="non-scaling-stroke"
-          className="stroke-current/40"
-        />
-      ))}
-      <rect
-        x={Math.min(value, 0)}
-        y={5}
-        width={Math.abs(value)}
-        height={10}
-        className={value > 0 ? "fill-emerald-600" : "fill-current/50"}
-      />
-      <path d="M0 0V20" vectorEffect="non-scaling-stroke" strokeWidth={2} className="stroke-current" />
-    </svg>
-  );
-}
-
 function RatingCell({ value, reach }: { value: number; reach: number }) {
   return (
     <td className="py-2 pl-4 sm:pl-8">
       <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-4">
-        <span className="w-10 shrink-0 text-right tabular-nums">{yards.format(value)}</span>
+        <span className="w-10 shrink-0 text-right tabular-nums">{signed(value)}</span>
         <YardStrip value={value} reach={reach} />
       </div>
     </td>
@@ -72,9 +41,7 @@ export function TeamTable({ teams }: { teams: readonly TeamRating[] }) {
     key: "returnStrength",
     direction: "descending",
   });
-  const reach = Math.ceil(
-    Math.max(...teams.flatMap((team) => [Math.abs(team.returnStrength), Math.abs(team.coverage)])),
-  );
+  const reach = ratingReach(teams);
 
   const sortBy = ({ key, firstSort }: (typeof COLUMNS)[number]) => {
     const flipped = sort.direction === "ascending" ? "descending" : "ascending";
@@ -115,7 +82,11 @@ export function TeamTable({ teams }: { teams: readonly TeamRating[] }) {
       <tbody>
         {sortTeams(teams, sort.key, sort.direction).map((team) => (
           <tr key={team.code} className="*:border-b *:border-current/15">
-            <th scope="row" className="py-2 font-normal">{team.name}</th>
+            <th scope="row" className="py-2 font-normal">
+              <Link href={teamPath(team.code)} className="underline decoration-current/40 hover:decoration-current">
+                {team.name}
+              </Link>
+            </th>
             <RatingCell value={team.returnStrength} reach={reach} />
             <RatingCell value={team.coverage} reach={reach} />
           </tr>
