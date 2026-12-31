@@ -18,3 +18,5 @@
 | `return_yards` | `float64` | No | Kickoff return yards (`0.0` on touchbacks or no-return plays). |
 | `touchback` | `bool` | No | Whether the kickoff resulted in a touchback. |
 | `desc` | `string` | No | Official play-by-play text description. |
+| `first_scrimmage_yardline_100` | `float64` | Yes | Yards from opponent's goal line on the receiving team's first scrimmage play of the drive (`null` if no scrimmage play occurred, e.g. return TD, fumble lost, or end of half/game). |
+| `first_scrimmage_ep` | `float64` | Yes | nflverse expected points on the receiving team's first scrimmage play of the drive (`null` if no scrimmage play occurred). |

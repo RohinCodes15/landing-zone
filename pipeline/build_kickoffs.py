@@ -10,7 +10,7 @@ SEASONS = [2024, 2025, 2026]
 SAMPLE_ROWS = 200
 SAMPLE_SEED = 42
 
-EXPECTED_COLS = [
+REQUIRED_NON_NULL_COLS = [
     "game_id",
     "play_id",
     "season",
@@ -22,15 +22,19 @@ EXPECTED_COLS = [
     "touchback",
     "desc",
 ]
+EXPECTED_COLS = REQUIRED_NON_NULL_COLS + [
+    "first_scrimmage_yardline_100",
+    "first_scrimmage_ep",
+]
 
 
 def main() -> None:
     raw = pl.concat(
         [pl.read_parquet(RAW_DIR / f"pbp_{s}.parquet") for s in SEASONS],
         how="diagonal_relaxed",
-    )
+    ).with_columns(pl.col("play_id").cast(pl.Int64))
 
-    kickoffs = (
+    kickoffs_base = (
         raw.filter(
             (pl.col("play_type") == "kickoff")
             & (pl.col("kickoff_attempt") == 1)
@@ -39,7 +43,8 @@ def main() -> None:
         )
         .select(
             pl.col("game_id").cast(pl.String),
-            pl.col("play_id").cast(pl.Int64),
+            pl.col("play_id"),
+            pl.col("fixed_drive"),
             pl.col("season").cast(pl.Int32),
             pl.col("week").cast(pl.Int32),
             # In nflverse PBP, defteam kicks and posteam receives on kickoffs
@@ -50,12 +55,44 @@ def main() -> None:
             (pl.col("touchback") == 1.0).alias("touchback"),
             pl.col("desc").cast(pl.String),
         )
+    )
+
+    scrimmage = raw.filter(
+        pl.col("down").is_not_null()
+        & pl.col("yardline_100").is_not_null()
+        & pl.col("ep").is_not_null()
+    ).select(
+        pl.col("game_id").cast(pl.String),
+        pl.col("fixed_drive"),
+        pl.col("posteam").cast(pl.String).alias("receiving_team"),
+        pl.col("play_id").alias("_scrim_play_id"),
+        pl.col("yardline_100").cast(pl.Float64).alias("first_scrimmage_yardline_100"),
+        pl.col("ep").cast(pl.Float64).alias("first_scrimmage_ep"),
+    )
+
+    first_scrimmage = (
+        kickoffs_base.select(["game_id", "play_id", "fixed_drive", "receiving_team"])
+        .join(scrimmage, on=["game_id", "fixed_drive", "receiving_team"], how="inner")
+        .filter(pl.col("_scrim_play_id") > pl.col("play_id"))
+        .sort(["game_id", "play_id", "_scrim_play_id"])
+        .unique(subset=["game_id", "play_id"], keep="first")
+        .select(["game_id", "play_id", "first_scrimmage_yardline_100", "first_scrimmage_ep"])
+    )
+
+    kickoffs = (
+        kickoffs_base.drop("fixed_drive")
+        .join(first_scrimmage, on=["game_id", "play_id"], how="left")
         .sort(["season", "week", "game_id", "play_id"])
     )
 
     assert kickoffs.columns == EXPECTED_COLS
     assert kickoffs.height > SAMPLE_ROWS
-    assert kickoffs.null_count().sum_horizontal().item() == 0
+    assert kickoffs.select(REQUIRED_NON_NULL_COLS).null_count().sum_horizontal().item() == 0
+    assert (
+        kickoffs["first_scrimmage_yardline_100"].is_null()
+        == kickoffs["first_scrimmage_ep"].is_null()
+    ).all()
+    assert kickoffs["first_scrimmage_yardline_100"].is_not_null().mean() > 0.95
     assert kickoffs.unique(subset=["game_id", "play_id"]).height == kickoffs.height
     assert kickoffs.filter(pl.col("desc").str.to_lowercase().str.contains("onside")).height == 0
 
