@@ -1,0 +1,22 @@
+[
+  {
+    "landing_spot": "end_zone",
+    "avg_opponent_start_ep": 1.091105
+  },
+  {
+    "landing_spot": "deep",
+    "avg_opponent_start_ep": 1.026336
+  },
+  {
+    "landing_spot": "middle",
+    "avg_opponent_start_ep": 0.998402
+  },
+  {
+    "landing_spot": "short",
+    "avg_opponent_start_ep": 1.769297
+  },
+  {
+    "landing_spot": "out_of_bounds",
+    "avg_opponent_start_ep": 1.783171
+  }
+]
