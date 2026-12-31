@@ -1,0 +1,123 @@
+{
+  "source": "data/processed/kickoffs.parquet",
+  "target": "first_scrimmage_ep",
+  "model": "Crossed kicking and receiving team effects by landing spot, with season-by-spot intercepts",
+  "team_effect_ridge_penalty": 25,
+  "baseline": "Training league mean first-scrimmage EP by season and landing spot",
+  "train": {
+    "seasons_and_weeks": [
+      {
+        "season": 2025,
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "season": 2026,
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "candidate_kickoffs": 4693,
+    "scored_kickoffs": 4317,
+    "scored_games": 464,
+    "landing_spot_counts": {
+      "deep": 2983,
+      "end_zone": 1173,
+      "middle": 161
+    },
+    "exclusions": {
+      "missing_first_scrimmage_ep": 59,
+      "nonstandard_or_unparsed_kick_origin": 59,
+      "penalty_or_unknown_landing_spot": 258
+    }
+  },
+  "test": {
+    "seasons_and_weeks": [
+      {
+        "season": 2026,
+        "weeks": [
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "candidate_kickoffs": 600,
+    "scored_kickoffs": 543,
+    "scored_games": 61,
+    "landing_spot_counts": {
+      "deep": 408,
+      "end_zone": 113,
+      "middle": 22
+    },
+    "exclusions": {
+      "missing_first_scrimmage_ep": 5,
+      "nonstandard_or_unparsed_kick_origin": 9,
+      "penalty_or_unknown_landing_spot": 43
+    }
+  },
+  "team_model": {
+    "mae_ep": 0.331055,
+    "rmse_ep": 0.43036,
+    "bias_ep": 0.006695
+  },
+  "league_average": {
+    "mae_ep": 0.329068,
+    "rmse_ep": 0.430315,
+    "bias_ep": 0.008728
+  },
+  "team_model_minus_league_average": {
+    "mae_ep": 0.001987,
+    "rmse_ep": 4.5e-05,
+    "bias_ep": -0.002034
+  },
+  "paired_game_bootstrap": {
+    "replicates": 2000,
+    "seed": 42,
+    "model_minus_baseline_80_range": {
+      "mae_ep": [
+        -0.00235,
+        0.006269
+      ],
+      "rmse_ep": [
+        -0.003134,
+        0.003191
+      ]
+    }
+  }
+}
