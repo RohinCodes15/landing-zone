@@ -1,0 +1,8 @@
+[project]
+name = "pipeline"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "nflreadpy>=0.2.1",
+    "polars>=2.2.0",
+]
