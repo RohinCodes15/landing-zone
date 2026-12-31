@@ -1,0 +1,8 @@
+/** One decimal with a plus or minus sign, and no sign on 0.0. */
+const signedFormat = new Intl.NumberFormat("en-US", {
+  minimumFractionDigits: 1,
+  maximumFractionDigits: 1,
+  signDisplay: "exceptZero",
+});
+
+export const signed = (value: number) => signedFormat.format(value);

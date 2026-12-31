@@ -1,12 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { TEAMS } from "@/lib/teams";
+import { MatchupResult } from "@/components/matchup-result";
+import { MATCHUPS } from "@/lib/matchups";
+import { TEAMS, teamName } from "@/lib/teams";
 import type { TeamCode } from "@/lib/teams";
 
 type Choice = TeamCode | "";
-
-const teamName = (code: Choice) => TEAMS.find((team) => team.code === code)?.name;
 
 function TeamSelect({
   label,
@@ -41,7 +41,7 @@ function TeamSelect({
 export function MatchupPicker() {
   const [kicking, setKicking] = useState<Choice>("");
   const [opponent, setOpponent] = useState<Choice>("");
-  const ready = kicking !== "" && opponent !== "";
+  const matchup = MATCHUPS.find((row) => row.kicking === kicking && row.opponent === opponent);
 
   return (
     <div className="mt-6 max-w-3xl">
@@ -51,11 +51,13 @@ export function MatchupPicker() {
       </div>
       <section aria-live="polite" className="mt-6 border border-current/15 p-4">
         <h2 className="font-semibold">
-          {ready ? `${teamName(kicking)} kicking to ${teamName(opponent)}` : "Matchup result"}
+          {matchup ? `${teamName(kicking)} kicking to ${teamName(opponent)}` : "Matchup result"}
         </h2>
-        <p className="mt-1 text-sm">
-          {ready ? "No result yet. Matchup numbers are still to come." : "Choose both teams to see the matchup."}
-        </p>
+        {matchup ? (
+          <MatchupResult matchup={matchup} opponentName={teamName(opponent)} />
+        ) : (
+          <p className="mt-1 text-sm">Choose both teams to see the matchup.</p>
+        )}
       </section>
     </div>
   );
