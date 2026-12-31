@@ -1,22 +1,22 @@
 [
   {
     "landing_spot": "end_zone",
-    "avg_opponent_start_ep": 1.091105
+    "avg_opponent_start_ep": 1.069077
   },
   {
     "landing_spot": "deep",
-    "avg_opponent_start_ep": 1.026336
+    "avg_opponent_start_ep": 1.058069
   },
   {
     "landing_spot": "middle",
-    "avg_opponent_start_ep": 0.998402
+    "avg_opponent_start_ep": 1.174625
   },
   {
     "landing_spot": "short",
-    "avg_opponent_start_ep": 1.769297
+    "avg_opponent_start_ep": 1.523748
   },
   {
     "landing_spot": "out_of_bounds",
-    "avg_opponent_start_ep": 1.783171
+    "avg_opponent_start_ep": 1.453421
   }
 ]
