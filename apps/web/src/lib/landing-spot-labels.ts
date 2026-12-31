@@ -2,11 +2,11 @@ import type { LandingSpot } from "@/lib/landing-spot";
 
 /** The only place landing spot wording lives. Edit the text here to change it everywhere. */
 export const LANDING_SPOT_LABELS: Record<LandingSpot, string> = {
-  end_zone: "Into the end zone",
-  deep: "Deep in the landing zone",
-  middle: "Middle of the landing zone",
-  short: "Short of the landing zone",
-  out_of_bounds: "Out of bounds",
+  end_zone: "End Zone",
+  deep: "Deep Landing Zone",
+  middle: "Mid Landing Zone",
+  short: "Short Kick (Penalty)",
+  out_of_bounds: "Out of Bounds",
 };
 
 /** Yard lines here must match DEEP_EDGE and LANDING_ZONE_EDGE in landing-spot.ts. */
