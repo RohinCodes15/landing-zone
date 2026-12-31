@@ -20,3 +20,9 @@
 | `desc` | `string` | No | Official play-by-play text description. |
 | `first_scrimmage_yardline_100` | `float64` | Yes | Yards from opponent's goal line on the receiving team's first scrimmage play of the drive (`null` if no scrimmage play occurred, e.g. return TD, fumble lost, or end of half/game). |
 | `first_scrimmage_ep` | `float64` | Yes | nflverse expected points on the receiving team's first scrimmage play of the drive (`null` if no scrimmage play occurred). |
+| `roof` | `string` | No | Stadium roof state (`outdoors`, `dome`, `closed`, `open`). |
+| `temp` | `int32` | Yes | Game temperature in °F (`null` for indoor/unreported games). |
+| `wind` | `int32` | Yes | Wind speed in mph (`null` for indoor/unreported games). |
+| `score_differential` | `int32` | No | Score difference before the kickoff from the receiving team's perspective (`posteam_score - defteam_score`). |
+| `qtr` | `int32` | No | Quarter number (`1`–`4`, `5` for overtime). |
+| `game_seconds_remaining` | `int32` | No | Seconds remaining in the game (`0`–`3600`). |

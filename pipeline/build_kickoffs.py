@@ -21,10 +21,30 @@ REQUIRED_NON_NULL_COLS = [
     "return_yards",
     "touchback",
     "desc",
+    "roof",
+    "score_differential",
+    "qtr",
+    "game_seconds_remaining",
 ]
-EXPECTED_COLS = REQUIRED_NON_NULL_COLS + [
+EXPECTED_COLS = [
+    "game_id",
+    "play_id",
+    "season",
+    "week",
+    "kicking_team",
+    "receiving_team",
+    "kick_distance",
+    "return_yards",
+    "touchback",
+    "desc",
     "first_scrimmage_yardline_100",
     "first_scrimmage_ep",
+    "roof",
+    "temp",
+    "wind",
+    "score_differential",
+    "qtr",
+    "game_seconds_remaining",
 ]
 
 
@@ -54,6 +74,12 @@ def main() -> None:
             pl.col("return_yards").cast(pl.Float64),
             (pl.col("touchback") == 1.0).alias("touchback"),
             pl.col("desc").cast(pl.String),
+            pl.col("roof").cast(pl.String),
+            pl.col("temp").cast(pl.Int32),
+            pl.col("wind").cast(pl.Int32),
+            pl.col("score_differential").cast(pl.Int32),
+            pl.col("qtr").cast(pl.Int32),
+            pl.col("game_seconds_remaining").cast(pl.Int32),
         )
     )
 
@@ -82,6 +108,7 @@ def main() -> None:
     kickoffs = (
         kickoffs_base.drop("fixed_drive")
         .join(first_scrimmage, on=["game_id", "play_id"], how="left")
+        .select(EXPECTED_COLS)
         .sort(["season", "week", "game_id", "play_id"])
     )
 
