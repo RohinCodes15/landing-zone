@@ -8,7 +8,7 @@ import { teamName, teamPath } from "@/lib/teams";
 /** One kicking team's best target against each opponent. */
 export function TargetTable({ matchups }: { matchups: readonly Matchup[] }) {
   return (
-    <table className="mt-1 w-full table-fixed text-left">
+    <table className="mt-3 w-full table-fixed text-left">
       <caption className="max-w-2xl pb-4 text-left text-sm">
         Expected edge is points saved per game compared to a touchback to the 35-yard line, based on 2026
         kickoffs. Gray is the likely range, the solid line is a touchback, and each hash mark is half a

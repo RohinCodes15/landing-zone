@@ -6,3 +6,5 @@ const signedFormat = new Intl.NumberFormat("en-US", {
 });
 
 export const signed = (value: number) => signedFormat.format(value);
+
+export const count = (value: number) => value.toLocaleString("en-US");

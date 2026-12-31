@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { DEEP_EDGE, LANDING_SPOTS, LANDING_ZONE_EDGE, landingSpot } from "@/lib/landing-spot";
+import { DEPTH_CURVE } from "@/lib/depth-curve";
+import { count } from "@/lib/format";
+import { DEEP_EDGE, LANDING_SPOTS, LANDING_ZONE_EDGE } from "@/lib/landing-spot";
 import type { LandingSpot } from "@/lib/landing-spot";
 import { LANDING_SPOT_DETAILS, LANDING_SPOT_LABELS } from "@/lib/landing-spot-labels";
-import type { Kickoff } from "@/lib/sample";
 
 const WIDTH = 600;
 const HEIGHT = 300;
@@ -47,22 +48,15 @@ const regionStyle = ({ x, y, width, height }: (typeof REGIONS)[LandingSpot]) => 
   height: percent(height, HEIGHT),
 });
 
-export function LandingSpotDiagram({ kickoffs }: { kickoffs: readonly Kickoff[] }) {
+export function LandingSpotDiagram() {
   const [selected, setSelected] = useState<LandingSpot>("deep");
-  const rows = LANDING_SPOTS.map((spot) => {
-    const kicks = kickoffs.filter((kickoff) => landingSpot(kickoff) === spot);
-    return { spot, kicks, touchbacks: kicks.filter((kick) => kick.touchback).length };
-  });
-  const example = rows.find(({ spot }) => spot === selected)?.kicks[0];
+  const selectedValue = DEPTH_CURVE.find(({ spot }) => spot === selected);
 
   return (
     <figure className="mt-8 max-w-3xl">
       <figcaption>
         <h2 className="text-lg font-semibold">Where a kickoff can land</h2>
-        <p className="mt-1 text-sm">
-          Counts come from {kickoffs.length} sample plays picked to show every spot, not how often
-          each one happens. Select a spot to see more.
-        </p>
+        <p className="mt-1 text-sm">Select a spot to see what it gives the receiving team.</p>
       </figcaption>
       <fieldset className="relative mt-4 min-w-0">
         <legend className="sr-only">Landing spot</legend>
@@ -134,36 +128,49 @@ export function LandingSpotDiagram({ kickoffs }: { kickoffs: readonly Kickoff[] 
         <h3 className="font-semibold">{LANDING_SPOT_LABELS[selected]}</h3>
         <p className="mt-1 text-sm">{LANDING_SPOT_DETAILS[selected].where}</p>
         <p className="mt-3">{LANDING_SPOT_DETAILS[selected].rule}</p>
-        {example && (
-          <p className="mt-3 text-sm wrap-break-word">
-            Sample play ({example.receiving_team} receiving, week {example.week}, {example.season}):{" "}
-            {example.desc}
+        {selectedValue && (
+          <p className="mt-3">
+            Drives after these kicks start at{" "}
+            <strong className="font-semibold tabular-nums">
+              {selectedValue.opponentPoints.toFixed(2)} expected points
+            </strong>{" "}
+            on average, from {count(selectedValue.kicks)} kicks
+            {selectedValue.lowSample && " (small sample)"}.
           </p>
         )}
       </section>
       <table className="mt-6 w-full text-left text-sm">
-        <caption className="pb-2 text-left font-semibold">Sample kicks by landing spot</caption>
+        <caption className="pb-2 text-left font-semibold">What each landing spot gives the receiving team</caption>
         <thead>
           <tr className="border-b border-current/40 align-bottom">
             <th scope="col" className="py-2 pr-3">Spot</th>
             <th scope="col" className="py-2 pr-3">Where</th>
             <th scope="col" className="py-2 pr-3 text-right">Kicks</th>
-            <th scope="col" className="py-2 text-right">Touchbacks</th>
+            <th scope="col" className="py-2 text-right">Expected points</th>
           </tr>
         </thead>
         <tbody>
-          {rows.map(({ spot, kicks, touchbacks }, index) => (
+          {DEPTH_CURVE.map(({ spot, opponentPoints, kicks, lowSample }, index) => (
             <tr key={spot} className="border-b border-current/15 align-top">
               <th scope="row" className="py-2 pr-3 font-normal">
                 {index + 1}. {LANDING_SPOT_LABELS[spot]}
               </th>
               <td className="py-2 pr-3">{LANDING_SPOT_DETAILS[spot].where}</td>
-              <td className="py-2 pr-3 text-right tabular-nums">{kicks.length}</td>
-              <td className="py-2 text-right tabular-nums">{touchbacks}</td>
+              <td className="py-2 pr-3 text-right tabular-nums">
+                {count(kicks)}
+                {lowSample && " (small sample)"}
+              </td>
+              <td className="py-2 text-right tabular-nums">{opponentPoints.toFixed(2)}</td>
             </tr>
           ))}
         </tbody>
       </table>
+      <p className="mt-4 text-sm">
+        Expected points estimate how many net points the receiving team is projected to score next from
+        where its drive starts, so lower is better for the kicking team. Averages cover 2024 to 2026
+        kickoffs. Kicks that rolled from the landing zone into the end zone are left out, because the
+        play-by-play does not say where they landed.
+      </p>
     </figure>
   );
 }

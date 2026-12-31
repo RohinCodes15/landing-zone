@@ -1,3 +1,4 @@
+import { ModelNote } from "@/components/model-note";
 import { RangeStrip } from "@/components/range-strip";
 import { signed } from "@/lib/format";
 import type { LandingSpot } from "@/lib/landing-spot";
@@ -64,6 +65,9 @@ export function MatchupResult({ matchup, opponentName }: { matchup: Matchup; opp
           Green is the expected edge and gray is the likely range. The solid line is a touchback. Each
           hash mark is half a point per game.
         </p>
+      </div>
+      <div className="mt-4">
+        <ModelNote />
       </div>
     </>
   );
