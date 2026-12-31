@@ -1,0 +1,653 @@
+{
+  "source": "data/processed/kickoffs.parquet",
+  "season_last_week_in_data": {
+    "2024": 22,
+    "2025": 22,
+    "2026": 16
+  },
+  "points_left_on_table_definition": "Sum over each team's scored kicks of predicted opponent start EP at the observed spot minus the lowest predicted EP among legal targets for that season and opponent. These are in-sample model estimates at observed kickoff volume, using only kicks from the 35 with a legal classified landing spot and recorded first-scrimmage EP.",
+  "team_seasons": [
+    {
+      "season": 2024,
+      "team": "ARI",
+      "scored_kickoffs": 84,
+      "points_left_on_table": 0.616051
+    },
+    {
+      "season": 2024,
+      "team": "ATL",
+      "scored_kickoffs": 87,
+      "points_left_on_table": 1.983169
+    },
+    {
+      "season": 2024,
+      "team": "BAL",
+      "scored_kickoffs": 111,
+      "points_left_on_table": 3.526599
+    },
+    {
+      "season": 2024,
+      "team": "BUF",
+      "scored_kickoffs": 115,
+      "points_left_on_table": 1.401852
+    },
+    {
+      "season": 2024,
+      "team": "CAR",
+      "scored_kickoffs": 67,
+      "points_left_on_table": 2.180265
+    },
+    {
+      "season": 2024,
+      "team": "CHI",
+      "scored_kickoffs": 68,
+      "points_left_on_table": 1.665532
+    },
+    {
+      "season": 2024,
+      "team": "CIN",
+      "scored_kickoffs": 91,
+      "points_left_on_table": 2.568232
+    },
+    {
+      "season": 2024,
+      "team": "CLE",
+      "scored_kickoffs": 60,
+      "points_left_on_table": 1.229811
+    },
+    {
+      "season": 2024,
+      "team": "DAL",
+      "scored_kickoffs": 78,
+      "points_left_on_table": 1.428607
+    },
+    {
+      "season": 2024,
+      "team": "DEN",
+      "scored_kickoffs": 90,
+      "points_left_on_table": 1.226191
+    },
+    {
+      "season": 2024,
+      "team": "DET",
+      "scored_kickoffs": 108,
+      "points_left_on_table": 2.678312
+    },
+    {
+      "season": 2024,
+      "team": "GB",
+      "scored_kickoffs": 95,
+      "points_left_on_table": 1.237804
+    },
+    {
+      "season": 2024,
+      "team": "HOU",
+      "scored_kickoffs": 93,
+      "points_left_on_table": 2.499672
+    },
+    {
+      "season": 2024,
+      "team": "IND",
+      "scored_kickoffs": 85,
+      "points_left_on_table": 0.696467
+    },
+    {
+      "season": 2024,
+      "team": "JAX",
+      "scored_kickoffs": 71,
+      "points_left_on_table": 0.097413
+    },
+    {
+      "season": 2024,
+      "team": "KC",
+      "scored_kickoffs": 95,
+      "points_left_on_table": 1.271669
+    },
+    {
+      "season": 2024,
+      "team": "LA",
+      "scored_kickoffs": 93,
+      "points_left_on_table": 8.204173
+    },
+    {
+      "season": 2024,
+      "team": "LAC",
+      "scored_kickoffs": 93,
+      "points_left_on_table": 2.176846
+    },
+    {
+      "season": 2024,
+      "team": "LV",
+      "scored_kickoffs": 70,
+      "points_left_on_table": 2.766236
+    },
+    {
+      "season": 2024,
+      "team": "MIA",
+      "scored_kickoffs": 80,
+      "points_left_on_table": 0.956606
+    },
+    {
+      "season": 2024,
+      "team": "MIN",
+      "scored_kickoffs": 97,
+      "points_left_on_table": 1.121335
+    },
+    {
+      "season": 2024,
+      "team": "NE",
+      "scored_kickoffs": 66,
+      "points_left_on_table": 3.531815
+    },
+    {
+      "season": 2024,
+      "team": "NO",
+      "scored_kickoffs": 75,
+      "points_left_on_table": 1.825195
+    },
+    {
+      "season": 2024,
+      "team": "NYG",
+      "scored_kickoffs": 65,
+      "points_left_on_table": 1.628194
+    },
+    {
+      "season": 2024,
+      "team": "NYJ",
+      "scored_kickoffs": 68,
+      "points_left_on_table": 1.934429
+    },
+    {
+      "season": 2024,
+      "team": "PHI",
+      "scored_kickoffs": 122,
+      "points_left_on_table": 5.136937
+    },
+    {
+      "season": 2024,
+      "team": "PIT",
+      "scored_kickoffs": 91,
+      "points_left_on_table": 2.898975
+    },
+    {
+      "season": 2024,
+      "team": "SEA",
+      "scored_kickoffs": 79,
+      "points_left_on_table": 6.93311
+    },
+    {
+      "season": 2024,
+      "team": "SF",
+      "scored_kickoffs": 81,
+      "points_left_on_table": 2.072645
+    },
+    {
+      "season": 2024,
+      "team": "TB",
+      "scored_kickoffs": 105,
+      "points_left_on_table": 1.681724
+    },
+    {
+      "season": 2024,
+      "team": "TEN",
+      "scored_kickoffs": 65,
+      "points_left_on_table": 1.605994
+    },
+    {
+      "season": 2024,
+      "team": "WAS",
+      "scored_kickoffs": 108,
+      "points_left_on_table": 3.19567
+    },
+    {
+      "season": 2025,
+      "team": "ARI",
+      "scored_kickoffs": 75,
+      "points_left_on_table": 3.653877
+    },
+    {
+      "season": 2025,
+      "team": "ATL",
+      "scored_kickoffs": 75,
+      "points_left_on_table": 3.593728
+    },
+    {
+      "season": 2025,
+      "team": "BAL",
+      "scored_kickoffs": 82,
+      "points_left_on_table": 3.652795
+    },
+    {
+      "season": 2025,
+      "team": "BUF",
+      "scored_kickoffs": 105,
+      "points_left_on_table": 3.544769
+    },
+    {
+      "season": 2025,
+      "team": "CAR",
+      "scored_kickoffs": 66,
+      "points_left_on_table": 3.498981
+    },
+    {
+      "season": 2025,
+      "team": "CHI",
+      "scored_kickoffs": 92,
+      "points_left_on_table": 1.75892
+    },
+    {
+      "season": 2025,
+      "team": "CIN",
+      "scored_kickoffs": 86,
+      "points_left_on_table": 2.978993
+    },
+    {
+      "season": 2025,
+      "team": "CLE",
+      "scored_kickoffs": 60,
+      "points_left_on_table": 2.268372
+    },
+    {
+      "season": 2025,
+      "team": "DAL",
+      "scored_kickoffs": 87,
+      "points_left_on_table": 3.428369
+    },
+    {
+      "season": 2025,
+      "team": "DEN",
+      "scored_kickoffs": 90,
+      "points_left_on_table": 3.677147
+    },
+    {
+      "season": 2025,
+      "team": "DET",
+      "scored_kickoffs": 90,
+      "points_left_on_table": 2.91261
+    },
+    {
+      "season": 2025,
+      "team": "GB",
+      "scored_kickoffs": 86,
+      "points_left_on_table": 2.547541
+    },
+    {
+      "season": 2025,
+      "team": "HOU",
+      "scored_kickoffs": 99,
+      "points_left_on_table": 2.043889
+    },
+    {
+      "season": 2025,
+      "team": "IND",
+      "scored_kickoffs": 95,
+      "points_left_on_table": 1.730537
+    },
+    {
+      "season": 2025,
+      "team": "JAX",
+      "scored_kickoffs": 91,
+      "points_left_on_table": 3.056352
+    },
+    {
+      "season": 2025,
+      "team": "KC",
+      "scored_kickoffs": 80,
+      "points_left_on_table": 4.443702
+    },
+    {
+      "season": 2025,
+      "team": "LA",
+      "scored_kickoffs": 107,
+      "points_left_on_table": 11.511045
+    },
+    {
+      "season": 2025,
+      "team": "LAC",
+      "scored_kickoffs": 87,
+      "points_left_on_table": 2.065357
+    },
+    {
+      "season": 2025,
+      "team": "LV",
+      "scored_kickoffs": 55,
+      "points_left_on_table": 1.181391
+    },
+    {
+      "season": 2025,
+      "team": "MIA",
+      "scored_kickoffs": 70,
+      "points_left_on_table": 2.684909
+    },
+    {
+      "season": 2025,
+      "team": "MIN",
+      "scored_kickoffs": 76,
+      "points_left_on_table": 2.338568
+    },
+    {
+      "season": 2025,
+      "team": "NE",
+      "scored_kickoffs": 104,
+      "points_left_on_table": 7.405054
+    },
+    {
+      "season": 2025,
+      "team": "NO",
+      "scored_kickoffs": 65,
+      "points_left_on_table": 2.082992
+    },
+    {
+      "season": 2025,
+      "team": "NYG",
+      "scored_kickoffs": 78,
+      "points_left_on_table": 2.185558
+    },
+    {
+      "season": 2025,
+      "team": "NYJ",
+      "scored_kickoffs": 64,
+      "points_left_on_table": 2.359518
+    },
+    {
+      "season": 2025,
+      "team": "PHI",
+      "scored_kickoffs": 80,
+      "points_left_on_table": 1.745907
+    },
+    {
+      "season": 2025,
+      "team": "PIT",
+      "scored_kickoffs": 80,
+      "points_left_on_table": 1.677101
+    },
+    {
+      "season": 2025,
+      "team": "SEA",
+      "scored_kickoffs": 112,
+      "points_left_on_table": 5.998157
+    },
+    {
+      "season": 2025,
+      "team": "SF",
+      "scored_kickoffs": 97,
+      "points_left_on_table": 2.574166
+    },
+    {
+      "season": 2025,
+      "team": "TB",
+      "scored_kickoffs": 80,
+      "points_left_on_table": 3.243092
+    },
+    {
+      "season": 2025,
+      "team": "TEN",
+      "scored_kickoffs": 62,
+      "points_left_on_table": 1.918004
+    },
+    {
+      "season": 2025,
+      "team": "WAS",
+      "scored_kickoffs": 62,
+      "points_left_on_table": 1.766204
+    },
+    {
+      "season": 2026,
+      "team": "ARI",
+      "scored_kickoffs": 59,
+      "points_left_on_table": 3.760416
+    },
+    {
+      "season": 2026,
+      "team": "ATL",
+      "scored_kickoffs": 57,
+      "points_left_on_table": 3.441677
+    },
+    {
+      "season": 2026,
+      "team": "BAL",
+      "scored_kickoffs": 69,
+      "points_left_on_table": 2.314112
+    },
+    {
+      "season": 2026,
+      "team": "BUF",
+      "scored_kickoffs": 87,
+      "points_left_on_table": 2.40643
+    },
+    {
+      "season": 2026,
+      "team": "CAR",
+      "scored_kickoffs": 75,
+      "points_left_on_table": 1.223082
+    },
+    {
+      "season": 2026,
+      "team": "CHI",
+      "scored_kickoffs": 64,
+      "points_left_on_table": 1.834262
+    },
+    {
+      "season": 2026,
+      "team": "CIN",
+      "scored_kickoffs": 84,
+      "points_left_on_table": 2.806885
+    },
+    {
+      "season": 2026,
+      "team": "CLE",
+      "scored_kickoffs": 70,
+      "points_left_on_table": 2.011246
+    },
+    {
+      "season": 2026,
+      "team": "DAL",
+      "scored_kickoffs": 78,
+      "points_left_on_table": 3.476496
+    },
+    {
+      "season": 2026,
+      "team": "DEN",
+      "scored_kickoffs": 74,
+      "points_left_on_table": 3.479244
+    },
+    {
+      "season": 2026,
+      "team": "DET",
+      "scored_kickoffs": 81,
+      "points_left_on_table": 2.324742
+    },
+    {
+      "season": 2026,
+      "team": "GB",
+      "scored_kickoffs": 73,
+      "points_left_on_table": 2.247724
+    },
+    {
+      "season": 2026,
+      "team": "HOU",
+      "scored_kickoffs": 72,
+      "points_left_on_table": 2.339052
+    },
+    {
+      "season": 2026,
+      "team": "IND",
+      "scored_kickoffs": 64,
+      "points_left_on_table": 2.072547
+    },
+    {
+      "season": 2026,
+      "team": "JAX",
+      "scored_kickoffs": 86,
+      "points_left_on_table": 1.825638
+    },
+    {
+      "season": 2026,
+      "team": "KC",
+      "scored_kickoffs": 74,
+      "points_left_on_table": 3.965343
+    },
+    {
+      "season": 2026,
+      "team": "LA",
+      "scored_kickoffs": 60,
+      "points_left_on_table": 3.422869
+    },
+    {
+      "season": 2026,
+      "team": "LAC",
+      "scored_kickoffs": 60,
+      "points_left_on_table": 1.593453
+    },
+    {
+      "season": 2026,
+      "team": "LV",
+      "scored_kickoffs": 69,
+      "points_left_on_table": 2.151756
+    },
+    {
+      "season": 2026,
+      "team": "MIA",
+      "scored_kickoffs": 52,
+      "points_left_on_table": 1.911814
+    },
+    {
+      "season": 2026,
+      "team": "MIN",
+      "scored_kickoffs": 66,
+      "points_left_on_table": 2.203377
+    },
+    {
+      "season": 2026,
+      "team": "NE",
+      "scored_kickoffs": 65,
+      "points_left_on_table": 2.774363
+    },
+    {
+      "season": 2026,
+      "team": "NO",
+      "scored_kickoffs": 65,
+      "points_left_on_table": 1.047763
+    },
+    {
+      "season": 2026,
+      "team": "NYG",
+      "scored_kickoffs": 67,
+      "points_left_on_table": 2.886981
+    },
+    {
+      "season": 2026,
+      "team": "NYJ",
+      "scored_kickoffs": 78,
+      "points_left_on_table": 2.378207
+    },
+    {
+      "season": 2026,
+      "team": "PHI",
+      "scored_kickoffs": 51,
+      "points_left_on_table": 2.704477
+    },
+    {
+      "season": 2026,
+      "team": "PIT",
+      "scored_kickoffs": 60,
+      "points_left_on_table": 1.534844
+    },
+    {
+      "season": 2026,
+      "team": "SEA",
+      "scored_kickoffs": 73,
+      "points_left_on_table": 2.196546
+    },
+    {
+      "season": 2026,
+      "team": "SF",
+      "scored_kickoffs": 84,
+      "points_left_on_table": 2.656025
+    },
+    {
+      "season": 2026,
+      "team": "TB",
+      "scored_kickoffs": 75,
+      "points_left_on_table": 0.659085
+    },
+    {
+      "season": 2026,
+      "team": "TEN",
+      "scored_kickoffs": 60,
+      "points_left_on_table": 2.008485
+    },
+    {
+      "season": 2026,
+      "team": "WAS",
+      "scored_kickoffs": 70,
+      "points_left_on_table": 1.373488
+    }
+  ],
+  "rule_comparison": {
+    "definition": "Observed EP at each legal target compared with observed standard end-zone touchback EP in the same era. Rates and means are among scored kicks. Era differences also reflect changes in teams, opponents, and strategy.",
+    "eras": [
+      {
+        "seasons": [
+          2024
+        ],
+        "standard_end_zone_touchback_yardline": 30,
+        "scored_kickoffs": 2756,
+        "observed_touchback_rate": 0.664731,
+        "standard_end_zone_touchbacks": 1809,
+        "touchback_start_ep": 1.07125,
+        "landing_spots": [
+          {
+            "landing_spot": "end_zone",
+            "n": 2186,
+            "avg_opponent_start_ep": 1.053391,
+            "ep_saved_vs_touchback": 0.017859
+          },
+          {
+            "landing_spot": "deep",
+            "n": 552,
+            "avg_opponent_start_ep": 1.058001,
+            "ep_saved_vs_touchback": 0.013249
+          },
+          {
+            "landing_spot": "middle",
+            "n": 18,
+            "avg_opponent_start_ep": 1.227916,
+            "ep_saved_vs_touchback": -0.156665
+          }
+        ]
+      },
+      {
+        "seasons": [
+          2025,
+          2026
+        ],
+        "standard_end_zone_touchback_yardline": 35,
+        "scored_kickoffs": 4860,
+        "observed_touchback_rate": 0.170988,
+        "standard_end_zone_touchbacks": 822,
+        "touchback_start_ep": 1.203757,
+        "landing_spots": [
+          {
+            "landing_spot": "end_zone",
+            "n": 1286,
+            "avg_opponent_start_ep": 1.096403,
+            "ep_saved_vs_touchback": 0.107354
+          },
+          {
+            "landing_spot": "deep",
+            "n": 3392,
+            "avg_opponent_start_ep": 1.058191,
+            "ep_saved_vs_touchback": 0.145566
+          },
+          {
+            "landing_spot": "middle",
+            "n": 182,
+            "avg_opponent_start_ep": 1.157302,
+            "ep_saved_vs_touchback": 0.046455
+          }
+        ]
+      }
+    ]
+  }
+}

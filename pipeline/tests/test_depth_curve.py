@@ -2,7 +2,17 @@ import json
 
 import polars as pl
 import pytest
-from build_depth_curve import KICKOFFS_PATH, OUT_PATH, build, landing_spot
+from build_depth_curve import (
+    BOOTSTRAP_PATH,
+    KICKOFFS_PATH,
+    LANDINGS_PATH,
+    OUT_PATH,
+    build,
+    build_bootstrap,
+    build_landings,
+    landing_spot,
+    landing_yard,
+)
 
 
 @pytest.mark.parametrize(
@@ -25,5 +35,34 @@ def test_landing_spot(desc: str, expected: str | None) -> None:
     assert landing_spot(desc) == expected
 
 
-def test_published_curve_matches_full_dataset() -> None:
-    assert json.loads(OUT_PATH.read_text()) == build(pl.read_parquet(KICKOFFS_PATH))
+@pytest.mark.parametrize(
+    ("desc", "expected"),
+    [
+        ("kicks 65 yards from SEA 35 to end zone, Touchback to the DEN 30.", None),
+        ("kicks 65 yards from DAL 35 to landing zone to end zone, Touchback to the CLE 20.", None),
+        ("kicks 68 yards from MIA 35 to LV -3. 23-D.Laube to LV 25 for 28 yards.", -3),
+        ("kicks 54 yards from BUF 35 to DEN 11. 28-T.Badie to DEN 30 for 19 yards.", 11),
+        ("kicks 15 yards from JAX 35 to 50. 9-A.Player to JAX 48 for 2 yards.", 50),
+        ("kicks 5 yards from JAX 35 to JAX 40, ball declared dead.", 60),
+    ],
+)
+def test_landing_yard(desc: str, expected: int | None) -> None:
+    assert landing_yard(desc) == expected
+
+
+def test_published_files_match_full_dataset() -> None:
+    kickoffs = pl.read_parquet(KICKOFFS_PATH)
+    rows = json.loads(OUT_PATH.read_text())
+    landings = json.loads(LANDINGS_PATH.read_text())
+    assert rows == build(kickoffs)
+    assert json.loads(BOOTSTRAP_PATH.read_text()) == build_bootstrap(kickoffs)
+    assert landings == build_landings(kickoffs)
+    assert sum(map(len, landings.values())) == kickoffs.height
+
+
+def test_every_average_sits_in_its_range_and_seasons_add_up() -> None:
+    for row in json.loads(OUT_PATH.read_text()):
+        assert row["n"] == sum(season["n"] for season in row["seasons"].values())
+        for part in (row, *row["seasons"].values()):
+            low, high = part["range_80"]
+            assert low <= part["avg_opponent_start_ep"] <= high

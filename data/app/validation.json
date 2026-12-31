@@ -55,9 +55,9 @@
     "scored_kickoffs": 4317,
     "scored_games": 464,
     "landing_spot_counts": {
-      "deep": 2983,
+      "deep": 2984,
       "end_zone": 1173,
-      "middle": 161
+      "middle": 160
     },
     "exclusions": {
       "missing_first_scrimmage_ep": 59,
@@ -92,31 +92,31 @@
     }
   },
   "team_model": {
-    "mae_ep": 0.331055,
-    "rmse_ep": 0.43036,
-    "bias_ep": 0.006695
+    "mae_ep": 0.330966,
+    "rmse_ep": 0.430221,
+    "bias_ep": 0.006686
   },
   "league_average": {
-    "mae_ep": 0.329068,
-    "rmse_ep": 0.430315,
-    "bias_ep": 0.008728
+    "mae_ep": 0.32898,
+    "rmse_ep": 0.430223,
+    "bias_ep": 0.008865
   },
   "team_model_minus_league_average": {
-    "mae_ep": 0.001987,
-    "rmse_ep": 4.5e-05,
-    "bias_ep": -0.002034
+    "mae_ep": 0.001986,
+    "rmse_ep": -2e-06,
+    "bias_ep": -0.00218
   },
   "paired_game_bootstrap": {
     "replicates": 2000,
     "seed": 42,
     "model_minus_baseline_80_range": {
       "mae_ep": [
-        -0.00235,
-        0.006269
+        -0.002368,
+        0.006296
       ],
       "rmse_ep": [
-        -0.003134,
-        0.003191
+        -0.003186,
+        0.003159
       ]
     }
   }
