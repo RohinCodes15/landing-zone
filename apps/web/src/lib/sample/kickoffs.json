@@ -96,6 +96,54 @@
     "desc": "18-E.Pineiro kicks 65 yards from SF 35 to end zone, Touchback to the NO 35. ** Injury Update: SF-33-S.Neal has returned to the game."
   },
   {
+    "game_id": "2025_07_ATL_SF",
+    "play_id": 1653,
+    "season": 2025,
+    "week": 7,
+    "kicking_team": "SF",
+    "receiving_team": "ATL",
+    "kick_distance": 50,
+    "return_yards": 16,
+    "touchback": false,
+    "desc": "18-E.Pineiro kicks 50 yards from SF 35 to ATL 15. 35-N.Brooks to ATL 31 for 16 yards (59-C.Robinson)."
+  },
+  {
+    "game_id": "2025_08_MIA_ATL",
+    "play_id": 1335,
+    "season": 2025,
+    "week": 8,
+    "kicking_team": "MIA",
+    "receiving_team": "ATL",
+    "kick_distance": 51,
+    "return_yards": 10,
+    "touchback": false,
+    "desc": "47-R.Patterson kicks 51 yards from MIA 35 to ATL 14. 35-N.Brooks MUFFS catch, and recovers at ATL 18. 35-N.Brooks to ATL 28 for 10 yards (27-E.Bonner; 80-T.Conner)."
+  },
+  {
+    "game_id": "2025_14_TEN_CLE",
+    "play_id": 883,
+    "season": 2025,
+    "week": 14,
+    "kicking_team": "TEN",
+    "receiving_team": "CLE",
+    "kick_distance": 25,
+    "return_yards": 0,
+    "touchback": false,
+    "desc": "6-J.Slye kicks 63 yards from TEN 35 to CLE 2, out of bounds. PENALTY on TEN-6-J.Slye, Kickoff Out of Bounds, placed at CLE 40."
+  },
+  {
+    "game_id": "2025_16_ATL_ARI",
+    "play_id": 1750,
+    "season": 2025,
+    "week": 16,
+    "kicking_team": "ARI",
+    "receiving_team": "ATL",
+    "kick_distance": 25,
+    "return_yards": 0,
+    "touchback": false,
+    "desc": "38-C.Ryland kicks 39 yards from ARI 35 to ATL 26, short of landing zone. PENALTY on ARI-38-C.Ryland, Kickoff Short of Landing Zone, placed at ATL 40."
+  },
+  {
     "game_id": "2026_01_BAL_IND",
     "play_id": 1965,
     "season": 2026,

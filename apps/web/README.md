@@ -2,4 +2,4 @@
 
 Next.js site. Run `npm install`, then `npm run dev` and open http://localhost:3000.
 
-Checks: `npm run lint` and `npm run build`.
+Checks: `npm run lint`, `npm test` and `npm run build`.
