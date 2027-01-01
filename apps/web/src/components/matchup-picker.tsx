@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useState } from "react";
 import { FootballLoader } from "@/components/football-loader";
+import { GameSituation } from "@/components/game-situation";
 import { MatchupResult } from "@/components/matchup-result";
 import { Column } from "@/components/page";
 import { Stage } from "@/components/stage";
@@ -84,6 +85,7 @@ export function MatchupPicker() {
               )}
             </section>
           </TiltCard>
+          <GameSituation />
         </div>
       </Column>
     </div>
