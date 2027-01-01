@@ -83,7 +83,7 @@ export function FootballLoader() {
   }, []);
 
   return (
-    <div aria-hidden="true" className="absolute inset-0 grid place-items-center">
+    <div aria-hidden="true" className="football-loader absolute inset-0 grid place-items-center">
       <canvas ref={ref} width={SIZE * 2} height={SIZE * 2} style={{ width: SIZE, height: SIZE }} />
     </div>
   );

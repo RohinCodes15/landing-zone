@@ -18,7 +18,13 @@ const ValidationScene = dynamic(() => import("@/components/scene/validation-scen
 const WIDE = "stage-fade relative h-[27rem] w-full overflow-hidden sm:h-[36rem] lg:h-[42rem]";
 const INSET = "relative h-[24rem] w-full overflow-hidden rounded-3xl sm:h-[30rem]";
 
-export const HeroStage = () => <Stage className="absolute inset-0" scene={<HeroScene />} />;
+/** The loading ball sits above the headline on a phone and beside it on a wide screen. */
+export const HeroStage = () => (
+  <Stage
+    className="absolute inset-0 [&_.football-loader]:pb-[60svh] lg:[&_.football-loader]:pb-0 lg:[&_.football-loader]:pl-[70vw]"
+    scene={<HeroScene />}
+  />
+);
 
 /** With no 3D view, the sortable table below carries the same ratings. */
 export const TeamsStage = ({ teams }: { teams: readonly TeamPoint[] }) => (
