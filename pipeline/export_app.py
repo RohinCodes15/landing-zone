@@ -364,6 +364,85 @@ def validation_report(result):
     return "\n".join(lines) + "\n"
 
 
+def situation_key(row):
+    margin = -row["score_differential"]
+    if margin < -7:
+        score = "trailing_8_plus"
+    elif margin < 0:
+        score = "trailing_1_to_7"
+    elif margin == 0:
+        score = "tied"
+    elif margin <= 7:
+        score = "leading_1_to_7"
+    else:
+        score = "leading_8_plus"
+
+    wind = row["wind"]
+    if row["roof"] in ("dome", "closed"):
+        weather = "dome"
+    elif row["roof"] not in ("open", "outdoors") or wind is None:
+        weather = "wind_unknown"
+    elif wind < 15:
+        weather = "wind_under_15_mph"
+    else:
+        weather = "wind_15_plus_mph"
+    return score, row["qtr"], weather
+
+
+def situations(eligible, year):
+    # The 35-yard standard touchback rule starts in 2025.
+    rows = [row for row in eligible if row["season"] >= 2025]
+    model = fit(rows, ep_keys, "first_scrimmage_ep")
+    league_ep = model[0]
+    residuals_by_situation = defaultdict(lambda: defaultdict(list))
+    for row in rows:
+        season, spot = row["season"], row["spot"]
+        predicted = start_ep(model, season, spot, row["kicking_team"], row["receiving_team"])
+        residuals_by_situation[situation_key(row)][spot].append(row["first_scrimmage_ep"] - predicted)
+
+    results = []
+    for (score, quarter, weather), residuals in sorted(residuals_by_situation.items()):
+        predictions = {}
+        candidates = []
+        for spot in LEGAL_SPOTS:
+            errors = residuals.get(spot, ())
+            prediction = league_ep[year, spot] + sum(errors) / (len(errors) + RIDGE)
+            predictions[spot] = prediction
+            candidates.append({
+                "landing_spot": spot,
+                "n": len(errors),
+                "estimated_opponent_start_ep": round(prediction, 6),
+            })
+        best = min(predictions, key=predictions.__getitem__)
+        results.append({
+            "score_difference": score,
+            "quarter": quarter,
+            "weather": weather,
+            "best_landing_spot": best,
+            "low_sample": any(candidate["n"] < 20 for candidate in candidates),
+            "landing_spots": candidates,
+        })
+
+    assert sum(candidate["n"] for row in results for candidate in row["landing_spots"]) == len(rows)
+    return {
+        "source": str(SOURCE),
+        "training_seasons": sorted({row["season"] for row in rows}),
+        "prediction_season": year,
+        "method": (
+            "Score difference is kicking-team score minus receiving-team score. "
+            "Dome includes closed roofs. Open roofs use outdoor wind bins. Missing "
+            "wind outdoors stays separate. Quarter 5 is overtime. Only observed situations are shown. "
+            "For standard 35-yard kickoffs with recorded first-scrimmage EP, adjust for season, "
+            "landing spot, kicking team, and receiving team. Add each situation's mean residual "
+            "for that spot to the prediction-season league estimate, shrinking the adjustment "
+            "toward zero with 25 league-average kicks. The lowest predicted opponent EP wins. "
+            "Low sample means at least one candidate spot has fewer than 20 observations. "
+            "These estimates describe observed kickoffs and do not identify causal effects."
+        ),
+        "situations": results,
+    }
+
+
 def main():
     full = pl.read_parquet(SOURCE).sort(["season", "week", "game_id", "play_id"])
     rows = full.to_dicts()
@@ -382,6 +461,7 @@ def main():
         ),
         "validation": validation_data,
         "summary": summary(eligible, rows),
+        "situations": situations(eligible, year),
     }
     assert len(exports["matchups"]) == len(teams) * (len(teams) - 1)
     assert len(exports["summary"]["team_seasons"]) == len(teams) * len({row["season"] for row in rows})
