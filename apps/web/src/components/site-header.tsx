@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ViewToggle } from "@/components/view-toggle";
 
 const NAV_LINKS = [
   { href: "/matchup", label: "Matchup" },
@@ -8,12 +9,12 @@ const NAV_LINKS = [
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-current/15">
+    <header style={{ viewTransitionName: "site-header" }} className="relative z-20 bg-night/80">
       <nav
         aria-label="Main"
-        className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-4"
+        className="mx-auto flex min-h-18 max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4 sm:px-6"
       >
-        <Link href="/" className="font-semibold">
+        <Link href="/" className="mr-auto font-display text-lg font-extrabold">
           Landing Zone
         </Link>
         <ul className="flex gap-5">
@@ -25,6 +26,7 @@ export function SiteHeader() {
             </li>
           ))}
         </ul>
+        <ViewToggle />
       </nav>
     </header>
   );

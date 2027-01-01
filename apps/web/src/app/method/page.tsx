@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Column, Page } from "@/components/page";
+import { BootstrapStage, ValidationStage } from "@/components/scene-stages";
+import { BOOTSTRAP } from "@/lib/bootstrap";
 import { count } from "@/lib/format";
 import validation from "../../../../../data/app/validation.json";
 
@@ -11,7 +14,12 @@ const range = validation.paired_game_bootstrap.model_minus_baseline_80_range;
 const holdout = test.seasons_and_weeks[0];
 const holdoutWeeks = `weeks ${holdout.weeks[0]} to ${holdout.weeks.at(-1)} of ${holdout.season}`;
 
-const points = (value: number) => value.toFixed(3);
+const pointsFormat = new Intl.NumberFormat("en-US", {
+  minimumFractionDigits: 3,
+  maximumFractionDigits: 3,
+  signDisplay: "negative",
+});
+const points = (value: number) => pointsFormat.format(value);
 const signedPoints = (value: number) => (value > 0 ? "+" : "") + points(value);
 
 const ERRORS = [
@@ -19,12 +27,18 @@ const ERRORS = [
   { label: "Typical miss, counting big misses more", key: "rmse_ep" },
 ] as const;
 
+const PAIRS = ERRORS.map(({ label, key }) => ({
+  label,
+  teamModel: teamModel[key],
+  leagueAverage: leagueAverage[key],
+}));
+
 const teamModelWins = ERRORS.every(({ key }) => range[key][1] < 0);
 
 function Section({ id, title, children }: { id?: string; title: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="mt-10 max-w-2xl space-y-4">
-      <h2 className="text-lg font-semibold">{title}</h2>
+    <section id={id} className="mt-14 max-w-2xl space-y-4 text-lg">
+      <h2 className="text-2xl font-bold">{title}</h2>
       {children}
     </section>
   );
@@ -33,8 +47,9 @@ function Section({ id, title, children }: { id?: string; title: string; children
 /** Adapted from docs/submission/method.md. Claims that no published file supports are left out. */
 export default function MethodPage() {
   return (
-    <>
-      <h1 className="text-2xl font-semibold">Method</h1>
+    <Page>
+      <Column className="pt-10">
+      <h1 className="text-3xl font-bold sm:text-4xl">Method</h1>
 
       <Section title="Data">
         <p>
@@ -60,6 +75,24 @@ export default function MethodPage() {
           edge in points per game compared with a touchback to the 35-yard line.
         </p>
       </Section>
+
+      <Section title="How we work out a range">
+        <p>
+          An average from one set of games could have come out a little higher or lower. To see how much,
+          we draw a new set of games at random from the real ones, work out the average again, and repeat
+          that {count(BOOTSTRAP.replicates)} times. The 80% range is where the middle 80% of those averages
+          fall.
+        </p>
+      </Section>
+      <div className="mt-6">
+        <BootstrapStage />
+      </div>
+      <p className="mt-4 max-w-2xl text-mist">
+        Each dot is one real redraw of the {BOOTSTRAP.season} games, placed at its average for the Deep
+        Landing Zone. {count(BOOTSTRAP.draws.length)} of the {count(BOOTSTRAP.replicates)} are shown. The
+        average is {points(BOOTSTRAP.average)} expected points, and the shaded range runs
+        from {points(BOOTSTRAP.low)} to {points(BOOTSTRAP.high)}.
+      </p>
 
       <Section title="How we adjust for each team">
         <p>
@@ -87,7 +120,12 @@ export default function MethodPage() {
             ? "The team model predicted better than league averages."
             : "The team model did not predict better than league averages."}
         </p>
-        <table className="w-full text-left text-sm">
+      </Section>
+      <div className="mt-6">
+        <ValidationStage pairs={PAIRS} />
+      </div>
+      <div className="mt-6 max-w-2xl space-y-4 text-lg">
+        <table className="w-full text-left text-base">
           <caption className="pb-2 text-left">
             Prediction error in expected points per kick. Lower is better.
           </caption>
@@ -119,7 +157,7 @@ export default function MethodPage() {
           This test covers the spot each kick reached. It cannot show what would have happened at
           another spot, so it does not confirm the matchup recommendations or their likely ranges.
         </p>
-      </Section>
+      </div>
 
       <Section title="Limits">
         <p>
@@ -140,6 +178,7 @@ export default function MethodPage() {
           announcements. Built for the AQX Datathon.
         </p>
       </Section>
-    </>
+      </Column>
+    </Page>
   );
 }

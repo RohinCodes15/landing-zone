@@ -11,7 +11,7 @@ export function TargetTable({ matchups }: { matchups: readonly Matchup[] }) {
     <table className="mt-3 w-full table-fixed text-left">
       <caption className="max-w-2xl pb-4 text-left text-sm">
         Expected edge is points saved per game compared to a touchback to the 35-yard line, based on 2026
-        kickoffs. Gray is the likely range, the solid line is a touchback, and each hash mark is half a
+        kickoffs. The pale bar is the likely range, the bright mark is the edge, the solid line is a touchback, and each hash mark is half a
         point.
       </caption>
       <thead>

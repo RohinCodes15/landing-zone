@@ -53,7 +53,7 @@ export function TeamTable({ teams }: { teams: readonly TeamRating[] }) {
       <caption className="pb-4 text-left text-sm">
         The center line is an average team. Each hash mark is one yard per return.
       </caption>
-      <thead className="sticky top-0 z-10 bg-background">
+      <thead className="sticky top-0 z-10 bg-night">
         <tr className="align-bottom">
           {COLUMNS.map((column) => {
             const active = column.key === sort.key;
