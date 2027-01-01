@@ -1,3 +1,5 @@
 data/raw/
 # Turbopack build cache, written here because turbopack.root is the repo root
 /.next/
+.vercel
+.env*

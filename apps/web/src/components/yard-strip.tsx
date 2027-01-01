@@ -41,7 +41,7 @@ export function YardStrip({ value, reach }: { value: number; reach: number }) {
         y={5}
         width={Math.abs(value)}
         height={10}
-        className={value > 0 ? "fill-emerald-600" : "fill-current/50"}
+        className={value > 0 ? "fill-ice" : "fill-current/50"}
       />
     </Strip>
   );

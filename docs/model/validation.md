@@ -1,28 +1,24 @@
 # Kickoff model validation
 
-The team model had higher mean absolute error and higher root mean squared error than the league-average baseline on the 2026 holdout.
+The holdout scored 543 kickoffs across 61 games.
 
-## Split and eligibility
-
-| Partition | Seasons and weeks | Candidate kicks | Scored kicks | Scored games |
+| Partition | Weeks | Candidate kicks | Scored kicks | Scored games |
 | --- | --- | ---: | ---: | ---: |
 | Train | All available 2025 and 2026 weeks 1–12 | 4,693 | 4,317 | 464 |
-| Test | 2026 weeks 13–16, through the last available week | 600 | 543 | 61 |
+| Test | 2026 weeks 13–16 | 600 | 543 | 61 |
 
-The source is [the processed kickoff dataset](../../data/processed/kickoffs.parquet). Eligible plays were standard 35-yard-line kicks classified by the app as end zone, deep, or middle with finite receiving-team first-scrimmage EP. This excludes penalty and unknown buckets and plays without a recorded drive start, which can include return touchdowns or lost fumbles. The held-out set contained 113 end-zone, 408 deep, and 22 middle kicks.
+Eligible kicks started at the kicking team's 35, landed in the end zone, deep, or middle, and had recorded first-scrimmage EP. Return touchdowns and lost fumbles can lack that outcome.
 
-## Models and results
-
-The team model predicts receiving-team first-scrimmage EP for the **observed** landing spot. It fits an intercept for each season and spot, plus kicking-team and receiving-team effects for each spot. A ridge penalty of 25 shrinks each team effect toward zero. The baseline uses the training league mean EP for the same season and spot. Both models were fit on training plays only and scored on the same held-out kicks.
+The model predicts receiving-team start EP at the observed spot. It fits season-by-spot intercepts and crossed team effects by spot with a ridge penalty of 25. The baseline uses the league mean by season and spot. Both use training data only.
 
 | Metric (EP per kick) | Team model | League average | Difference (team − league) | 80% range for difference |
 | --- | ---: | ---: | ---: | ---: |
-| MAE | 0.331055 | 0.329068 | +0.001987 | [-0.002350, +0.006269] |
-| RMSE | 0.430360 | 0.430315 | +0.000045 | [-0.003134, +0.003191] |
-| Mean prediction error | +0.006695 | +0.008728 | -0.002034 | |
+| MAE | 0.330966 | 0.328980 | +0.001986 | [-0.002368, +0.006296] |
+| RMSE | 0.430221 | 0.430223 | -0.000002 | [-0.003186, +0.003159] |
+| Mean prediction error | 0.006686 | 0.008865 | -0.002180 | |
 
-The ranges are the 10th and 90th percentiles from 2,000 paired resamples of whole held-out games with the fitted models held fixed. Negative MAE and RMSE differences favor the team model. Mean prediction error is predicted minus observed EP.
+Ranges use the 10th and 90th percentiles of 2,000 paired whole-game resamples with fixed fits. Negative MAE and RMSE differences favor the team model. Mean prediction error is predicted EP minus observed EP.
 
-This holdout measures drive-start EP accuracy at observed spots. Since each kickoff has one observed landing spot, the data cannot measure what would have happened at an alternate spot or validate the matchup recommendation ranges.
+Each kickoff has one observed spot. This holdout measures predictive accuracy at that spot. Alternate spots and matchup recommendation ranges cannot be validated from these outcomes.
 
 [Machine-readable results](../../data/app/validation.json)

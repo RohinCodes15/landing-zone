@@ -13,7 +13,7 @@ export function RangeStrip({ edge, low, high }: Pick<Matchup, "edge" | "low" | "
         d={`M${edge} 3V17`}
         vectorEffect="non-scaling-stroke"
         strokeWidth={5}
-        className="stroke-emerald-600"
+        className="stroke-lamp"
       />
     </Strip>
   );

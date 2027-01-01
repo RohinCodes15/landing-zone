@@ -9,6 +9,15 @@ export const LANDING_SPOT_LABELS: Record<LandingSpot, string> = {
   out_of_bounds: "Out of Bounds",
 };
 
+/** Chart tags from docs/submission/labels.md. */
+export const SHORT_LABELS: Record<LandingSpot, string> = {
+  end_zone: "End Zone",
+  deep: "Deep Zone",
+  middle: "Mid Zone",
+  short: "Short",
+  out_of_bounds: "Out of Bounds",
+};
+
 /** Yard lines here must match DEEP_EDGE and LANDING_ZONE_EDGE in landing-spot.ts. */
 export const LANDING_SPOT_DETAILS: Record<LandingSpot, { where: string; rule: string }> = {
   end_zone: {

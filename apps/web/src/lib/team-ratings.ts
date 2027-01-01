@@ -7,14 +7,19 @@ export type TeamRating = {
   name: string;
   returnStrength: number;
   coverage: number;
+  /** Returned kickoffs only, not every kickoff. */
+  returnCount: number;
+  coverageCount: number;
 };
 
 export function loadTeamRatings(): readonly TeamRating[] {
-  return ratings.map(({ team, return_strength, coverage_strength }) => ({
+  return ratings.map(({ team, return_strength, coverage_strength, return_n, coverage_n }) => ({
     code: team,
     name: teamName(team),
     returnStrength: return_strength,
     coverage: coverage_strength,
+    returnCount: return_n,
+    coverageCount: coverage_n,
   }));
 }
 

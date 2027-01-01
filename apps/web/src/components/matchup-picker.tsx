@@ -1,10 +1,21 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useState } from "react";
+import { FootballLoader } from "@/components/football-loader";
 import { MatchupResult } from "@/components/matchup-result";
+import { Column } from "@/components/page";
+import { Stage } from "@/components/stage";
+import { TiltCard } from "@/components/tilt-card";
 import { MATCHUPS } from "@/lib/matchups";
 import { TEAMS, teamName } from "@/lib/teams";
 import type { TeamCode } from "@/lib/teams";
+import { useViewMode } from "@/lib/view-mode";
+
+const MatchupScene = dynamic(() => import("@/components/scene/matchup-scene"), {
+  ssr: false,
+  loading: () => <FootballLoader />,
+});
 
 type Choice = TeamCode | "";
 
@@ -25,7 +36,7 @@ function TeamSelect({
       <select
         value={value}
         onChange={(event) => onChange(event.target.value as Choice)}
-        className="mt-1 block w-full border border-current/40 bg-background p-2 text-base font-normal text-foreground"
+        className="mt-1 block w-full rounded-lg border border-chalk/50 bg-stand p-3 text-base font-normal text-chalk"
       >
         <option value="">Choose a team</option>
         {TEAMS.map(({ code, name }) => (
@@ -43,22 +54,38 @@ export function MatchupPicker() {
   const [opponent, setOpponent] = useState<Choice>("");
   const matchup = MATCHUPS.find((row) => row.kicking === kicking && row.opponent === opponent);
 
+  const flat = useViewMode() === "2d";
+
   return (
-    <div className="mt-6 max-w-3xl">
-      <div className="grid gap-4 sm:grid-cols-2">
-        <TeamSelect label="Kicking team" value={kicking} unavailable={opponent} onChange={setKicking} />
-        <TeamSelect label="Opponent" value={opponent} unavailable={kicking} onChange={setOpponent} />
+    <div className="sky relative lg:min-h-[52rem]">
+      <div className="lg:absolute lg:inset-0">
+        <Stage
+          className="relative h-[24rem] w-full overflow-hidden [mask-image:linear-gradient(#000_90%,transparent)] sm:h-[30rem] lg:sticky lg:top-0 lg:h-svh lg:max-h-full"
+          scene={<MatchupScene matchup={matchup} />}
+        />
       </div>
-      <section aria-live="polite" className="mt-6 border border-current/15 p-4">
-        <h2 className="font-semibold">
-          {matchup ? `${teamName(kicking)} kicking to ${teamName(opponent)}` : "Matchup result"}
-        </h2>
-        {matchup ? (
-          <MatchupResult matchup={matchup} opponentName={teamName(opponent)} />
-        ) : (
-          <p className="mt-1 text-sm">Choose both teams to see the matchup.</p>
-        )}
-      </section>
+      <Column className={`relative ${flat ? "pt-10" : "-mt-10 lg:pointer-events-none lg:mt-0 lg:pt-10"}`}>
+        <div className="space-y-5 lg:pointer-events-auto lg:max-w-md">
+          <h1 className="text-3xl font-bold sm:text-4xl">Matchup</h1>
+          <p className="text-lg">Pick the team kicking off and the team it is kicking to.</p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <TeamSelect label="Kicking team" value={kicking} unavailable={opponent} onChange={setKicking} />
+            <TeamSelect label="Opponent" value={opponent} unavailable={kicking} onChange={setOpponent} />
+          </div>
+          <TiltCard className={`p-6 ${matchup?.closeCall ? "close-call" : ""}`}>
+            <section aria-live="polite">
+              <h2 className="text-lg font-bold">
+                {matchup ? `${teamName(kicking)} kicking to ${teamName(opponent)}` : "Matchup result"}
+              </h2>
+              {matchup ? (
+                <MatchupResult matchup={matchup} opponentName={teamName(opponent)} />
+              ) : (
+                <p className="mt-1 text-mist">Choose both teams to see the matchup.</p>
+              )}
+            </section>
+          </TiltCard>
+        </div>
+      </Column>
     </div>
   );
 }

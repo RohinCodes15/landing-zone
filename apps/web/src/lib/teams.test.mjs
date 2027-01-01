@@ -10,3 +10,7 @@ test("teams.json rates each of the 32 named teams once", () => {
     TEAMS.map(({ code }) => code).sort(),
   );
 });
+
+test("every team has a hex color", () => {
+  for (const { code, color } of TEAMS) assert.match(color, /^#[0-9a-f]{6}$/, code);
+});

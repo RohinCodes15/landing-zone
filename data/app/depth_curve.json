@@ -1,22 +1,197 @@
 [
   {
     "landing_spot": "end_zone",
-    "avg_opponent_start_ep": 1.091105
+    "avg_opponent_start_ep": 1.069077,
+    "range_80": [
+      1.060406,
+      1.07796
+    ],
+    "n": 3487,
+    "low_sample": false,
+    "seasons": {
+      "2024": {
+        "avg_opponent_start_ep": 1.054244,
+        "range_80": [
+          1.044046,
+          1.064439
+        ],
+        "n": 2192,
+        "low_sample": false
+      },
+      "2025": {
+        "avg_opponent_start_ep": 1.106588,
+        "range_80": [
+          1.086664,
+          1.12669
+        ],
+        "n": 787,
+        "low_sample": false
+      },
+      "2026": {
+        "avg_opponent_start_ep": 1.074969,
+        "range_80": [
+          1.047681,
+          1.100475
+        ],
+        "n": 508,
+        "low_sample": false
+      }
+    }
   },
   {
     "landing_spot": "deep",
-    "avg_opponent_start_ep": 1.026336
+    "avg_opponent_start_ep": 1.058069,
+    "range_80": [
+      1.047876,
+      1.068704
+    ],
+    "n": 3987,
+    "low_sample": false,
+    "seasons": {
+      "2024": {
+        "avg_opponent_start_ep": 1.058598,
+        "range_80": [
+          1.028019,
+          1.088186
+        ],
+        "n": 564,
+        "low_sample": false
+      },
+      "2025": {
+        "avg_opponent_start_ep": 1.059709,
+        "range_80": [
+          1.043145,
+          1.076005
+        ],
+        "n": 1760,
+        "low_sample": false
+      },
+      "2026": {
+        "avg_opponent_start_ep": 1.056156,
+        "range_80": [
+          1.040196,
+          1.071117
+        ],
+        "n": 1663,
+        "low_sample": false
+      }
+    }
   },
   {
     "landing_spot": "middle",
-    "avg_opponent_start_ep": 0.998402
+    "avg_opponent_start_ep": 1.174625,
+    "range_80": [
+      1.1354,
+      1.210711
+    ],
+    "n": 216,
+    "low_sample": false,
+    "seasons": {
+      "2024": {
+        "avg_opponent_start_ep": 1.191796,
+        "range_80": [
+          1.068657,
+          1.315491
+        ],
+        "n": 23,
+        "low_sample": false
+      },
+      "2025": {
+        "avg_opponent_start_ep": 1.16093,
+        "range_80": [
+          1.107389,
+          1.213486
+        ],
+        "n": 112,
+        "low_sample": false
+      },
+      "2026": {
+        "avg_opponent_start_ep": 1.188685,
+        "range_80": [
+          1.127683,
+          1.247958
+        ],
+        "n": 81,
+        "low_sample": false
+      }
+    }
   },
   {
     "landing_spot": "short",
-    "avg_opponent_start_ep": 1.769297
+    "avg_opponent_start_ep": 1.523748,
+    "range_80": [
+      1.477376,
+      1.569063
+    ],
+    "n": 109,
+    "low_sample": false,
+    "seasons": {
+      "2024": {
+        "avg_opponent_start_ep": 1.684475,
+        "range_80": [
+          1.607549,
+          1.764184
+        ],
+        "n": 21,
+        "low_sample": false
+      },
+      "2025": {
+        "avg_opponent_start_ep": 1.483729,
+        "range_80": [
+          1.412292,
+          1.548067
+        ],
+        "n": 46,
+        "low_sample": false
+      },
+      "2026": {
+        "avg_opponent_start_ep": 1.487214,
+        "range_80": [
+          1.397702,
+          1.568825
+        ],
+        "n": 42,
+        "low_sample": false
+      }
+    }
   },
   {
     "landing_spot": "out_of_bounds",
-    "avg_opponent_start_ep": 1.783171
+    "avg_opponent_start_ep": 1.453421,
+    "range_80": [
+      1.387074,
+      1.515492
+    ],
+    "n": 77,
+    "low_sample": false,
+    "seasons": {
+      "2024": {
+        "avg_opponent_start_ep": 1.358155,
+        "range_80": [
+          1.215659,
+          1.502011
+        ],
+        "n": 14,
+        "low_sample": true
+      },
+      "2025": {
+        "avg_opponent_start_ep": 1.350739,
+        "range_80": [
+          1.24582,
+          1.445512
+        ],
+        "n": 37,
+        "low_sample": false
+      },
+      "2026": {
+        "avg_opponent_start_ep": 1.650844,
+        "range_80": [
+          1.586148,
+          1.716626
+        ],
+        "n": 26,
+        "low_sample": false
+      }
+    }
   }
 ]
