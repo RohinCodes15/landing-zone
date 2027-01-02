@@ -73,16 +73,17 @@
           13,
           14,
           15,
-          16
+          16,
+          17
         ]
       }
     ],
-    "candidate_kickoffs": 600,
-    "scored_kickoffs": 543,
-    "scored_games": 61,
+    "candidate_kickoffs": 616,
+    "scored_kickoffs": 559,
+    "scored_games": 62,
     "landing_spot_counts": {
-      "deep": 408,
-      "end_zone": 113,
+      "deep": 423,
+      "end_zone": 114,
       "middle": 22
     },
     "exclusions": {
@@ -92,31 +93,31 @@
     }
   },
   "team_model": {
-    "mae_ep": 0.330966,
-    "rmse_ep": 0.430221,
-    "bias_ep": 0.006686
+    "mae_ep": 0.328607,
+    "rmse_ep": 0.427267,
+    "bias_ep": 0.00548
   },
   "league_average": {
-    "mae_ep": 0.32898,
-    "rmse_ep": 0.430223,
-    "bias_ep": 0.008865
+    "mae_ep": 0.327451,
+    "rmse_ep": 0.427975,
+    "bias_ep": 0.009111
   },
   "team_model_minus_league_average": {
-    "mae_ep": 0.001986,
-    "rmse_ep": -2e-06,
-    "bias_ep": -0.00218
+    "mae_ep": 0.001156,
+    "rmse_ep": -0.000708,
+    "bias_ep": -0.003631
   },
   "paired_game_bootstrap": {
     "replicates": 2000,
     "seed": 42,
     "model_minus_baseline_80_range": {
       "mae_ep": [
-        -0.002368,
-        0.006296
+        -0.003233,
+        0.00556
       ],
       "rmse_ep": [
-        -0.003186,
-        0.003159
+        -0.004028,
+        0.002576
       ]
     }
   }

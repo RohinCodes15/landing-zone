@@ -1,225 +1,225 @@
 [
   {
     "team": "ARI",
-    "return_strength": -0.135748,
-    "coverage_strength": -1.239648,
+    "return_strength": -0.133847,
+    "coverage_strength": -1.240129,
     "return_n": 180,
     "coverage_n": 120
   },
   {
     "team": "ATL",
-    "return_strength": -0.989106,
-    "coverage_strength": -1.445147,
+    "return_strength": -0.987465,
+    "coverage_strength": -1.446164,
     "return_n": 167,
     "coverage_n": 135
   },
   {
     "team": "BAL",
-    "return_strength": -0.298126,
-    "coverage_strength": -0.574775,
-    "return_n": 179,
-    "coverage_n": 160
+    "return_strength": -0.365909,
+    "coverage_strength": -0.620035,
+    "return_n": 187,
+    "coverage_n": 168
   },
   {
     "team": "BUF",
-    "return_strength": 1.660882,
-    "coverage_strength": -0.274293,
+    "return_strength": 1.661121,
+    "coverage_strength": -0.27871,
     "return_n": 161,
     "coverage_n": 206
   },
   {
     "team": "CAR",
-    "return_strength": -1.422253,
-    "coverage_strength": 1.655707,
+    "return_strength": -1.422306,
+    "coverage_strength": 1.655432,
     "return_n": 172,
     "coverage_n": 178
   },
   {
     "team": "CHI",
-    "return_strength": -0.142934,
-    "coverage_strength": 0.469775,
+    "return_strength": -0.142007,
+    "coverage_strength": 0.46967,
     "return_n": 152,
     "coverage_n": 173
   },
   {
     "team": "CIN",
-    "return_strength": 0.251194,
-    "coverage_strength": 0.003159,
-    "return_n": 189,
-    "coverage_n": 172
+    "return_strength": 0.28987,
+    "coverage_strength": 0.073616,
+    "return_n": 197,
+    "coverage_n": 180
   },
   {
     "team": "CLE",
-    "return_strength": -1.327269,
-    "coverage_strength": -0.945209,
+    "return_strength": -1.327273,
+    "coverage_strength": -0.95034,
     "return_n": 164,
     "coverage_n": 135
   },
   {
     "team": "DAL",
-    "return_strength": 0.588236,
-    "coverage_strength": 1.326137,
+    "return_strength": 0.587748,
+    "coverage_strength": 1.324844,
     "return_n": 184,
     "coverage_n": 189
   },
   {
     "team": "DEN",
-    "return_strength": -0.845006,
-    "coverage_strength": 0.14767,
+    "return_strength": -0.844833,
+    "coverage_strength": 0.148299,
     "return_n": 137,
     "coverage_n": 167
   },
   {
     "team": "DET",
-    "return_strength": 0.484243,
-    "coverage_strength": 0.052023,
+    "return_strength": 0.48448,
+    "coverage_strength": 0.050936,
     "return_n": 136,
     "coverage_n": 159
   },
   {
     "team": "GB",
-    "return_strength": -0.234926,
-    "coverage_strength": 0.072683,
+    "return_strength": -0.234678,
+    "coverage_strength": 0.07213,
     "return_n": 147,
     "coverage_n": 188
   },
   {
     "team": "HOU",
-    "return_strength": -0.163561,
-    "coverage_strength": -0.110081,
+    "return_strength": -0.164504,
+    "coverage_strength": -0.114189,
     "return_n": 157,
     "coverage_n": 190
   },
   {
     "team": "IND",
-    "return_strength": 1.357546,
-    "coverage_strength": -0.892042,
+    "return_strength": 1.359149,
+    "coverage_strength": -0.89336,
     "return_n": 158,
     "coverage_n": 161
   },
   {
     "team": "JAX",
-    "return_strength": 0.58432,
-    "coverage_strength": -0.728389,
+    "return_strength": 0.587082,
+    "coverage_strength": -0.728741,
     "return_n": 145,
     "coverage_n": 149
   },
   {
     "team": "KC",
-    "return_strength": 0.235678,
-    "coverage_strength": -0.158321,
+    "return_strength": 0.23685,
+    "coverage_strength": -0.159798,
     "return_n": 161,
     "coverage_n": 168
   },
   {
     "team": "LA",
-    "return_strength": -0.705534,
-    "coverage_strength": 1.883144,
+    "return_strength": -0.705788,
+    "coverage_strength": 1.881561,
     "return_n": 160,
     "coverage_n": 115
   },
   {
     "team": "LAC",
-    "return_strength": -1.303547,
-    "coverage_strength": -0.30586,
+    "return_strength": -1.304277,
+    "coverage_strength": -0.306643,
     "return_n": 159,
     "coverage_n": 154
   },
   {
     "team": "LV",
-    "return_strength": 1.24361,
-    "coverage_strength": 0.047007,
+    "return_strength": 1.242995,
+    "coverage_strength": 0.046221,
     "return_n": 151,
     "coverage_n": 127
   },
   {
     "team": "MIA",
-    "return_strength": 0.26732,
-    "coverage_strength": -1.390099,
+    "return_strength": 0.271675,
+    "coverage_strength": -1.38976,
     "return_n": 169,
     "coverage_n": 106
   },
   {
     "team": "MIN",
-    "return_strength": 0.316443,
-    "coverage_strength": -0.350839,
+    "return_strength": 0.316139,
+    "coverage_strength": -0.351285,
     "return_n": 128,
     "coverage_n": 141
   },
   {
     "team": "NE",
-    "return_strength": -0.752836,
-    "coverage_strength": 0.767559,
+    "return_strength": -0.751908,
+    "coverage_strength": 0.767689,
     "return_n": 157,
     "coverage_n": 157
   },
   {
     "team": "NO",
-    "return_strength": -0.951351,
-    "coverage_strength": -0.118007,
+    "return_strength": -0.949893,
+    "coverage_strength": -0.11896,
     "return_n": 178,
     "coverage_n": 166
   },
   {
     "team": "NYG",
-    "return_strength": 1.242269,
-    "coverage_strength": 0.858623,
+    "return_strength": 1.242164,
+    "coverage_strength": 0.858169,
     "return_n": 169,
     "coverage_n": 143
   },
   {
     "team": "NYJ",
-    "return_strength": 2.453761,
-    "coverage_strength": 0.204131,
+    "return_strength": 2.45487,
+    "coverage_strength": 0.204912,
     "return_n": 151,
     "coverage_n": 155
   },
   {
     "team": "PHI",
-    "return_strength": -1.451751,
-    "coverage_strength": 0.941844,
+    "return_strength": -1.451293,
+    "coverage_strength": 0.941837,
     "return_n": 173,
     "coverage_n": 163
   },
   {
     "team": "PIT",
-    "return_strength": -1.722508,
-    "coverage_strength": -0.196099,
+    "return_strength": -1.716898,
+    "coverage_strength": -0.196041,
     "return_n": 155,
     "coverage_n": 173
   },
   {
     "team": "SEA",
-    "return_strength": 1.29945,
-    "coverage_strength": 0.542708,
+    "return_strength": 1.299772,
+    "coverage_strength": 0.542761,
     "return_n": 133,
     "coverage_n": 201
   },
   {
     "team": "SF",
-    "return_strength": 0.465555,
-    "coverage_strength": -0.449237,
+    "return_strength": 0.46582,
+    "coverage_strength": -0.450074,
     "return_n": 144,
     "coverage_n": 180
   },
   {
     "team": "TB",
-    "return_strength": -0.374738,
-    "coverage_strength": -0.80269,
+    "return_strength": -0.371897,
+    "coverage_strength": -0.804227,
     "return_n": 156,
     "coverage_n": 158
   },
   {
     "team": "TEN",
-    "return_strength": -0.279773,
-    "coverage_strength": 0.114294,
+    "return_strength": -0.277847,
+    "coverage_strength": 0.115941,
     "return_n": 173,
     "coverage_n": 123
   },
   {
     "team": "WAS",
-    "return_strength": 0.650459,
-    "coverage_strength": 0.894272,
+    "return_strength": 0.652887,
+    "coverage_strength": 0.894437,
     "return_n": 172,
     "coverage_n": 205
   }

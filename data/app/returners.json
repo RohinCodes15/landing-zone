@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "data/processed/returners.parquet",
-  "source_commit": "bcb95538f7d02073b5bc3b6e711b70d64226857d",
+  "source_commit": "faa4874feef7e218ac9d40aed3427fc703c9743d",
   "method": "Rank-one returner by return count for each team in the latest source season. Average start is measured from the receiving team's own goal line. EP added per return is mean first-scrimmage EP minus the league mean on returns in the same season and landing bucket. Unclassified kicks form a separate bucket. Only returns with recorded first-scrimmage EP enter the EP metric.",
   "returners": [
     {
@@ -10,7 +10,7 @@
       "returner_name": "D.Duvernay",
       "returns": 28,
       "avg_start_yardline": 29.26,
-      "ep_added_per_return": -0.008145,
+      "ep_added_per_return": -0.008071,
       "ep_scored_returns": 27
     },
     {
@@ -19,7 +19,7 @@
       "returner_name": "K.Herbert",
       "returns": 30,
       "avg_start_yardline": 30.4,
-      "ep_added_per_return": 0.150323,
+      "ep_added_per_return": 0.150396,
       "ep_scored_returns": 30
     },
     {
@@ -28,7 +28,7 @@
       "returner_name": "R.Ali",
       "returns": 16,
       "avg_start_yardline": 30.25,
-      "ep_added_per_return": -0.07212,
+      "ep_added_per_return": -0.072057,
       "ep_scored_returns": 16
     },
     {
@@ -37,7 +37,7 @@
       "returner_name": "G.Dortch",
       "returns": 34,
       "avg_start_yardline": 32.36,
-      "ep_added_per_return": 0.147214,
+      "ep_added_per_return": 0.14724,
       "ep_scored_returns": 33
     },
     {
@@ -46,7 +46,7 @@
       "returner_name": "A.Tyus",
       "returns": 31,
       "avg_start_yardline": 30.14,
-      "ep_added_per_return": 0.009136,
+      "ep_added_per_return": 0.009212,
       "ep_scored_returns": 29
     },
     {
@@ -55,17 +55,17 @@
       "returner_name": "Z.Thomas",
       "returns": 45,
       "avg_start_yardline": 29.09,
-      "ep_added_per_return": -0.039892,
+      "ep_added_per_return": -0.039842,
       "ep_scored_returns": 45
     },
     {
       "team": "CIN",
       "returner_id": "00-0040785",
       "returner_name": "D.Meyers",
-      "returns": 50,
-      "avg_start_yardline": 28.48,
-      "ep_added_per_return": -0.067001,
-      "ep_scored_returns": 50
+      "returns": 58,
+      "avg_start_yardline": 28.93,
+      "ep_added_per_return": -0.024063,
+      "ep_scored_returns": 58
     },
     {
       "team": "CLE",
@@ -73,7 +73,7 @@
       "returner_name": "M.Corley",
       "returns": 21,
       "avg_start_yardline": 30.21,
-      "ep_added_per_return": 0.006184,
+      "ep_added_per_return": 0.006242,
       "ep_scored_returns": 19
     },
     {
@@ -82,7 +82,7 @@
       "returner_name": "K.Turpin",
       "returns": 40,
       "avg_start_yardline": 29.49,
-      "ep_added_per_return": 0.090286,
+      "ep_added_per_return": 0.090354,
       "ep_scored_returns": 39
     },
     {
@@ -91,7 +91,7 @@
       "returner_name": "T.Badie",
       "returns": 18,
       "avg_start_yardline": 26.5,
-      "ep_added_per_return": -0.29883,
+      "ep_added_per_return": -0.298749,
       "ep_scored_returns": 18
     },
     {
@@ -100,7 +100,7 @@
       "returner_name": "J.Saylors",
       "returns": 21,
       "avg_start_yardline": 30.52,
-      "ep_added_per_return": 0.099523,
+      "ep_added_per_return": 0.099592,
       "ep_scored_returns": 21
     },
     {
@@ -109,7 +109,7 @@
       "returner_name": "S.Moore",
       "returns": 22,
       "avg_start_yardline": 31.18,
-      "ep_added_per_return": 0.00826,
+      "ep_added_per_return": 0.008327,
       "ep_scored_returns": 22
     },
     {
@@ -118,7 +118,7 @@
       "returner_name": "T.Smith",
       "returns": 22,
       "avg_start_yardline": 26.82,
-      "ep_added_per_return": -0.062371,
+      "ep_added_per_return": -0.062304,
       "ep_scored_returns": 22
     },
     {
@@ -127,7 +127,7 @@
       "returner_name": "S.McGowan",
       "returns": 30,
       "avg_start_yardline": 30.37,
-      "ep_added_per_return": 0.023444,
+      "ep_added_per_return": 0.023413,
       "ep_scored_returns": 30
     },
     {
@@ -136,7 +136,7 @@
       "returner_name": "J.Cameron",
       "returns": 24,
       "avg_start_yardline": 30.79,
-      "ep_added_per_return": -0.125958,
+      "ep_added_per_return": -0.125923,
       "ep_scored_returns": 24
     },
     {
@@ -145,7 +145,7 @@
       "returner_name": "E.Johnson",
       "returns": 26,
       "avg_start_yardline": 31.25,
-      "ep_added_per_return": 0.03282,
+      "ep_added_per_return": 0.032874,
       "ep_scored_returns": 24
     },
     {
@@ -154,7 +154,7 @@
       "returner_name": "R.Rivers",
       "returns": 16,
       "avg_start_yardline": 28.75,
-      "ep_added_per_return": -0.094674,
+      "ep_added_per_return": -0.094644,
       "ep_scored_returns": 16
     },
     {
@@ -163,7 +163,7 @@
       "returner_name": "K.Mitchell",
       "returns": 26,
       "avg_start_yardline": 25.96,
-      "ep_added_per_return": -0.109501,
+      "ep_added_per_return": -0.109464,
       "ep_scored_returns": 25
     },
     {
@@ -172,7 +172,7 @@
       "returner_name": "D.Laube",
       "returns": 40,
       "avg_start_yardline": 32.0,
-      "ep_added_per_return": 0.10698,
+      "ep_added_per_return": 0.107034,
       "ep_scored_returns": 38
     },
     {
@@ -181,7 +181,7 @@
       "returner_name": "J.Wright",
       "returns": 40,
       "avg_start_yardline": 28.78,
-      "ep_added_per_return": -0.076703,
+      "ep_added_per_return": -0.076683,
       "ep_scored_returns": 40
     },
     {
@@ -190,7 +190,7 @@
       "returner_name": "M.Price",
       "returns": 38,
       "avg_start_yardline": 31.19,
-      "ep_added_per_return": 0.134437,
+      "ep_added_per_return": 0.134456,
       "ep_scored_returns": 37
     },
     {
@@ -199,7 +199,7 @@
       "returner_name": "C.Kiner",
       "returns": 31,
       "avg_start_yardline": 28.48,
-      "ep_added_per_return": -0.018746,
+      "ep_added_per_return": -0.018707,
       "ep_scored_returns": 31
     },
     {
@@ -208,7 +208,7 @@
       "returner_name": "B.Brown",
       "returns": 30,
       "avg_start_yardline": 30.57,
-      "ep_added_per_return": 0.065048,
+      "ep_added_per_return": 0.065103,
       "ep_scored_returns": 30
     },
     {
@@ -217,7 +217,7 @@
       "returner_name": "X.Gipson",
       "returns": 17,
       "avg_start_yardline": 30.94,
-      "ep_added_per_return": 0.077909,
+      "ep_added_per_return": 0.077939,
       "ep_scored_returns": 16
     },
     {
@@ -226,7 +226,7 @@
       "returner_name": "K.Nwangwu",
       "returns": 24,
       "avg_start_yardline": 30.42,
-      "ep_added_per_return": -0.020522,
+      "ep_added_per_return": -0.020468,
       "ep_scored_returns": 24
     },
     {
@@ -235,7 +235,7 @@
       "returner_name": "B.Covey",
       "returns": 24,
       "avg_start_yardline": 27.67,
-      "ep_added_per_return": -0.14551,
+      "ep_added_per_return": -0.145437,
       "ep_scored_returns": 24
     },
     {
@@ -244,7 +244,7 @@
       "returner_name": "K.Wetjen",
       "returns": 33,
       "avg_start_yardline": 28.61,
-      "ep_added_per_return": -0.131523,
+      "ep_added_per_return": -0.13145,
       "ep_scored_returns": 33
     },
     {
@@ -253,7 +253,7 @@
       "returner_name": "R.Shaheed",
       "returns": 27,
       "avg_start_yardline": 32.67,
-      "ep_added_per_return": 0.17249,
+      "ep_added_per_return": 0.172532,
       "ep_scored_returns": 27
     },
     {
@@ -262,7 +262,7 @@
       "returner_name": "J.James",
       "returns": 25,
       "avg_start_yardline": 28.88,
-      "ep_added_per_return": -0.113587,
+      "ep_added_per_return": -0.113535,
       "ep_scored_returns": 25
     },
     {
@@ -271,7 +271,7 @@
       "returner_name": "K.Johnson",
       "returns": 24,
       "avg_start_yardline": 29.83,
-      "ep_added_per_return": -0.035351,
+      "ep_added_per_return": -0.035393,
       "ep_scored_returns": 24
     },
     {
@@ -280,7 +280,7 @@
       "returner_name": "C.Dike",
       "returns": 49,
       "avg_start_yardline": 28.57,
-      "ep_added_per_return": -0.06929,
+      "ep_added_per_return": -0.069243,
       "ep_scored_returns": 47
     },
     {
@@ -289,7 +289,7 @@
       "returner_name": "R.White",
       "returns": 21,
       "avg_start_yardline": 30.24,
-      "ep_added_per_return": 0.163427,
+      "ep_added_per_return": 0.163513,
       "ep_scored_returns": 21
     }
   ]
