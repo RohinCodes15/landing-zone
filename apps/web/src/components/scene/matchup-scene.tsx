@@ -19,7 +19,7 @@ const OVERVIEW = { position: new Vector3(34, 26, 74), target: new Vector3(0, 2, 
 const KICK_DELAY = 1.1;
 
 /** Drops from the overview to field level in front of the target, looking at the landing. */
-function FlyingCamera({ target }: { target: LandingSpot | null }) {
+function FlyingCamera({ target }: { target: LandingSpot | undefined }) {
   const goal = useMemo(() => {
     if (!target) return OVERVIEW;
     const { z } = ZONES[target];
@@ -60,8 +60,18 @@ function CloseCallRing({ z }: { z: number }) {
   );
 }
 
-export default function MatchupScene({ matchup }: { matchup: Matchup | undefined }) {
-  const target = matchup?.target ?? null;
+export default function MatchupScene({
+  matchup,
+  target,
+  kickId,
+  closeCall,
+}: {
+  matchup: Matchup | undefined;
+  target: LandingSpot | undefined;
+  /** A new id kicks the ball again, even at the same target. */
+  kickId: string;
+  closeCall: boolean;
+}) {
   const z = target ? ZONES[target].z : 5;
   return (
     <SceneCanvas position={[34, 26, 74]} target={[0, 2, 14]} fov={42} shift={-0.17} focus={[0, 1.5, z]} blur={1.8} fog={[80, 270]}>
@@ -74,18 +84,18 @@ export default function MatchupScene({ matchup }: { matchup: Matchup | undefined
       {TARGETS.map((spot) => (
         <GlowZone key={spot} spot={spot} strength={spot === target ? 0.8 : 0.05} color={ICE} />
       ))}
-      {matchup && (
+      {target && (
         <Kick
-          key={`${matchup.kicking}-${matchup.opponent}`}
+          key={kickId}
           to={[0, 0.3, z]}
-          color={readable(teamColor(matchup.kicking))}
+          color={matchup ? readable(teamColor(matchup.kicking)) : ICE}
           delay={KICK_DELAY}
           height={25}
           ballSize={1}
           burst={0.62}
         />
       )}
-      {matchup?.closeCall && <CloseCallRing z={z} />}
+      {closeCall && <CloseCallRing z={z} />}
     </SceneCanvas>
   );
 }

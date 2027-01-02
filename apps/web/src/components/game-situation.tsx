@@ -1,73 +1,93 @@
 "use client";
 
-import { useState } from "react";
 import { PillRadios } from "@/components/pill-radios";
 import { TiltCard } from "@/components/tilt-card";
 import { count } from "@/lib/format";
 import { LANDING_SPOT_LABELS } from "@/lib/landing-spot-labels";
-import { situationValues } from "@/lib/situations";
-import type { Conditions, Quarter, Situation, SituationScore } from "@/lib/situations";
+import { situationResult } from "@/lib/situations";
+import type { Situation } from "@/lib/situations";
 
-/** These groups must match pipeline/build_situations.py. */
-const SCORES: { value: SituationScore; label: string }[] = [
-  { value: "behind", label: "Behind by 4+" },
-  { value: "close", label: "Within 3" },
-  { value: "ahead", label: "Ahead by 4+" },
+/** These groups must match situation_key in pipeline/export_app.py. */
+const SCORES = [
+  { value: "trailing_8_plus", label: "Behind by 8+" },
+  { value: "trailing_1_to_7", label: "Behind by 1–7" },
+  { value: "tied", label: "Tied" },
+  { value: "leading_1_to_7", label: "Ahead by 1–7" },
+  { value: "leading_8_plus", label: "Ahead by 8+" },
 ];
-const QUARTERS: { value: Quarter; label: string }[] = [
+const QUARTERS = [
   { value: "1", label: "1st" },
   { value: "2", label: "2nd" },
   { value: "3", label: "3rd" },
   { value: "4", label: "4th" },
+  { value: "5", label: "Overtime" },
 ];
-const CONDITIONS: { value: Conditions; label: string }[] = [
-  { value: "indoors", label: "Dome or closed roof" },
-  { value: "light_wind", label: "Wind under 10 mph" },
-  { value: "windy", label: "Wind 10+ mph" },
+const WEATHER = [
+  { value: "dome", label: "Dome or closed roof" },
+  { value: "wind_under_15_mph", label: "Wind under 15 mph" },
+  { value: "wind_15_plus_mph", label: "Wind 15+ mph" },
+  { value: "wind_unknown", label: "Wind not recorded" },
 ];
 
-export function GameSituation() {
-  const [situation, setSituation] = useState<Situation>({ score: "close", quarter: "1", conditions: "indoors" });
-  const change = (part: Partial<Situation>) => setSituation((current) => ({ ...current, ...part }));
+export function GameSituation({
+  situation,
+  onChange,
+}: {
+  situation: Situation;
+  onChange: (situation: Situation) => void;
+}) {
+  const change = (part: Partial<Situation>) => onChange({ ...situation, ...part });
+  const result = situationResult(situation);
 
   return (
     <TiltCard className="p-6">
       <section aria-labelledby="situation-heading">
         <h2 id="situation-heading" className="text-lg font-bold">Game situation</h2>
         <p className="mt-1 text-sm text-mist">
-          Early sample: league averages from 2025 and 2026. They are not specific to these teams and do not
-          change the matchup result.
+          League estimates from 2025 and 2026 kickoffs. They are not specific to these teams and do not change the
+          matchup result. In the 3D view, the kick follows whichever you changed last: the teams or the situation.
         </p>
         <div className="mt-5 space-y-4">
           <PillRadios legend="Kicking team score" options={SCORES} value={situation.score} onChange={(score) => change({ score })} />
           <PillRadios legend="Quarter" options={QUARTERS} value={situation.quarter} onChange={(quarter) => change({ quarter })} />
-          <PillRadios legend="Wind or dome" options={CONDITIONS} value={situation.conditions} onChange={(conditions) => change({ conditions })} />
+          <PillRadios legend="Wind or dome" options={WEATHER} value={situation.weather} onChange={(weather) => change({ weather })} />
         </div>
-        <div aria-live="polite">
-          <table className="mt-6 w-full text-left">
-            <caption className="pb-2 text-left text-sm">
-              Expected points for the receiving team. Lower is better for the kicking team.
-            </caption>
-            <thead>
-              <tr className="border-b border-chalk/40">
-                <th scope="col" className="py-2 pr-3">Spot</th>
-                <th scope="col" className="py-2 pr-3 text-right">Points</th>
-                <th scope="col" className="py-2 text-right">Kicks</th>
-              </tr>
-            </thead>
-            <tbody>
-              {situationValues(situation).map(({ spot, opponentPoints, kicks, lowSample }) => (
-                <tr key={spot} className="border-b border-chalk/15 align-top tabular-nums">
-                  <th scope="row" className="py-2 pr-3 font-semibold">{LANDING_SPOT_LABELS[spot]}</th>
-                  <td className="py-2 pr-3 text-right">{opponentPoints === null ? "No kicks" : opponentPoints.toFixed(2)}</td>
-                  <td className="py-2 text-right">
-                    {count(kicks)}
-                    {lowSample && <span className="block text-sm">Small sample</span>}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div aria-live="polite" className="mt-6">
+          {result ? (
+            <>
+              <p className="font-semibold">Lowest estimate: {LANDING_SPOT_LABELS[result.best]}</p>
+              {result.spots.some(({ spot, lowSample }) => spot === result.best && lowSample) && (
+                <p className="mt-1 text-sm">Few or no kicks landed there in this situation, so treat it as a rough guide.</p>
+              )}
+              <table className="mt-4 w-full text-left">
+                <caption className="pb-2 text-left text-sm">
+                  Expected points for the receiving team. Lower is better for the kicking team. Spots with few kicks are
+                  pulled toward the league average.
+                </caption>
+                <thead>
+                  <tr className="border-b border-chalk/40">
+                    <th scope="col" className="py-2 pr-3">Spot</th>
+                    <th scope="col" className="py-2 pr-3 text-right">Points</th>
+                    <th scope="col" className="py-2 text-right">Kicks</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {result.spots.map(({ spot, opponentPoints, kicks, lowSample }) => (
+                    <tr key={spot} className="border-b border-chalk/15 align-top tabular-nums">
+                      <th scope="row" className="py-2 pr-3 font-semibold">{LANDING_SPOT_LABELS[spot]}</th>
+                      <td className="py-2 pr-3 text-right">{opponentPoints.toFixed(2)}</td>
+                      <td className="py-2 text-right">
+                        {count(kicks)}
+                        {lowSample && <span className="block text-sm">Small sample</span>}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          ) : (
+            <p>No kickoffs in this situation yet, so there is no estimate.</p>
+          )}
         </div>
       </section>
     </TiltCard>
