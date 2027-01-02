@@ -14,6 +14,7 @@ from statistics import mean, quantiles
 import polars as pl
 
 from build_depth_curve import landing_spot
+from returner_adjustment import returner_adjustments, returner_inputs
 
 SOURCE = Path("data/processed/kickoffs.parquet")
 APP = Path("data/app")
@@ -120,7 +121,7 @@ def touchback_eps(rows, year):
     ]
 
 
-def matchups(rows, eligible, teams, year):
+def matchups(rows, eligible, teams, year, leaders, samples):
     pairs = [(k, r) for k in teams for r in teams if k != r]
     game_teams = defaultdict(set)
     game_kicks = defaultdict(Counter)
@@ -135,6 +136,7 @@ def matchups(rows, eligible, teams, year):
 
     def gains(weights):
         model = fit(eligible, ep_keys, "first_scrimmage_ep", weights)
+        returner_ep = returner_adjustments(samples, RIDGE, weights)
         game_counts, kick_counts = Counter(), Counter()
         for game, weight in weights.items():
             for team in game_teams[game]:
@@ -145,7 +147,10 @@ def matchups(rows, eligible, teams, year):
             weights[row["game_id"]] for row in touchbacks
         )
         return [
-            tuple((baseline - start_ep(model, year, spot, k, r)) * rates[k] for spot in LEGAL_SPOTS)
+            tuple(
+                (baseline - start_ep(model, year, spot, k, r) - returner_ep.get((r, spot), 0)) * rates[k]
+                for spot in LEGAL_SPOTS
+            )
             for k, r in pairs
         ]
 
@@ -163,6 +168,7 @@ def matchups(rows, eligible, teams, year):
     return [{
         "kicking_team": k,
         "opponent": r,
+        "opponent_returner_id": leaders[r]["returner_id"] if r in leaders else None,
         "best_landing_spot": LEGAL_SPOTS[selected[i]],
         "points_per_game_gained": round(point[i][selected[i]], 6),
         "range_80": interval(draws[i]),
@@ -360,6 +366,24 @@ def validation_report(result):
         "Alternate spots and matchup recommendation ranges cannot be validated from these outcomes.",
         "",
         "[Machine-readable results](../../data/app/validation.json)",
+        "",
+        "## Top-returner adjustment in app exports",
+        "",
+        "Matchups and opponent-specific situation estimates use rank-one returners from "
+        "[returners.parquet](../../data/processed/returners.parquet) for the latest season. "
+        "Within each receiving team and landing spot, the adjustment compares drive-start EP "
+        "after the top player's returns with EP after other players' returns. It shrinks the "
+        "difference with a 25-kick penalty based on the effective sample of the two groups, "
+        "then weights it by the share of eligible kicks historically returned by other players. "
+        "Touchbacks and other nonreturns dilute the adjustment. Missing comparisons use zero.",
+        "",
+        "Matchups recompute this adjustment in each whole-game bootstrap draw, with top-returner "
+        "identities held fixed. Situation rows retain the league average and add opponent-specific "
+        "EP and target rankings. Both estimates exclude plays without recorded drive-start EP. "
+        "The adjustment is observational and can reflect differences in the kicks each player faced.",
+        "",
+        "The holdout above evaluates the team-only model. The latest-season top-returner "
+        "rankings use games after the training cutoff, so they were excluded from holdout scoring.",
     ])
     return "\n".join(lines) + "\n"
 
@@ -389,7 +413,7 @@ def situation_key(row):
     return score, row["qtr"], weather
 
 
-def situations(eligible, year):
+def situations(eligible, year, leaders, adjustments):
     # The 35-yard standard touchback rule starts in 2025.
     rows = [row for row in eligible if row["season"] >= 2025]
     model = fit(rows, ep_keys, "first_scrimmage_ep")
@@ -414,6 +438,19 @@ def situations(eligible, year):
                 "estimated_opponent_start_ep": round(prediction, 6),
             })
         best = min(predictions, key=predictions.__getitem__)
+        opponents = {}
+        for team, leader in sorted(leaders.items()):
+            adjusted = {
+                spot: ep + adjustments.get((team, spot), 0)
+                for spot, ep in predictions.items()
+            }
+            opponents[team] = {
+                "returner_id": leader["returner_id"],
+                "best_landing_spot": min(adjusted, key=adjusted.__getitem__),
+                "estimated_opponent_start_ep": {
+                    spot: round(ep, 6) for spot, ep in adjusted.items()
+                },
+            }
         results.append({
             "score_difference": score,
             "quarter": quarter,
@@ -421,6 +458,7 @@ def situations(eligible, year):
             "best_landing_spot": best,
             "low_sample": any(candidate["n"] < 20 for candidate in candidates),
             "landing_spots": candidates,
+            "opponents": opponents,
         })
 
     assert sum(candidate["n"] for row in results for candidate in row["landing_spots"]) == len(rows)
@@ -436,6 +474,7 @@ def situations(eligible, year):
             "landing spot, kicking team, and receiving team. Add each situation's mean residual "
             "for that spot to the prediction-season league estimate, shrinking the adjustment "
             "toward zero with 25 league-average kicks. The lowest predicted opponent EP wins. "
+            "Opponent entries add the latest-season top-returner adjustment to each spot. "
             "Low sample means at least one candidate spot has fewer than 20 observations. "
             "These estimates describe observed kickoffs and do not identify causal effects."
         ),
@@ -451,17 +490,18 @@ def main():
     eligible = eligible_kicks(rows)
     teams = sorted({row[key] for row in rows for key in ("kicking_team", "receiving_team")})
     year = max(row["season"] for row in rows)
+    latest_eligible = [row for row in eligible if row["season"] == year]
+    leaders, samples = returner_inputs(latest_eligible, year)
     validation_data = validation(rows, eligible)
     exports = {
         "teams": team_ratings(full, teams),
         "matchups": matchups(
             [row for row in rows if row["season"] == year],
-            [row for row in eligible if row["season"] == year],
-            teams, year,
+            latest_eligible, teams, year, leaders, samples,
         ),
         "validation": validation_data,
         "summary": summary(eligible, rows),
-        "situations": situations(eligible, year),
+        "situations": situations(eligible, year, leaders, returner_adjustments(samples, RIDGE)),
     }
     assert len(exports["matchups"]) == len(teams) * (len(teams) - 1)
     assert len(exports["summary"]["team_seasons"]) == len(teams) * len({row["season"] for row in rows})
