@@ -57,17 +57,19 @@ test("the scouting sheet prints on one page for every opponent", async ({ page }
   await page.getByRole("button", { name: "Print scouting sheet" }).click();
   await expect(page.locator("html[data-printed]")).toBeAttached();
 
+  // Print before emulating print media, because switching that on and off can make Chrome fail the next PDF.
+  for (const { code } of TEAMS.filter((team) => team.code !== "TB")) {
+    await chooseMatchup(page, "TB", code);
+    const pdf = (await page.pdf({ preferCSSPageSize: true })).toString("latin1");
+    expect(pdf.match(/\/Type\s*\/Page\b/g), code).toHaveLength(1);
+  }
+
   const sheet = page.locator(".scouting-sheet");
   await expect(sheet).toBeHidden();
   await page.emulateMedia({ media: "print" });
   await expect(sheet).toBeVisible();
   await expect(page.getByRole("navigation")).toBeHidden();
   await page.emulateMedia({ media: null });
-  for (const { code } of TEAMS.filter((team) => team.code !== "TB")) {
-    await chooseMatchup(page, "TB", code);
-    const pdf = (await page.pdf({ preferCSSPageSize: true })).toString("latin1");
-    expect(pdf.match(/\/Type\s*\/Page\b/g), code).toHaveLength(1);
-  }
 
   // The matchup page stays mounted after leaving it, and must not change how other pages print.
   await page.getByRole("link", { name: "Teams", exact: true }).click();

@@ -92,14 +92,14 @@ export function AimChart() {
           to that spot. Pick a column to see its details, or drag to turn the field.
         </p>
         <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="aim-table">
-          <table className="w-full min-w-[34rem] text-left">
+          <table className="w-full text-left sm:min-w-[34rem]">
             <caption id="aim-table" className="pb-3 text-left text-lg font-semibold">
               Expected points for the receiving team by landing spot, {when}
             </caption>
             <thead>
               <tr className="border-b border-chalk/40 align-bottom">
                 <th scope="col" className="py-2 pr-3">Spot</th>
-                <th scope="col" className="py-2 pr-3">Where</th>
+                <th scope="col" className="py-2 pr-3 max-sm:hidden">Where</th>
                 <th scope="col" className="py-2 pr-3 text-right">Kicks</th>
                 <th scope="col" className="py-2 pr-3 text-right">Points</th>
                 <th scope="col" className="py-2 text-right">80% range</th>
@@ -109,7 +109,7 @@ export function AimChart() {
               {values.map(({ spot, opponentPoints, low, high, kicks, lowSample }) => (
                 <tr key={spot} className="border-b border-chalk/15 align-top tabular-nums">
                   <th scope="row" className="py-2 pr-3 font-semibold">{LANDING_SPOT_LABELS[spot]}</th>
-                  <td className="py-2 pr-3">{LANDING_SPOT_DETAILS[spot].where}</td>
+                  <td className="py-2 pr-3 max-sm:hidden">{LANDING_SPOT_DETAILS[spot].where}</td>
                   <td className="py-2 pr-3 text-right">
                     {count(kicks)}
                     {lowSample && <span className="block text-sm">Small sample</span>}
@@ -124,7 +124,7 @@ export function AimChart() {
         <p className="mt-4 max-w-3xl text-sm text-mist">
           Expected points estimate how many net points the receiving team is projected to score next from
           where its drive starts. Kicks that rolled from the landing zone into the end zone are left out,
-          because the play-by-play does not say where they landed. The 2026 season runs through week 16.
+          because the play-by-play does not say where they landed. The 2026 season runs through week 17.
         </p>
       </Column>
     </section>

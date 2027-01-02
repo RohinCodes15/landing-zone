@@ -20,7 +20,7 @@ export function SiteHeader() {
         <ul className="flex gap-5">
           {NAV_LINKS.map(({ href, label }) => (
             <li key={href}>
-              <Link href={href} className="hover:underline">
+              <Link href={href} className="-my-3 inline-block py-3 hover:underline">
                 {label}
               </Link>
             </li>
