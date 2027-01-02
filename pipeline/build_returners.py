@@ -16,6 +16,7 @@ EXPECTED_COLS = [
     "returner_name",
     "returns",
     "avg_start_yardline",
+    "ep_added_per_return",
     "rank",
 ]
 
@@ -30,6 +31,7 @@ def main() -> None:
                     "play_id",
                     "kickoff_returner_player_id",
                     "kickoff_returner_player_name",
+                    "epa",
                 ],
             )
             for s in SEASONS
@@ -53,6 +55,7 @@ def main() -> None:
             pl.col("kickoff_returner_player_name").drop_nulls().first().cast(pl.String).alias("returner_name"),
             pl.len().cast(pl.Int32).alias("returns"),
             pl.col("start_yardline").mean().round(2).cast(pl.Float64).alias("avg_start_yardline"),
+            pl.col("epa").mean().round(4).cast(pl.Float64).alias("ep_added_per_return"),
         )
         # shortcut: main returners defined as >= 5 returns in a season; adjust if UI wants top-N only
         .filter(pl.col("returns") >= MIN_RETURNS)

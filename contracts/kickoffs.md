@@ -26,3 +26,18 @@
 | `score_differential` | `int32` | No | Score difference before the kickoff from the receiving team's perspective (`posteam_score - defteam_score`). |
 | `qtr` | `int32` | No | Quarter number (`1`–`4`, `5` for overtime). |
 | `game_seconds_remaining` | `int32` | No | Seconds remaining in the game (`0`–`3600`). |
+
+## Returners Table (`data/processed/returners.parquet`)
+
+- **Grain:** One row per main kick returner per team-season (`returns >= 5`, non-touchback kickoffs), 2024–2026 NFL seasons. Primary key: `(season, team, returner_id)`.
+
+| Field | Type | Nullable | Description |
+| --- | --- | --- | --- |
+| `season` | `int32` | No | NFL season year (2024–2026). |
+| `team` | `string` | No | Receiving team abbreviation. |
+| `returner_id` | `string` | No | nflverse player ID (`kickoff_returner_player_id`). |
+| `returner_name` | `string` | No | Returner display name (`kickoff_returner_player_name`). |
+| `returns` | `int32` | No | Count of returned kickoffs in the season (`>= 5`). |
+| `avg_start_yardline` | `float64` | No | Mean receiving-team drive start yard line from own goal line (`100 - first_scrimmage_yardline_100`). |
+| `ep_added_per_return` | `float64` | No | Mean nflverse `epa` per kickoff return (receiving-team perspective; includes return TDs and lost fumbles). |
+| `rank` | `int32` | No | 1-based rank within `(season, team)` ordered by `returns` desc, `avg_start_yardline` desc. |
