@@ -29,6 +29,16 @@ const WEATHER = [
   { value: "wind_unknown", label: "Wind not recorded" },
 ];
 
+const labelOf = (options: readonly { value: string; label: string }[], value: string) =>
+  options.find((option) => option.value === value)?.label;
+
+export const situationLabel = ({ score, quarter, weather }: Situation) =>
+  [
+    labelOf(SCORES, score),
+    quarter === "5" ? "Overtime" : `${labelOf(QUARTERS, quarter)} quarter`,
+    labelOf(WEATHER, weather),
+  ].join(", ");
+
 export function GameSituation({
   situation,
   onChange,

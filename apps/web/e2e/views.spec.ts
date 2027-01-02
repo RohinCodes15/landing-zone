@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
+import { TEAMS } from "../src/lib/teams";
 import { PAGES, PHONE, chooseMatchup, scenes } from "./helpers";
 
 /** A drawn stadium makes a far larger PNG than a blank canvas does. */
@@ -44,6 +45,34 @@ test("the game situation controls change the table", async ({ page }) => {
   await page.getByText("Overtime", { exact: true }).click();
   await expect(region).toContainText("No kickoffs in this situation yet");
   await expect(table).toHaveCount(0);
+});
+
+test("the scouting sheet prints on one page for every opponent", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.print = () => document.documentElement.setAttribute("data-printed", "");
+  });
+  await page.goto("/matchup");
+  await chooseMatchup(page, "TB", "NE");
+  await expect(panel(page)).toContainText("top returner");
+  await page.getByRole("button", { name: "Print scouting sheet" }).click();
+  await expect(page.locator("html[data-printed]")).toBeAttached();
+
+  const sheet = page.locator(".scouting-sheet");
+  await expect(sheet).toBeHidden();
+  await page.emulateMedia({ media: "print" });
+  await expect(sheet).toBeVisible();
+  await expect(page.getByRole("navigation")).toBeHidden();
+  await page.emulateMedia({ media: null });
+  for (const { code } of TEAMS.filter((team) => team.code !== "TB")) {
+    await chooseMatchup(page, "TB", code);
+    const pdf = (await page.pdf({ preferCSSPageSize: true })).toString("latin1");
+    expect(pdf.match(/\/Type\s*\/Page\b/g), code).toHaveLength(1);
+  }
+
+  // The matchup page stays mounted after leaving it, and must not change how other pages print.
+  await page.getByRole("link", { name: "Teams", exact: true }).click();
+  await expect(page).toHaveURL(/\/teams$/);
+  await expect(page.locator("html.prints-sheet")).toHaveCount(0);
 });
 
 test("clicking a column opens its details", async ({ page }) => {

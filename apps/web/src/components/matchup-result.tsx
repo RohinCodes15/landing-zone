@@ -1,9 +1,10 @@
 import { ModelNote } from "@/components/model-note";
 import { RangeStrip } from "@/components/range-strip";
-import { signed } from "@/lib/format";
+import { signed, signedHundredths } from "@/lib/format";
 import type { LandingSpot } from "@/lib/landing-spot";
 import { LANDING_SPOT_LABELS } from "@/lib/landing-spot-labels";
 import type { Matchup } from "@/lib/matchups";
+import { RETURNER_SEASON, topReturner } from "@/lib/returners";
 
 /** The legal targets, each 10 yards deep, in the order the kick passes over them. */
 const TARGETS: readonly LandingSpot[] = ["middle", "deep", "end_zone"];
@@ -27,7 +28,8 @@ function TargetField({ target }: { target: LandingSpot }) {
 
 /** Wording follows docs/submission/matchup-copy.md. */
 export function MatchupResult({ matchup, opponentName }: { matchup: Matchup; opponentName: string }) {
-  const { target, edge, low, high, closeCall } = matchup;
+  const { opponent, target, edge, low, high, closeCall } = matchup;
+  const returner = topReturner(opponent);
   return (
     <>
       <h3 className="mt-4 text-sm font-semibold">Best Target</h3>
@@ -66,9 +68,23 @@ export function MatchupResult({ matchup, opponentName }: { matchup: Matchup; opp
           hash mark is half a point per game.
         </p>
       </div>
+      <h3 className="mt-6 font-semibold">{opponentName}’ top returner</h3>
+      <p className="text-xl">{returner.name}</p>
+      <p className="mt-1 text-sm">
+        {returner.returns} returns in {RETURNER_SEASON}, the most on the team. Their drives started at the{" "}
+        {returner.averageStart.toFixed(0)}-yard line on average, worth {signedHundredths(returner.pointsAdded)} points per
+        return against the league average for kicks to the same spot.
+      </p>
       <div className="mt-4">
         <ModelNote />
       </div>
+      <button
+        type="button"
+        onClick={() => window.print()}
+        className="mt-6 cursor-pointer rounded-full bg-chalk px-5 py-2.5 font-semibold text-night hover:bg-lamp"
+      >
+        Print scouting sheet
+      </button>
     </>
   );
 }
