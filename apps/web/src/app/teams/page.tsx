@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Only3D } from "@/components/only-3d";
 import { Column, Page } from "@/components/page";
 import { TeamsStage } from "@/components/scene-stages";
 import { TeamTable } from "@/components/team-table";
@@ -20,11 +21,13 @@ export default function TeamsPage() {
       </Column>
       <TeamsStage teams={teams.map((team) => ({ ...team, kickoffs: kickoffCount(team.code) }))} />
       <Column className="mt-6">
+        <Only3D>
         <p className="max-w-3xl text-mist">
           In the 3D view, each orb is a team. The bold lines cross at an average team, and each line is one
           yard. Orbs that are larger and higher kicked off more often. Point at an orb to see
           its numbers and click to open that team. On a phone, tap once for the numbers and again to open it.
         </p>
+        </Only3D>
         <TeamTable teams={teams} />
       </Column>
     </Page>

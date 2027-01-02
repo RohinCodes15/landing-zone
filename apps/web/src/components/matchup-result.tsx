@@ -3,6 +3,7 @@ import { RangeStrip } from "@/components/range-strip";
 import { signed, signedHundredths } from "@/lib/format";
 import type { LandingSpot } from "@/lib/landing-spot";
 import { LANDING_SPOT_LABELS } from "@/lib/landing-spot-labels";
+import { END_ZONE_TOUCHBACKS, TOUCHBACK_POINTS } from "@/lib/matchups";
 import type { Matchup } from "@/lib/matchups";
 import { RETURNER_SEASON, topReturner } from "@/lib/returners";
 
@@ -28,31 +29,39 @@ function TargetField({ target }: { target: LandingSpot }) {
 
 /** Wording follows docs/submission/matchup-copy.md. */
 export function MatchupResult({ matchup, opponentName }: { matchup: Matchup; opponentName: string }) {
-  const { opponent, target, edge, low, high, closeCall } = matchup;
+  const { opponent, target, edge, low, high, closeCall, edgePerKick, kicksPerGame, runnerUp, runnerUpGap } = matchup;
   const returner = topReturner(opponent);
   return (
     <>
-      <h3 className="mt-4 text-sm font-semibold">Best Target</h3>
+      <h3 className="mt-4 text-sm font-semibold">Best target</h3>
       <p className="font-display text-2xl leading-tight font-bold">Aim for the {LANDING_SPOT_LABELS[target]}</p>
       {/* Every team name ends in s, so the possessive is a bare apostrophe. */}
       <p className="mt-1">Best expected field-position edge against the {opponentName}’ return unit.</p>
       <TargetField target={target} />
+      {target === "end_zone" && (
+        <p className="mt-4 text-sm">
+          This means landing it at the goal line or beyond, not settling for a touchback. {END_ZONE_TOUCHBACKS} of those
+          kicks become touchbacks. The rest are returned, and the value here averages both.
+        </p>
+      )}
       {closeCall && (
         <p className="mt-4">
-          <strong className="mr-1 rounded-full bg-amber px-2.5 py-0.5 font-bold text-night">Close Call</strong>{" "} Another landing spot may be just as good. Let
-          wind, hang time, or kicker comfort break the tie.
+          <strong className="mr-1 rounded-full bg-amber px-2.5 py-0.5 font-bold text-night">Close call</strong>{" "}
+          The {LANDING_SPOT_LABELS[runnerUp]} is next, {runnerUpGap.toFixed(2)} points per kick behind. Let wind, hang
+          time, or kicker comfort decide.
         </p>
       )}
       <div className="mt-6 grid gap-6 sm:grid-cols-2">
         <div>
-          <h3 className="font-semibold">Expected Edge</h3>
-          <p className="text-xl tabular-nums">{signed(edge)} pts / game</p>
+          <h3 className="font-semibold">Expected edge</h3>
+          <p className="text-xl tabular-nums">{signedHundredths(edgePerKick)} pts / kick</p>
           <p className="mt-1 text-sm">
-            Points saved per game compared to a touchback to the 35-yard line.
+            Saved against a sure touchback to the 35, which gives up {TOUCHBACK_POINTS.toFixed(2)}. Over{" "}
+            {kicksPerGame.toFixed(1)} kickoffs a game, that is {signed(edge)} pts / game.
           </p>
         </div>
         <div>
-          <h3 className="font-semibold">Likely Range</h3>
+          <h3 className="font-semibold">Likely range</h3>
           <p className="text-xl tabular-nums">
             {signed(low)} to {signed(high)} pts / game
           </p>
@@ -62,10 +71,10 @@ export function MatchupResult({ matchup, opponentName }: { matchup: Matchup; opp
         </div>
       </div>
       <div className="mt-6">
-        <RangeStrip edge={edge} low={low} high={high} />
+        <RangeStrip edge={edge} low={low} high={high} numbered />
         <p className="mt-2 text-sm">
-          The bright mark is the expected edge and the pale bar is the likely range. The solid line is a touchback. Each
-          hash mark is half a point per game.
+          Points per game. The bright mark is the expected edge and the pale bar is the likely range. Zero is a
+          touchback every time.
         </p>
       </div>
       <h3 className="mt-6 font-semibold">{opponentName}’ top returner</h3>

@@ -1,9 +1,11 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { FootballLoader } from "@/components/football-loader";
 import { GameSituation } from "@/components/game-situation";
+import { LandingSpotDiagram } from "@/components/landing-spot-diagram";
 import { MatchupResult } from "@/components/matchup-result";
 import { Column } from "@/components/page";
 import { ScoutingSheet } from "@/components/scouting-sheet";
@@ -53,16 +55,24 @@ function TeamSelect({
   );
 }
 
+/** Links can carry any text, so anything that is not a team counts as no choice. */
+const teamIn = (code: string | null): Choice => TEAMS.find((team) => team.code === code)?.code ?? "";
+
 export function MatchupPicker() {
-  const [kicking, setKicking] = useState<Choice>("");
-  const [opponent, setOpponent] = useState<Choice>("");
+  const params = useSearchParams();
+  const kicking = teamIn(params.get("kicking"));
+  const receiving = teamIn(params.get("opponent"));
+  const opponent = receiving === kicking ? "" : receiving;
   const [situation, setSituation] = useState<Situation>({ score: "tied", quarter: "1", weather: "dome" });
   /** The kick follows whichever control changed last. */
   const [aimBySituation, setAimBySituation] = useState(false);
   const matchup = MATCHUPS.find((row) => row.kicking === kicking && row.opponent === opponent);
 
-  const pickTeam = (set: (code: Choice) => void) => (code: Choice) => {
-    set(code);
+  const pickTeam = (side: "kicking" | "opponent") => (code: Choice) => {
+    const next = new URLSearchParams(params);
+    if (code) next.set(side, code);
+    else next.delete(side);
+    window.history.replaceState(null, "", `?${next}`);
     setAimBySituation(false);
   };
   const aim = aimBySituation
@@ -78,6 +88,11 @@ export function MatchupPicker() {
           <Stage
             className="relative h-[24rem] w-full overflow-hidden [mask-image:linear-gradient(#000_90%,transparent)] sm:h-[30rem] lg:sticky lg:top-0 lg:h-svh lg:max-h-full"
             scene={<MatchupScene matchup={matchup} {...aim} />}
+          flat={
+            <Column className="pt-10 lg:pl-[32rem]">
+              <LandingSpotDiagram selected={aim.target} />
+            </Column>
+          }
           />
         </div>
         <Column className={`relative ${flat ? "pt-10" : "-mt-10 lg:pointer-events-none lg:mt-0 lg:pt-10"}`}>
@@ -85,8 +100,8 @@ export function MatchupPicker() {
             <h1 className="text-3xl font-bold sm:text-4xl">Matchup</h1>
             <p className="text-lg">Pick the team kicking off and the team it is kicking to.</p>
             <div className="grid gap-4 sm:grid-cols-2">
-              <TeamSelect label="Kicking team" value={kicking} unavailable={opponent} onChange={pickTeam(setKicking)} />
-              <TeamSelect label="Opponent" value={opponent} unavailable={kicking} onChange={pickTeam(setOpponent)} />
+              <TeamSelect label="Kicking team" value={kicking} unavailable={opponent} onChange={pickTeam("kicking")} />
+              <TeamSelect label="Opponent" value={opponent} unavailable={kicking} onChange={pickTeam("opponent")} />
             </div>
             <TiltCard className={`p-6 ${matchup?.closeCall ? "close-call" : ""}`}>
               <section aria-live="polite">

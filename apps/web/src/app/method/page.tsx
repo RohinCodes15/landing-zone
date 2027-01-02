@@ -102,8 +102,8 @@ export default function MethodPage() {
         </p>
         <p>
           One team’s numbers can be noisy, so we pull each estimate toward the league average. That way
-          one fluke return does not decide a recommendation. We mark a matchup as a Close Call when
-          another target comes out ahead in at least 10% of our simulations.
+          one fluke return does not decide a recommendation. We mark a matchup as a close call, and
+          name the next best spot, when another target comes out ahead in at least 10% of our simulations.
         </p>
       </Section>
 
@@ -175,7 +175,7 @@ export default function MethodPage() {
         <p>
           Play-by-play and expected points data come from the open-source nflverse project (nflfastR
           and nflreadpy). Rule details come from NFL Football Operations rulebooks and NFL.com
-          announcements. Built for the AQX Datathon.
+          announcements. Built for the AQX Sports Analytics Data Bowl 5.
         </p>
       </Section>
       </Column>

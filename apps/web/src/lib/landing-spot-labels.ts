@@ -33,7 +33,7 @@ export const LANDING_SPOT_DETAILS: Record<LandingSpot, { where: string; rule: st
     rule: "The receiving team must return it, unless the ball goes on into the end zone.",
   },
   short: {
-    where: "Before the 20",
+    where: "Landed short of the 20",
     rule: "This is a penalty on the kicking team. The drive usually starts at the receiving team's 40.",
   },
   out_of_bounds: {

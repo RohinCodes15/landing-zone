@@ -47,6 +47,15 @@ test("the game situation controls change the table", async ({ page }) => {
   await expect(table).toHaveCount(0);
 });
 
+test("a link can carry the teams, and picking a team updates it", async ({ page }) => {
+  await page.goto("/matchup?kicking=SF&opponent=NYJ");
+  await expect(panel(page)).toContainText("San Francisco 49ers kicking to New York Jets");
+  await page.getByLabel("Opponent").selectOption("KC");
+  await expect(page).toHaveURL(/kicking=SF&opponent=KC/);
+  await page.goto("/matchup?kicking=nope");
+  await expect(panel(page)).toContainText("Choose both teams");
+});
+
 test("the scouting sheet prints on one page for every opponent", async ({ page }) => {
   await page.addInitScript(() => {
     window.print = () => document.documentElement.setAttribute("data-printed", "");
@@ -144,7 +153,7 @@ test("without WebGL every page shows its 2D view", async ({ page }) => {
     await page.goto(path);
     if (path === "/matchup") {
       await chooseMatchup(page);
-      await expect(panel(page)).toContainText("Best Target");
+      await expect(panel(page)).toContainText("Best target");
     } else {
       await expect(page.getByRole("table").first()).toBeVisible();
     }

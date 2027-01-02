@@ -33,16 +33,16 @@ export function LandingSpotDiagram({
   selected,
   onSelect,
 }: {
-  selected: LandingSpot;
-  onSelect: (spot: LandingSpot) => void;
+  selected?: LandingSpot;
+  onSelect?: (spot: LandingSpot) => void;
 }) {
-  const chosen = REGIONS[selected];
+  const chosen = selected && REGIONS[selected];
   return (
     <svg viewBox={`-2 -2 ${WIDTH + 4} ${HEIGHT + 4}`} aria-hidden="true" className="block w-full max-w-3xl">
       {LANDING_SPOTS.map((spot) => {
         const { x, y, width, height, className } = REGIONS[spot];
         return (
-          <g key={spot} onClick={() => onSelect(spot)} className="cursor-pointer">
+          <g key={spot} onClick={() => onSelect?.(spot)} className={onSelect && "cursor-pointer"}>
             <rect x={x} y={y} width={width} height={height} className={className} />
             <text x={x + width / 2} y={y + height / 2 + 6} textAnchor="middle" fontSize={17} className="fill-chalk font-semibold">
               {SHORT_LABELS[spot]}
@@ -66,7 +66,7 @@ export function LandingSpotDiagram({
           </text>
         </g>
       ))}
-      <rect {...{ x: chosen.x, y: chosen.y, width: chosen.width, height: chosen.height }} className="pointer-events-none fill-none stroke-lamp" strokeWidth={4} />
+      {chosen && <rect {...{ x: chosen.x, y: chosen.y, width: chosen.width, height: chosen.height }} className="pointer-events-none fill-none stroke-lamp" strokeWidth={4} />}
     </svg>
   );
 }

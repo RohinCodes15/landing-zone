@@ -1,5 +1,6 @@
 "use client";
 
+import { Only3D } from "@/components/only-3d";
 import { PillRadios } from "@/components/pill-radios";
 import { TiltCard } from "@/components/tilt-card";
 import { count } from "@/lib/format";
@@ -55,7 +56,8 @@ export function GameSituation({
         <h2 id="situation-heading" className="text-lg font-bold">Game situation</h2>
         <p className="mt-1 text-sm text-mist">
           League estimates from 2025 and 2026 kickoffs. They are not specific to these teams and do not change the
-          matchup result. In the 3D view, the kick follows whichever you changed last: the teams or the situation.
+          matchup result.{" "}
+          <Only3D>In the 3D view, the kick follows whichever you changed last: the teams or the situation.</Only3D>
         </p>
         <div className="mt-5 space-y-4">
           <PillRadios legend="Kicking team score" options={SCORES} value={situation.score} onChange={(score) => change({ score })} />
@@ -65,10 +67,14 @@ export function GameSituation({
         <div aria-live="polite" className="mt-6">
           {result ? (
             <>
-              <p className="font-semibold">Lowest estimate: {LANDING_SPOT_LABELS[result.best]}</p>
-              {result.spots.some(({ spot, lowSample }) => spot === result.best && lowSample) && (
-                <p className="mt-1 text-sm">Few or no kicks landed there in this situation, so treat it as a rough guide.</p>
-              )}
+              <p className="font-semibold">
+                {result.best ? `Lowest estimate: ${LANDING_SPOT_LABELS[result.best]}` : "No clear answer"}
+              </p>
+              <p className="mt-1 text-sm">
+                {result.best
+                  ? "Compares only spots with at least 20 kicks."
+                  : "Fewer than two spots have the 20 kicks we need to compare them."}
+              </p>
               <table className="mt-4 w-full text-left">
                 <caption className="pb-2 text-left text-sm">
                   Expected points for the receiving team. Lower is better for the kicking team. Spots with few kicks are

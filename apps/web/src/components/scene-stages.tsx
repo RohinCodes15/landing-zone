@@ -2,6 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { FootballLoader } from "@/components/football-loader";
+import { LandingSpotDiagram } from "@/components/landing-spot-diagram";
 import { LandingsField } from "@/components/landings-field";
 import { ResampleStrip } from "@/components/resample-strip";
 import type { TeamPoint } from "@/components/scene/teams-scene";
@@ -23,6 +24,11 @@ export const HeroStage = () => (
   <Stage
     className="absolute inset-0 [&_.football-loader]:pb-[60svh] lg:[&_.football-loader]:pb-0 lg:[&_.football-loader]:pl-[70vw]"
     scene={<HeroScene />}
+    flat={
+      <div className="absolute top-6 right-4 left-4 sm:left-auto sm:w-80 xl:w-96 lg:right-[max(1.5rem,calc(50%-34.5rem))]">
+        <LandingSpotDiagram />
+      </div>
+    }
   />
 );
 

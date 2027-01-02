@@ -6,6 +6,7 @@ import { depthCurve } from "@/lib/depth-curve";
 import { count, signed, signedHundredths } from "@/lib/format";
 import type { LandingSpot } from "@/lib/landing-spot";
 import { LANDING_SPOT_LABELS } from "@/lib/landing-spot-labels";
+import { END_ZONE_TOUCHBACKS } from "@/lib/matchups";
 import type { Matchup } from "@/lib/matchups";
 import { RETURNER_SEASON, topReturner } from "@/lib/returners";
 import { situationResult } from "@/lib/situations";
@@ -30,14 +31,12 @@ function Heading({ children }: { children: React.ReactNode }) {
 
 function Adjustment({ title, note, situation }: { title: string; note: string; situation: Situation }) {
   const result = situationResult(situation);
-  const small = result?.spots.some(({ spot, lowSample }) => spot === result.best && lowSample);
   return (
     <div className="border border-black p-2">
       <h3 className="font-bold">{title}</h3>
       <p className="text-[8pt]">{situationLabel(situation)}</p>
       <p className="mt-1">
-        Recommended shift: <strong>{result ? LANDING_SPOT_LABELS[result.best] : "No kicks to go on"}</strong>
-        {small && " (small sample)"}
+        Recommended shift: <strong>{result?.best ? LANDING_SPOT_LABELS[result.best] : "No clear answer"}</strong>
       </p>
       <p className="mt-1 text-[8pt]">{note}</p>
     </div>
@@ -49,7 +48,7 @@ function Adjustment({ title, note, situation }: { title: string; note: string; s
  * leaving out the facts we have no data for. Week, date and stadium are blanks to fill in by hand.
  */
 export function ScoutingSheet({ matchup, situation }: { matchup: Matchup; situation: Situation }) {
-  const { kicking, opponent, target, edge, low, high, closeCall } = matchup;
+  const { kicking, opponent, target, edge, low, high, closeCall, edgePerKick, kicksPerGame, runnerUp, runnerUpGap } = matchup;
   const returner = topReturner(opponent);
   const returnUnit = unitRating(opponent, "returnStrength");
   const coverage = unitRating(kicking, "coverage");
@@ -88,9 +87,9 @@ export function ScoutingSheet({ matchup, situation }: { matchup: Matchup; situat
         <p>Best expected field-position edge against the {teamName(opponent)}’ return unit.</p>
         <div className="mt-2 grid grid-cols-2 gap-4">
           <p>
-            <strong>Expected Edge: {signed(edge)} pts / game</strong>
+            <strong>Expected Edge: {signedHundredths(edgePerKick)} pts / kick</strong>
             <br />
-            Saved compared to a touchback to the 35-yard line.
+            vs. a sure touchback to the 35. {signed(edge)} a game at {kicksPerGame.toFixed(1)} kickoffs.
           </p>
           <p>
             <strong>Likely Range: {signed(low)} to {signed(high)} pts / game</strong>
@@ -98,9 +97,16 @@ export function ScoutingSheet({ matchup, situation }: { matchup: Matchup; situat
             Accounts for sample size and matchup noise.
           </p>
         </div>
+        {target === "end_zone" && (
+          <p className="mt-2">
+            End Zone means the goal line or beyond. {END_ZONE_TOUCHBACKS} of those kicks become touchbacks; the value
+            averages in the rest, which are returned.
+          </p>
+        )}
         {closeCall && (
           <p className="mt-2">
-            Another landing spot may be just as good. Let wind, hang time, or kicker comfort break the tie.
+            {LANDING_SPOT_LABELS[runnerUp]} is next, {runnerUpGap.toFixed(2)} pts / kick behind. Let wind, hang time, or
+            kicker comfort decide.
           </p>
         )}
       </section>

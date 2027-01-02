@@ -1,0 +1,6985 @@
+{
+ "season": 2026,
+ "touchback_ep": 1.189068,
+ "end_zone_touchback_rate": 0.619522,
+ "kicks_per_game": {
+  "ARI": 4.066667,
+  "ATL": 4.066667,
+  "BAL": 4.666667,
+  "BUF": 6.266667,
+  "CAR": 5.533333,
+  "CHI": 5.466667,
+  "CIN": 5.8,
+  "CLE": 4.733333,
+  "DAL": 5.8,
+  "DEN": 5.266667,
+  "DET": 5.666667,
+  "GB": 5.133333,
+  "HOU": 5.066667,
+  "IND": 4.933333,
+  "JAX": 5.866667,
+  "KC": 5.2,
+  "LA": 4.866667,
+  "LAC": 4.133333,
+  "LV": 5.066667,
+  "MIA": 3.666667,
+  "MIN": 4.6,
+  "NE": 4.6,
+  "NO": 4.866667,
+  "NYG": 4.666667,
+  "NYJ": 5.6,
+  "PHI": 4.0,
+  "PIT": 4.4,
+  "SEA": 5.2,
+  "SF": 5.733333,
+  "TB": 5.266667,
+  "TEN": 4.4,
+  "WAS": 5.066667
+ },
+ "matchups": [
+  {
+   "kicking_team": "ARI",
+   "opponent": "ATL",
+   "edge_per_kick": 0.085245,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.076866
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "BAL",
+   "edge_per_kick": 0.200355,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.167984
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "BUF",
+   "edge_per_kick": 0.068115,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.035509
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "CAR",
+   "edge_per_kick": 0.141597,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.097037
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "CHI",
+   "edge_per_kick": 0.152972,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.072536
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "CIN",
+   "edge_per_kick": 0.166356,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009071
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "CLE",
+   "edge_per_kick": 0.139961,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.030533
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "DAL",
+   "edge_per_kick": 0.094768,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051649
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "DEN",
+   "edge_per_kick": 0.27697,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.23516
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "DET",
+   "edge_per_kick": 0.074904,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.001096
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "GB",
+   "edge_per_kick": 0.132093,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.07249
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "HOU",
+   "edge_per_kick": 0.17291,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.101663
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "IND",
+   "edge_per_kick": 0.146097,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.120147
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "JAX",
+   "edge_per_kick": 0.125828,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.004196
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "KC",
+   "edge_per_kick": 0.104327,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.0386
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "LA",
+   "edge_per_kick": 0.168285,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.099682
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "LAC",
+   "edge_per_kick": 0.219085,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.17489
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "LV",
+   "edge_per_kick": 0.081483,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.079943
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "MIA",
+   "edge_per_kick": 0.181271,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.104559
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "MIN",
+   "edge_per_kick": 0.023527,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.000568
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "NE",
+   "edge_per_kick": 0.165697,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.022335
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "NO",
+   "edge_per_kick": 0.10319,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.026668
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "NYG",
+   "edge_per_kick": 0.083162,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.018604
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.095173,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.045476
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "PHI",
+   "edge_per_kick": 0.170322,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.112626
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "PIT",
+   "edge_per_kick": 0.192124,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.08632
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "SEA",
+   "edge_per_kick": 0.071889,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.052597
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "SF",
+   "edge_per_kick": 0.204664,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.187353
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "TB",
+   "edge_per_kick": 0.12733,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.073431
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "TEN",
+   "edge_per_kick": 0.185234,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.124796
+  },
+  {
+   "kicking_team": "ARI",
+   "opponent": "WAS",
+   "edge_per_kick": 0.068279,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.014547
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "ARI",
+   "edge_per_kick": 0.105387,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.024342
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "BAL",
+   "edge_per_kick": 0.198077,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.126583
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "BUF",
+   "edge_per_kick": 0.138801,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.130201
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "CAR",
+   "edge_per_kick": 0.139319,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.024073
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "CHI",
+   "edge_per_kick": 0.151122,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000428
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "CIN",
+   "edge_per_kick": 0.237042,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.082036
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "CLE",
+   "edge_per_kick": 0.180113,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.042431
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "DAL",
+   "edge_per_kick": 0.113805,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021315
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "DEN",
+   "edge_per_kick": 0.274691,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.173176
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "DET",
+   "edge_per_kick": 0.14559,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.074061
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "GB",
+   "edge_per_kick": 0.129814,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.03121
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "HOU",
+   "edge_per_kick": 0.170632,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.028699
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "IND",
+   "edge_per_kick": 0.143819,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.047183
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "JAX",
+   "edge_per_kick": 0.192318,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.068769
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "KC",
+   "edge_per_kick": 0.136413,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.034365
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "LA",
+   "edge_per_kick": 0.166006,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.026717
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "LAC",
+   "edge_per_kick": 0.216807,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.12773
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "LV",
+   "edge_per_kick": 0.079204,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.038631
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "MIA",
+   "edge_per_kick": 0.178993,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.036869
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "MIN",
+   "edge_per_kick": 0.080823,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.059575
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "NE",
+   "edge_per_kick": 0.236383,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.095299
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "NO",
+   "edge_per_kick": 0.173876,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.099632
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "NYG",
+   "edge_per_kick": 0.135244,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.05436
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.120383,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.027488
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "PHI",
+   "edge_per_kick": 0.168044,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.039661
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "PIT",
+   "edge_per_kick": 0.189845,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.013355
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "SEA",
+   "edge_per_kick": 0.142575,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.125561
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "SF",
+   "edge_per_kick": 0.202386,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.163139
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "TB",
+   "edge_per_kick": 0.125052,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.000467
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "TEN",
+   "edge_per_kick": 0.182955,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051832
+  },
+  {
+   "kicking_team": "ATL",
+   "opponent": "WAS",
+   "edge_per_kick": 0.138965,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.087512
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "ARI",
+   "edge_per_kick": 0.073358,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.017732
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "ATL",
+   "edge_per_kick": 0.050938,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050746
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "BUF",
+   "edge_per_kick": 0.113383,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.112495
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "CAR",
+   "edge_per_kick": 0.10729,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.017462
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "CHI",
+   "edge_per_kick": 0.125704,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.007039
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "CIN",
+   "edge_per_kick": 0.211624,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.088646
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "CLE",
+   "edge_per_kick": 0.154695,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.049042
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "DAL",
+   "edge_per_kick": 0.088387,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.027926
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "DEN",
+   "edge_per_kick": 0.242663,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.166565
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "DET",
+   "edge_per_kick": 0.120172,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.080671
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "GB",
+   "edge_per_kick": 0.097786,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.024599
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "HOU",
+   "edge_per_kick": 0.138603,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.022088
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "IND",
+   "edge_per_kick": 0.11179,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.040572
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "JAX",
+   "edge_per_kick": 0.166899,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.075379
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "KC",
+   "edge_per_kick": 0.110995,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.040975
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "LA",
+   "edge_per_kick": 0.133977,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.020107
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "LAC",
+   "edge_per_kick": 0.184778,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.121119
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "LV",
+   "edge_per_kick": 0.047175,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.032021
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "MIA",
+   "edge_per_kick": 0.146964,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.030258
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "MIN",
+   "edge_per_kick": 0.055405,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.064164
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "NE",
+   "edge_per_kick": 0.210965,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.10191
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "NO",
+   "edge_per_kick": 0.148458,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.106243
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "NYG",
+   "edge_per_kick": 0.109826,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.060971
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.094965,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.034099
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "PHI",
+   "edge_per_kick": 0.136015,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.033051
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "PIT",
+   "edge_per_kick": 0.157817,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.006745
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "SEA",
+   "edge_per_kick": 0.117157,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.132172
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "SF",
+   "edge_per_kick": 0.170357,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.156528
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "TB",
+   "edge_per_kick": 0.099167,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.006144
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "TEN",
+   "edge_per_kick": 0.150927,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.045221
+  },
+  {
+   "kicking_team": "BAL",
+   "opponent": "WAS",
+   "edge_per_kick": 0.113547,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.094122
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "ARI",
+   "edge_per_kick": 0.059591,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.003576
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "ATL",
+   "edge_per_kick": 0.050528,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.016934
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "BAL",
+   "edge_per_kick": 0.148705,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.074184
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "CAR",
+   "edge_per_kick": 0.093793,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.003846
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "CHI",
+   "edge_per_kick": 0.129669,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.028347
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "CIN",
+   "edge_per_kick": 0.215588,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.109954
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "CLE",
+   "edge_per_kick": 0.15866,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.07035
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "DAL",
+   "edge_per_kick": 0.092351,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.033934
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "DEN",
+   "edge_per_kick": 0.225319,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.14136
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "DET",
+   "edge_per_kick": 0.124136,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.059028
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "GB",
+   "edge_per_kick": 0.101752,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.02131
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "HOU",
+   "edge_per_kick": 0.12126,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00078
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "IND",
+   "edge_per_kick": 0.094447,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.019264
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "JAX",
+   "edge_per_kick": 0.170864,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.088036
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "KC",
+   "edge_per_kick": 0.114959,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.032819
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "LA",
+   "edge_per_kick": 0.117835,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.001201
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "LAC",
+   "edge_per_kick": 0.167435,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.08109
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "LV",
+   "edge_per_kick": 0.043689,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.013857
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "MIA",
+   "edge_per_kick": 0.129621,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00895
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "MIN",
+   "edge_per_kick": 0.065108,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.005738
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "NE",
+   "edge_per_kick": 0.214929,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.123218
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "NO",
+   "edge_per_kick": 0.152423,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.06997
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "NYG",
+   "edge_per_kick": 0.11379,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.045092
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.09893,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.052531
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "PHI",
+   "edge_per_kick": 0.118672,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.011743
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "PIT",
+   "edge_per_kick": 0.155037,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.014563
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "SEA",
+   "edge_per_kick": 0.121121,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.076641
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "SF",
+   "edge_per_kick": 0.153014,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.093554
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "TB",
+   "edge_per_kick": 0.103132,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.027452
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "TEN",
+   "edge_per_kick": 0.133583,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.023913
+  },
+  {
+   "kicking_team": "BUF",
+   "opponent": "WAS",
+   "edge_per_kick": 0.117511,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.066723
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "ARI",
+   "edge_per_kick": 0.169494,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.099247
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "ATL",
+   "edge_per_kick": 0.147074,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.119465
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "BAL",
+   "edge_per_kick": 0.262184,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.201488
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "BUF",
+   "edge_per_kick": 0.128003,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.070762
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "CHI",
+   "edge_per_kick": 0.214801,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.074476
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "CIN",
+   "edge_per_kick": 0.226244,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.007131
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "CLE",
+   "edge_per_kick": 0.201789,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.032473
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "DAL",
+   "edge_per_kick": 0.156597,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.05359
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "DEN",
+   "edge_per_kick": 0.338799,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.24808
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "DET",
+   "edge_per_kick": 0.135636,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.000844
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "GB",
+   "edge_per_kick": 0.193921,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.106114
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "HOU",
+   "edge_per_kick": 0.234739,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.103603
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "IND",
+   "edge_per_kick": 0.207926,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.122087
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "JAX",
+   "edge_per_kick": 0.187656,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.006136
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "KC",
+   "edge_per_kick": 0.166155,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.04054
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "LA",
+   "edge_per_kick": 0.230113,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.101622
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "LAC",
+   "edge_per_kick": 0.280914,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.202635
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "LV",
+   "edge_per_kick": 0.143311,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.113536
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "MIA",
+   "edge_per_kick": 0.2431,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.111773
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "MIN",
+   "edge_per_kick": 0.085356,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.01533
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "NE",
+   "edge_per_kick": 0.225585,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.020395
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "NO",
+   "edge_per_kick": 0.163079,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.024728
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "NYG",
+   "edge_per_kick": 0.144991,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.020544
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.157002,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.047416
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "PHI",
+   "edge_per_kick": 0.232151,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.114566
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "PIT",
+   "edge_per_kick": 0.253953,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.08826
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "SEA",
+   "edge_per_kick": 0.131777,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.050657
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "SF",
+   "edge_per_kick": 0.266493,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.229952
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "TB",
+   "edge_per_kick": 0.189159,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.075371
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "TEN",
+   "edge_per_kick": 0.247062,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.126736
+  },
+  {
+   "kicking_team": "CAR",
+   "opponent": "WAS",
+   "edge_per_kick": 0.128168,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012607
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "ARI",
+   "edge_per_kick": 0.176705,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.080692
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "ATL",
+   "edge_per_kick": 0.154285,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.113706
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "BAL",
+   "edge_per_kick": 0.269396,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.182933
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "BUF",
+   "edge_per_kick": 0.15377,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.089317
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "CAR",
+   "edge_per_kick": 0.210637,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.080422
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "CIN",
+   "edge_per_kick": 0.252011,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.025686
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "CLE",
+   "edge_per_kick": 0.209001,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.013919
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "DAL",
+   "edge_per_kick": 0.163808,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.035035
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "DEN",
+   "edge_per_kick": 0.34601,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.229525
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "DET",
+   "edge_per_kick": 0.160558,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.017711
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "GB",
+   "edge_per_kick": 0.201133,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.087559
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "HOU",
+   "edge_per_kick": 0.24195,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.085049
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "IND",
+   "edge_per_kick": 0.215138,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.103533
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "JAX",
+   "edge_per_kick": 0.207286,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012419
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "KC",
+   "edge_per_kick": 0.173367,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.021985
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "LA",
+   "edge_per_kick": 0.237325,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.083067
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "LAC",
+   "edge_per_kick": 0.288125,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.18408
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "LV",
+   "edge_per_kick": 0.150523,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.094981
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "MIA",
+   "edge_per_kick": 0.250311,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.093218
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "MIN",
+   "edge_per_kick": 0.095792,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.003225
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "NE",
+   "edge_per_kick": 0.251352,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.03895
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "NO",
+   "edge_per_kick": 0.188845,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.043283
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "NYG",
+   "edge_per_kick": 0.152202,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00199
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.164214,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.028862
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "PHI",
+   "edge_per_kick": 0.239363,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.096011
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "PIT",
+   "edge_per_kick": 0.261164,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.069705
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "SEA",
+   "edge_per_kick": 0.157544,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.069211
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "SF",
+   "edge_per_kick": 0.273704,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.219489
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "TB",
+   "edge_per_kick": 0.19637,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.056816
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "TEN",
+   "edge_per_kick": 0.254274,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.108181
+  },
+  {
+   "kicking_team": "CHI",
+   "opponent": "WAS",
+   "edge_per_kick": 0.153934,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.031162
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "ARI",
+   "edge_per_kick": 0.139728,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.03779
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "ATL",
+   "edge_per_kick": 0.117308,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.070805
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "BAL",
+   "edge_per_kick": 0.232418,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.140031
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "BUF",
+   "edge_per_kick": 0.159694,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.113023
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "CAR",
+   "edge_per_kick": 0.17366,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.037521
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "CHI",
+   "edge_per_kick": 0.185035,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.01302
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "CLE",
+   "edge_per_kick": 0.201006,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.028983
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "DAL",
+   "edge_per_kick": 0.134698,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.007867
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "DEN",
+   "edge_per_kick": 0.309032,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.186624
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "DET",
+   "edge_per_kick": 0.166483,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.060613
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "GB",
+   "edge_per_kick": 0.164155,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.044658
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "HOU",
+   "edge_per_kick": 0.204973,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.042147
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "IND",
+   "edge_per_kick": 0.17816,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.060631
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "JAX",
+   "edge_per_kick": 0.21321,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.05532
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "KC",
+   "edge_per_kick": 0.157306,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.020917
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "LA",
+   "edge_per_kick": 0.200347,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.040165
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "LAC",
+   "edge_per_kick": 0.251148,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.141178
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "LV",
+   "edge_per_kick": 0.113545,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.052079
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "MIA",
+   "edge_per_kick": 0.213334,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050317
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "MIN",
+   "edge_per_kick": 0.101716,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.046126
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "NE",
+   "edge_per_kick": 0.257276,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.081851
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "NO",
+   "edge_per_kick": 0.194769,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.086184
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "NYG",
+   "edge_per_kick": 0.156137,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.040912
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.141276,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.01404
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "PHI",
+   "edge_per_kick": 0.202385,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.05311
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "PIT",
+   "edge_per_kick": 0.224186,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.026803
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "SEA",
+   "edge_per_kick": 0.163468,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.112113
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "SF",
+   "edge_per_kick": 0.236727,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.176587
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "TB",
+   "edge_per_kick": 0.159393,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.013915
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "TEN",
+   "edge_per_kick": 0.217296,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.06528
+  },
+  {
+   "kicking_team": "CIN",
+   "opponent": "WAS",
+   "edge_per_kick": 0.159858,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.074064
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "ARI",
+   "edge_per_kick": 0.096231,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.039733
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "ATL",
+   "edge_per_kick": 0.073811,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.065432
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "BAL",
+   "edge_per_kick": 0.188921,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.141974
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "BUF",
+   "edge_per_kick": 0.114254,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.081648
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "CAR",
+   "edge_per_kick": 0.130163,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.039464
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "CHI",
+   "edge_per_kick": 0.141538,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.014963
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "CIN",
+   "edge_per_kick": 0.212495,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.066645
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "DAL",
+   "edge_per_kick": 0.089258,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.005924
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "DEN",
+   "edge_per_kick": 0.265536,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.188567
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "DET",
+   "edge_per_kick": 0.121043,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.05867
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "GB",
+   "edge_per_kick": 0.120658,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.046601
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "HOU",
+   "edge_per_kick": 0.161476,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.04409
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "IND",
+   "edge_per_kick": 0.134663,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.062574
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "JAX",
+   "edge_per_kick": 0.167771,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.053378
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "KC",
+   "edge_per_kick": 0.111866,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.018974
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "LA",
+   "edge_per_kick": 0.15685,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.042108
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "LAC",
+   "edge_per_kick": 0.207651,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.143121
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "LV",
+   "edge_per_kick": 0.070048,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.054022
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "MIA",
+   "edge_per_kick": 0.169837,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.05226
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "MIN",
+   "edge_per_kick": 0.056276,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.033317
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "NE",
+   "edge_per_kick": 0.211836,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.079908
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "NO",
+   "edge_per_kick": 0.149329,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.084241
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "NYG",
+   "edge_per_kick": 0.110697,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.038969
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.095836,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012097
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "PHI",
+   "edge_per_kick": 0.158888,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.055052
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "PIT",
+   "edge_per_kick": 0.180689,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.028746
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "SEA",
+   "edge_per_kick": 0.118028,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.11017
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "SF",
+   "edge_per_kick": 0.19323,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.175919
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "TB",
+   "edge_per_kick": 0.115896,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.015858
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "TEN",
+   "edge_per_kick": 0.173799,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.067223
+  },
+  {
+   "kicking_team": "CLE",
+   "opponent": "WAS",
+   "edge_per_kick": 0.114418,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.072121
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "ARI",
+   "edge_per_kick": 0.218138,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.04346
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "ATL",
+   "edge_per_kick": 0.195718,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.076475
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "BAL",
+   "edge_per_kick": 0.310829,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.145701
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "BUF",
+   "edge_per_kick": 0.232434,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.126549
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "CAR",
+   "edge_per_kick": 0.25207,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.043191
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "CHI",
+   "edge_per_kick": 0.263445,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.01869
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "CIN",
+   "edge_per_kick": 0.330675,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.062918
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "CLE",
+   "edge_per_kick": 0.273747,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.023313
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "DEN",
+   "edge_per_kick": 0.387443,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.192294
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "DET",
+   "edge_per_kick": 0.239223,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.054943
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "GB",
+   "edge_per_kick": 0.242566,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050328
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "HOU",
+   "edge_per_kick": 0.283383,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.047817
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "IND",
+   "edge_per_kick": 0.256571,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.066301
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "JAX",
+   "edge_per_kick": 0.285951,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.04965
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "KC",
+   "edge_per_kick": 0.230046,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.015247
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "LA",
+   "edge_per_kick": 0.278758,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.045835
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "LAC",
+   "edge_per_kick": 0.329558,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.146848
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "LV",
+   "edge_per_kick": 0.191956,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.057749
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "MIA",
+   "edge_per_kick": 0.291744,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.055987
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "MIN",
+   "edge_per_kick": 0.174457,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.040457
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "NE",
+   "edge_per_kick": 0.330016,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.076181
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "NO",
+   "edge_per_kick": 0.26751,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.080514
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "NYG",
+   "edge_per_kick": 0.228877,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.035242
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.214017,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.00837
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "PHI",
+   "edge_per_kick": 0.280796,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.05878
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "PIT",
+   "edge_per_kick": 0.302597,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.032473
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "SEA",
+   "edge_per_kick": 0.236208,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.106443
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "SF",
+   "edge_per_kick": 0.315137,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.182257
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "TB",
+   "edge_per_kick": 0.237803,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.019585
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "TEN",
+   "edge_per_kick": 0.295707,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.07095
+  },
+  {
+   "kicking_team": "DAL",
+   "opponent": "WAS",
+   "edge_per_kick": 0.232598,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.068394
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "ARI",
+   "edge_per_kick": 0.15864,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.090363
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "ATL",
+   "edge_per_kick": 0.13622,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.123377
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "BAL",
+   "edge_per_kick": 0.25133,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.192604
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "BUF",
+   "edge_per_kick": 0.126033,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.079646
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "CAR",
+   "edge_per_kick": 0.192572,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.090094
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "CHI",
+   "edge_per_kick": 0.203947,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.065593
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "CIN",
+   "edge_per_kick": 0.224274,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.016015
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "CLE",
+   "edge_per_kick": 0.190936,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.02359
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "DAL",
+   "edge_per_kick": 0.145743,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.044706
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "DET",
+   "edge_per_kick": 0.132822,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.00804
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "GB",
+   "edge_per_kick": 0.183068,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.09723
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "HOU",
+   "edge_per_kick": 0.223885,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.09472
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "IND",
+   "edge_per_kick": 0.197072,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.113204
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "JAX",
+   "edge_per_kick": 0.17955,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.002748
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "KC",
+   "edge_per_kick": 0.155301,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.031656
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "LA",
+   "edge_per_kick": 0.21926,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.092738
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "LAC",
+   "edge_per_kick": 0.27006,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.193751
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "LV",
+   "edge_per_kick": 0.132458,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.104652
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "MIA",
+   "edge_per_kick": 0.232246,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.10289
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "MIN",
+   "edge_per_kick": 0.074502,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.006446
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "NE",
+   "edge_per_kick": 0.223615,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.029278
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "NO",
+   "edge_per_kick": 0.161109,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.033611
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "NYG",
+   "edge_per_kick": 0.134137,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.011661
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.146148,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.038533
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "PHI",
+   "edge_per_kick": 0.221297,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.105682
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "PIT",
+   "edge_per_kick": 0.243099,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.079376
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "SEA",
+   "edge_per_kick": 0.129807,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.05954
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "SF",
+   "edge_per_kick": 0.255639,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.22916
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "TB",
+   "edge_per_kick": 0.178305,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.066488
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "TEN",
+   "edge_per_kick": 0.236209,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.117853
+  },
+  {
+   "kicking_team": "DEN",
+   "opponent": "WAS",
+   "edge_per_kick": 0.126197,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021491
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "ARI",
+   "edge_per_kick": 0.127199,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051384
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "ATL",
+   "edge_per_kick": 0.104779,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.084398
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "BAL",
+   "edge_per_kick": 0.219889,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.153624
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "BUF",
+   "edge_per_kick": 0.133571,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.100966
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "CAR",
+   "edge_per_kick": 0.161131,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051114
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "CHI",
+   "edge_per_kick": 0.172506,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.026613
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "CIN",
+   "edge_per_kick": 0.231812,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.054994
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "CLE",
+   "edge_per_kick": 0.174884,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.01539
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "DAL",
+   "edge_per_kick": 0.114302,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.005726
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "DEN",
+   "edge_per_kick": 0.296503,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.200217
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "GB",
+   "edge_per_kick": 0.151626,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.058251
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "HOU",
+   "edge_per_kick": 0.192444,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.05574
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "IND",
+   "edge_per_kick": 0.165631,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.074224
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "JAX",
+   "edge_per_kick": 0.187088,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.041727
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "KC",
+   "edge_per_kick": 0.131184,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.007324
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "LA",
+   "edge_per_kick": 0.187818,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.053759
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "LAC",
+   "edge_per_kick": 0.238619,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.154771
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "LV",
+   "edge_per_kick": 0.101016,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.065672
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "MIA",
+   "edge_per_kick": 0.200805,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.06391
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "MIN",
+   "edge_per_kick": 0.075594,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.032533
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "NE",
+   "edge_per_kick": 0.231154,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.068258
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "NO",
+   "edge_per_kick": 0.168647,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.072591
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "NYG",
+   "edge_per_kick": 0.130014,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.027319
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.115154,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000447
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "PHI",
+   "edge_per_kick": 0.189856,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.066703
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "PIT",
+   "edge_per_kick": 0.211657,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.040396
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "SEA",
+   "edge_per_kick": 0.137346,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.09852
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "SF",
+   "edge_per_kick": 0.224198,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.19018
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "TB",
+   "edge_per_kick": 0.146864,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.027508
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "TEN",
+   "edge_per_kick": 0.204767,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.078873
+  },
+  {
+   "kicking_team": "DET",
+   "opponent": "WAS",
+   "edge_per_kick": 0.133736,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.06047
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "ARI",
+   "edge_per_kick": 0.07268,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.03748
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "ATL",
+   "edge_per_kick": 0.05026,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.070494
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "BAL",
+   "edge_per_kick": 0.165371,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.139721
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "BUF",
+   "edge_per_kick": 0.092957,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.116214
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "CAR",
+   "edge_per_kick": 0.106612,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.03721
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "CHI",
+   "edge_per_kick": 0.117987,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.012709
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "CIN",
+   "edge_per_kick": 0.191198,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.068898
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "CLE",
+   "edge_per_kick": 0.134269,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.029293
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "DAL",
+   "edge_per_kick": 0.067961,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008177
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "DEN",
+   "edge_per_kick": 0.241985,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.186313
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "DET",
+   "edge_per_kick": 0.099746,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.060923
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "HOU",
+   "edge_per_kick": 0.137925,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.041836
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "IND",
+   "edge_per_kick": 0.111113,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.06032
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "JAX",
+   "edge_per_kick": 0.146473,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.055631
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "KC",
+   "edge_per_kick": 0.090569,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021227
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "LA",
+   "edge_per_kick": 0.1333,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.039855
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "LAC",
+   "edge_per_kick": 0.1841,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.140868
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "LV",
+   "edge_per_kick": 0.046498,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051769
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "MIA",
+   "edge_per_kick": 0.146286,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050006
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "MIN",
+   "edge_per_kick": 0.034979,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.046437
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "NE",
+   "edge_per_kick": 0.190539,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.082162
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "NO",
+   "edge_per_kick": 0.128032,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.086495
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "NYG",
+   "edge_per_kick": 0.089399,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.041223
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.074539,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.014351
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "PHI",
+   "edge_per_kick": 0.135338,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.052799
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "PIT",
+   "edge_per_kick": 0.157139,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.026493
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "SEA",
+   "edge_per_kick": 0.096731,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.112423
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "SF",
+   "edge_per_kick": 0.169679,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.176277
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "TB",
+   "edge_per_kick": 0.092345,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.013604
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "TEN",
+   "edge_per_kick": 0.150249,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.064969
+  },
+  {
+   "kicking_team": "GB",
+   "opponent": "WAS",
+   "edge_per_kick": 0.093121,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.074374
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "ARI",
+   "edge_per_kick": 0.100576,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.102791
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "ATL",
+   "edge_per_kick": 0.078156,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.069777
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "BAL",
+   "edge_per_kick": 0.193267,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.160895
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "BUF",
+   "edge_per_kick": 0.055542,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.022937
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "CAR",
+   "edge_per_kick": 0.134508,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.102521
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "CHI",
+   "edge_per_kick": 0.145883,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.07802
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "CIN",
+   "edge_per_kick": 0.153783,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.003587
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "CLE",
+   "edge_per_kick": 0.132872,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.036017
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "DAL",
+   "edge_per_kick": 0.08768,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.057134
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "DEN",
+   "edge_per_kick": 0.269881,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.228071
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "DET",
+   "edge_per_kick": 0.066719,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.004388
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "GB",
+   "edge_per_kick": 0.125004,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.065401
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "IND",
+   "edge_per_kick": 0.139009,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.125631
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "JAX",
+   "edge_per_kick": 0.118739,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00968
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "KC",
+   "edge_per_kick": 0.097238,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.044084
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "LA",
+   "edge_per_kick": 0.161196,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.105166
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "LAC",
+   "edge_per_kick": 0.211996,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.167801
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "LV",
+   "edge_per_kick": 0.074394,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.072854
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "MIA",
+   "edge_per_kick": 0.174183,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.09747
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "MIN",
+   "edge_per_kick": 0.022959,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.00652
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "NE",
+   "edge_per_kick": 0.153124,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.016851
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "NO",
+   "edge_per_kick": 0.090618,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021184
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "NYG",
+   "edge_per_kick": 0.076073,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.024088
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.088085,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.05096
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "PHI",
+   "edge_per_kick": 0.163234,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.11811
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "PIT",
+   "edge_per_kick": 0.185035,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.091804
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "SEA",
+   "edge_per_kick": 0.059316,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.047113
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "SF",
+   "edge_per_kick": 0.197575,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.180265
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "TB",
+   "edge_per_kick": 0.120242,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.078915
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "TEN",
+   "edge_per_kick": 0.178145,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.13028
+  },
+  {
+   "kicking_team": "HOU",
+   "opponent": "WAS",
+   "edge_per_kick": 0.055706,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009063
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "ARI",
+   "edge_per_kick": 0.122037,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.03607
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "ATL",
+   "edge_per_kick": 0.099617,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.069084
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "BAL",
+   "edge_per_kick": 0.214727,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.138311
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "BUF",
+   "edge_per_kick": 0.143723,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.130937
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "CAR",
+   "edge_per_kick": 0.155969,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.035801
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "CHI",
+   "edge_per_kick": 0.167344,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.0113
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "CIN",
+   "edge_per_kick": 0.241964,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.070308
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "CLE",
+   "edge_per_kick": 0.185035,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.030703
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "DAL",
+   "edge_per_kick": 0.118727,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009587
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "DEN",
+   "edge_per_kick": 0.291342,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.184903
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "DET",
+   "edge_per_kick": 0.150512,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.062333
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "GB",
+   "edge_per_kick": 0.146464,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.042937
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "HOU",
+   "edge_per_kick": 0.187282,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.040427
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "JAX",
+   "edge_per_kick": 0.19724,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.057041
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "KC",
+   "edge_per_kick": 0.141335,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.022637
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "LA",
+   "edge_per_kick": 0.182656,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.038445
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "LAC",
+   "edge_per_kick": 0.233457,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.139458
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "LV",
+   "edge_per_kick": 0.095854,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050359
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "MIA",
+   "edge_per_kick": 0.195643,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.048597
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "MIN",
+   "edge_per_kick": 0.085745,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.047847
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "NE",
+   "edge_per_kick": 0.241305,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.083571
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "NO",
+   "edge_per_kick": 0.178798,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.087904
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "NYG",
+   "edge_per_kick": 0.140166,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.042632
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.125305,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.01576
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "PHI",
+   "edge_per_kick": 0.184694,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051389
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "PIT",
+   "edge_per_kick": 0.206495,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.025083
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "SEA",
+   "edge_per_kick": 0.147497,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.113833
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "SF",
+   "edge_per_kick": 0.219036,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.174867
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "TB",
+   "edge_per_kick": 0.141702,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.012195
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "TEN",
+   "edge_per_kick": 0.199605,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.06356
+  },
+  {
+   "kicking_team": "IND",
+   "opponent": "WAS",
+   "edge_per_kick": 0.143887,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.075784
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "ARI",
+   "edge_per_kick": 0.106849,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.054702
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "ATL",
+   "edge_per_kick": 0.051414,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021688
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "BAL",
+   "edge_per_kick": 0.144837,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.047539
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "BUF",
+   "edge_per_kick": 0.164605,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.154474
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "CAR",
+   "edge_per_kick": 0.14105,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.054971
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "CHI",
+   "edge_per_kick": 0.176926,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.079472
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "CIN",
+   "edge_per_kick": 0.262846,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.16108
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "CLE",
+   "edge_per_kick": 0.205918,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.121475
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "DAL",
+   "edge_per_kick": 0.139609,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.100359
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "DEN",
+   "edge_per_kick": 0.221452,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.094131
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "DET",
+   "edge_per_kick": 0.171394,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.153105
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "GB",
+   "edge_per_kick": 0.124409,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.047835
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "HOU",
+   "edge_per_kick": 0.167737,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.050345
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "IND",
+   "edge_per_kick": 0.122441,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.031861
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "KC",
+   "edge_per_kick": 0.162217,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.113409
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "LA",
+   "edge_per_kick": 0.165093,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.052327
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "LAC",
+   "edge_per_kick": 0.163567,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.048686
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "LV",
+   "edge_per_kick": 0.066377,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.040413
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "MIA",
+   "edge_per_kick": 0.167928,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.042175
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "MIN",
+   "edge_per_kick": 0.106627,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.106143
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "NE",
+   "edge_per_kick": 0.262187,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.174343
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "NO",
+   "edge_per_kick": 0.199681,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.178676
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "NYG",
+   "edge_per_kick": 0.161048,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.133404
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.146187,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.106532
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "PHI",
+   "edge_per_kick": 0.154187,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.039383
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "PIT",
+   "edge_per_kick": 0.202295,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.065689
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "SEA",
+   "edge_per_kick": 0.168379,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.188522
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "SF",
+   "edge_per_kick": 0.149146,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.084095
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "TB",
+   "edge_per_kick": 0.150389,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.078577
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "TEN",
+   "edge_per_kick": 0.156928,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.027212
+  },
+  {
+   "kicking_team": "JAX",
+   "opponent": "WAS",
+   "edge_per_kick": 0.164769,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.166556
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "ARI",
+   "edge_per_kick": 0.165937,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.119611
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "ATL",
+   "edge_per_kick": 0.110502,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.086597
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "BAL",
+   "edge_per_kick": 0.156386,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.017371
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "BUF",
+   "edge_per_kick": 0.223693,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.191088
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "CAR",
+   "edge_per_kick": 0.200138,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.119881
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "CHI",
+   "edge_per_kick": 0.236014,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.144382
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "CIN",
+   "edge_per_kick": 0.321934,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.225989
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "CLE",
+   "edge_per_kick": 0.265006,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.186385
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "DAL",
+   "edge_per_kick": 0.198697,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.165269
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "DEN",
+   "edge_per_kick": 0.21563,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.029222
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "DET",
+   "edge_per_kick": 0.230482,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.207524
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "GB",
+   "edge_per_kick": 0.183497,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.112744
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "HOU",
+   "edge_per_kick": 0.226826,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.115255
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "IND",
+   "edge_per_kick": 0.181529,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.096771
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "JAX",
+   "edge_per_kick": 0.27721,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.212722
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "LA",
+   "edge_per_kick": 0.224181,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.117236
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "LAC",
+   "edge_per_kick": 0.173969,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.016224
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "LV",
+   "edge_per_kick": 0.125466,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.105322
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "MIA",
+   "edge_per_kick": 0.227017,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.107085
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "MIN",
+   "edge_per_kick": 0.165716,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.142757
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "NE",
+   "edge_per_kick": 0.321275,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.239253
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "NO",
+   "edge_per_kick": 0.258769,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.218466
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "NYG",
+   "edge_per_kick": 0.220136,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.193587
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.205276,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.171442
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "PHI",
+   "edge_per_kick": 0.213275,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.104292
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "PIT",
+   "edge_per_kick": 0.261383,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.130599
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "SEA",
+   "edge_per_kick": 0.227467,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.225136
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "SF",
+   "edge_per_kick": 0.143324,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.019185
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "TB",
+   "edge_per_kick": 0.209477,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.143487
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "TEN",
+   "edge_per_kick": 0.216016,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.092122
+  },
+  {
+   "kicking_team": "KC",
+   "opponent": "WAS",
+   "edge_per_kick": 0.223857,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.215218
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "ARI",
+   "edge_per_kick": 0.046909,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.029786
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "ATL",
+   "edge_per_kick": 0.028074,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.003584
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "BAL",
+   "edge_per_kick": 0.1396,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.087533
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "BUF",
+   "edge_per_kick": 0.07488,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.02258
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "CAR",
+   "edge_per_kick": 0.080841,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.029516
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "CHI",
+   "edge_per_kick": 0.092216,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.005015
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "CIN",
+   "edge_per_kick": 0.173121,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.076592
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "CLE",
+   "edge_per_kick": 0.116193,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.036988
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "DAL",
+   "edge_per_kick": 0.049884,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.013921
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "DEN",
+   "edge_per_kick": 0.216214,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.154709
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "DET",
+   "edge_per_kick": 0.081669,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.039016
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "GB",
+   "edge_per_kick": 0.079298,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.007961
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "HOU",
+   "edge_per_kick": 0.112155,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.034142
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "IND",
+   "edge_per_kick": 0.085342,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.052626
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "JAX",
+   "edge_per_kick": 0.128397,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.063325
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "KC",
+   "edge_per_kick": 0.072492,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.012807
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "LAC",
+   "edge_per_kick": 0.158329,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.09444
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "LV",
+   "edge_per_kick": 0.021234,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000507
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "MIA",
+   "edge_per_kick": 0.120516,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.024109
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "MIN",
+   "edge_per_kick": 0.042653,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.025751
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "NE",
+   "edge_per_kick": 0.172462,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.089856
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "NO",
+   "edge_per_kick": 0.109956,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.049958
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "NYG",
+   "edge_per_kick": 0.071323,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.025079
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.056462,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.022045
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "PHI",
+   "edge_per_kick": 0.109567,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.045105
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "PIT",
+   "edge_per_kick": 0.131368,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.018799
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "SEA",
+   "edge_per_kick": 0.078654,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.056628
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "SF",
+   "edge_per_kick": 0.143908,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.106903
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "TB",
+   "edge_per_kick": 0.066574,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00591
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "TEN",
+   "edge_per_kick": 0.124478,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.057275
+  },
+  {
+   "kicking_team": "LA",
+   "opponent": "WAS",
+   "edge_per_kick": 0.075044,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.04671
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "ARI",
+   "edge_per_kick": 0.036624,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.035723
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "ATL",
+   "edge_per_kick": 0.014204,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.005825
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "BAL",
+   "edge_per_kick": 0.129315,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.096943
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "BUF",
+   "edge_per_kick": 0.058658,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.026052
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "CAR",
+   "edge_per_kick": 0.070556,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.035453
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "CHI",
+   "edge_per_kick": 0.081931,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.010952
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "CIN",
+   "edge_per_kick": 0.156899,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.070655
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "CLE",
+   "edge_per_kick": 0.09997,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.03105
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "DAL",
+   "edge_per_kick": 0.033662,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009934
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "DEN",
+   "edge_per_kick": 0.205929,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.164119
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "DET",
+   "edge_per_kick": 0.065447,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.042488
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "GB",
+   "edge_per_kick": 0.061052,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.001449
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "HOU",
+   "edge_per_kick": 0.101869,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.040079
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "IND",
+   "edge_per_kick": 0.075057,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.058563
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "JAX",
+   "edge_per_kick": 0.112175,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.057388
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "KC",
+   "edge_per_kick": 0.05627,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.016279
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "LA",
+   "edge_per_kick": 0.097244,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.038098
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "LV",
+   "edge_per_kick": 0.010442,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.008902
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "MIA",
+   "edge_per_kick": 0.11023,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.033518
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "MIN",
+   "edge_per_kick": 0.022959,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.022279
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "NE",
+   "edge_per_kick": 0.15624,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.083919
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "NO",
+   "edge_per_kick": 0.093733,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.05343
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "NYG",
+   "edge_per_kick": 0.055101,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.028552
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.04024,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.016108
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "PHI",
+   "edge_per_kick": 0.099282,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051042
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "PIT",
+   "edge_per_kick": 0.121083,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.024736
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "SEA",
+   "edge_per_kick": 0.062432,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.0601
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "SF",
+   "edge_per_kick": 0.133623,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.116313
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "TB",
+   "edge_per_kick": 0.056289,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.011847
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "TEN",
+   "edge_per_kick": 0.114193,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.063212
+  },
+  {
+   "kicking_team": "LAC",
+   "opponent": "WAS",
+   "edge_per_kick": 0.058822,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.050182
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "ARI",
+   "edge_per_kick": 0.105379,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.053261
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "ATL",
+   "edge_per_kick": 0.082959,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.059956
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "BAL",
+   "edge_per_kick": 0.19807,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.151074
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "BUF",
+   "edge_per_kick": 0.109874,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.062645
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "CAR",
+   "edge_per_kick": 0.139311,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.052992
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "CHI",
+   "edge_per_kick": 0.150686,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.028491
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "CIN",
+   "edge_per_kick": 0.208115,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.053117
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "CLE",
+   "edge_per_kick": 0.151187,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.013512
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "DAL",
+   "edge_per_kick": 0.092483,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.007604
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "DEN",
+   "edge_per_kick": 0.274684,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.202095
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "DET",
+   "edge_per_kick": 0.116663,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.045142
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "GB",
+   "edge_per_kick": 0.129807,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.05558
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "HOU",
+   "edge_per_kick": 0.170625,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.057618
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "IND",
+   "edge_per_kick": 0.143812,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.076102
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "JAX",
+   "edge_per_kick": 0.163391,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.039849
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "KC",
+   "edge_per_kick": 0.107486,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.005446
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "LA",
+   "edge_per_kick": 0.165999,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.055636
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "LAC",
+   "edge_per_kick": 0.216799,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.156649
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "MIA",
+   "edge_per_kick": 0.178986,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.065788
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "MIN",
+   "edge_per_kick": 0.051897,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.014314
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "NE",
+   "edge_per_kick": 0.207456,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.06638
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "NO",
+   "edge_per_kick": 0.14495,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.070713
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "NYG",
+   "edge_per_kick": 0.106317,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.025441
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.092888,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.001431
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "PHI",
+   "edge_per_kick": 0.168037,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.068581
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "PIT",
+   "edge_per_kick": 0.189838,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.042274
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "SEA",
+   "edge_per_kick": 0.113648,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.096642
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "SF",
+   "edge_per_kick": 0.202378,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.170444
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "TB",
+   "edge_per_kick": 0.125044,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.029386
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "TEN",
+   "edge_per_kick": 0.182948,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.080751
+  },
+  {
+   "kicking_team": "LV",
+   "opponent": "WAS",
+   "edge_per_kick": 0.110038,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.058592
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "ARI",
+   "edge_per_kick": -0.014664,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.012805
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "ATL",
+   "edge_per_kick": 0.008379,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.091282
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "BAL",
+   "edge_per_kick": 0.032372,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.029232
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "BUF",
+   "edge_per_kick": 0.032605,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.002318
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "CAR",
+   "edge_per_kick": 0.006733,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.0161
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "CHI",
+   "edge_per_kick": 0.042609,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.016091
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "CIN",
+   "edge_per_kick": 0.128528,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.082037
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "CLE",
+   "edge_per_kick": 0.0716,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.032799
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "DAL",
+   "edge_per_kick": 0.016268,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.010977
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "DEN",
+   "edge_per_kick": 0.079754,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.037944
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "DET",
+   "edge_per_kick": 0.037076,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.014118
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "GB",
+   "edge_per_kick": 0.059603,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.069512
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "HOU",
+   "edge_per_kick": 0.03342,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.022747
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "IND",
+   "edge_per_kick": 0.001395,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.013272
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "JAX",
+   "edge_per_kick": 0.083804,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.043126
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "KC",
+   "edge_per_kick": 0.039991,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.012091
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "LA",
+   "edge_per_kick": 0.030776,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.003781
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "LAC",
+   "edge_per_kick": 0.044195,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.022326
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "LV",
+   "edge_per_kick": 0.00154,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.06948
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "MIN",
+   "edge_per_kick": 0.022959,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050649
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "NE",
+   "edge_per_kick": 0.12787,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.151996
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "NO",
+   "edge_per_kick": 0.065363,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.02506
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "NYG",
+   "edge_per_kick": 0.02673,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.000182
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.01187,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.007621
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "PHI",
+   "edge_per_kick": 0.035713,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.015844
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "PIT",
+   "edge_per_kick": 0.067977,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.030195
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "SEA",
+   "edge_per_kick": 0.034062,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.03173
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "SF",
+   "edge_per_kick": 0.017311,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009863
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "TB",
+   "edge_per_kick": 0.025648,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.009576
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "TEN",
+   "edge_per_kick": 0.02261,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.02679
+  },
+  {
+   "kicking_team": "MIA",
+   "opponent": "WAS",
+   "edge_per_kick": 0.030452,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.021812
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "ARI",
+   "edge_per_kick": 0.075952,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008659
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "ATL",
+   "edge_per_kick": 0.044873,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.024355
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "BAL",
+   "edge_per_kick": 0.159983,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.093581
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "BUF",
+   "edge_per_kick": 0.133709,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.090151
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "CAR",
+   "edge_per_kick": 0.110154,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008929
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "CHI",
+   "edge_per_kick": 0.14603,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.03343
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "CIN",
+   "edge_per_kick": 0.23195,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.115037
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "CLE",
+   "edge_per_kick": 0.175021,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.075433
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "DAL",
+   "edge_per_kick": 0.108713,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.054317
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "DEN",
+   "edge_per_kick": 0.236598,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.140174
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "DET",
+   "edge_per_kick": 0.140498,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.106587
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "GB",
+   "edge_per_kick": 0.093513,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.001792
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "HOU",
+   "edge_per_kick": 0.136841,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.004303
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "IND",
+   "edge_per_kick": 0.105725,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.014181
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "JAX",
+   "edge_per_kick": 0.187226,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.10177
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "KC",
+   "edge_per_kick": 0.131321,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.067366
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "LA",
+   "edge_per_kick": 0.134197,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.006284
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "LAC",
+   "edge_per_kick": 0.178713,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.094728
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "LV",
+   "edge_per_kick": 0.041111,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00563
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "MIA",
+   "edge_per_kick": 0.140899,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.003867
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "NE",
+   "edge_per_kick": 0.231291,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.128301
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "NO",
+   "edge_per_kick": 0.168784,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.117529
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "NYG",
+   "edge_per_kick": 0.130152,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.087362
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.115291,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.06049
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "PHI",
+   "edge_per_kick": 0.12995,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.00666
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "PIT",
+   "edge_per_kick": 0.171398,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.019647
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "SEA",
+   "edge_per_kick": 0.137483,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.124199
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "SF",
+   "edge_per_kick": 0.164292,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.130137
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "TB",
+   "edge_per_kick": 0.119493,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.032535
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "TEN",
+   "edge_per_kick": 0.144862,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.01883
+  },
+  {
+   "kicking_team": "MIN",
+   "opponent": "WAS",
+   "edge_per_kick": 0.133873,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.114282
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "ARI",
+   "edge_per_kick": 0.126588,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.043355
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "ATL",
+   "edge_per_kick": 0.104168,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.076369
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "BAL",
+   "edge_per_kick": 0.219279,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.145595
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "BUF",
+   "edge_per_kick": 0.14099,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.126655
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "CAR",
+   "edge_per_kick": 0.16052,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.043085
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "CHI",
+   "edge_per_kick": 0.171895,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.018584
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "CIN",
+   "edge_per_kick": 0.239231,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.063023
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "CLE",
+   "edge_per_kick": 0.182303,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.023419
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "DAL",
+   "edge_per_kick": 0.115994,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.002303
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "DEN",
+   "edge_per_kick": 0.295893,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.192188
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "DET",
+   "edge_per_kick": 0.147779,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.055049
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "GB",
+   "edge_per_kick": 0.151016,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050222
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "HOU",
+   "edge_per_kick": 0.191833,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.047711
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "IND",
+   "edge_per_kick": 0.165021,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.066195
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "JAX",
+   "edge_per_kick": 0.194507,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.049756
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "KC",
+   "edge_per_kick": 0.138602,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.015352
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "LA",
+   "edge_per_kick": 0.187208,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.04573
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "LAC",
+   "edge_per_kick": 0.238008,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.146742
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "LV",
+   "edge_per_kick": 0.100406,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.057643
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "MIA",
+   "edge_per_kick": 0.200194,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.055881
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "MIN",
+   "edge_per_kick": 0.083012,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.040562
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "NO",
+   "edge_per_kick": 0.176066,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.08062
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "NYG",
+   "edge_per_kick": 0.137433,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.035348
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.122572,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008476
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "PHI",
+   "edge_per_kick": 0.189246,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.058674
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "PIT",
+   "edge_per_kick": 0.211047,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.032367
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "SEA",
+   "edge_per_kick": 0.144764,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.106549
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "SF",
+   "edge_per_kick": 0.223587,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.182151
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "TB",
+   "edge_per_kick": 0.146253,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.019479
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "TEN",
+   "edge_per_kick": 0.204157,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.070844
+  },
+  {
+   "kicking_team": "NE",
+   "opponent": "WAS",
+   "edge_per_kick": 0.141154,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.068499
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "ARI",
+   "edge_per_kick": 0.098888,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.002977
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "ATL",
+   "edge_per_kick": 0.076468,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.035991
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "BAL",
+   "edge_per_kick": 0.191579,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.105217
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "BUF",
+   "edge_per_kick": 0.153668,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.121063
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "CAR",
+   "edge_per_kick": 0.13282,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.002707
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "CHI",
+   "edge_per_kick": 0.165989,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021794
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "CIN",
+   "edge_per_kick": 0.251909,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.103401
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "CLE",
+   "edge_per_kick": 0.194981,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.063797
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "DAL",
+   "edge_per_kick": 0.128672,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.042681
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "DEN",
+   "edge_per_kick": 0.268193,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.15181
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "DET",
+   "edge_per_kick": 0.160457,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.095427
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "GB",
+   "edge_per_kick": 0.123316,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.009844
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "HOU",
+   "edge_per_kick": 0.164134,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.007333
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "IND",
+   "edge_per_kick": 0.137321,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.025817
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "JAX",
+   "edge_per_kick": 0.207185,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.090134
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "KC",
+   "edge_per_kick": 0.15128,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.055731
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "LA",
+   "edge_per_kick": 0.159508,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.005352
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "LAC",
+   "edge_per_kick": 0.210308,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.106364
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "LV",
+   "edge_per_kick": 0.072706,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.017265
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "MIA",
+   "edge_per_kick": 0.172494,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.015503
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "MIN",
+   "edge_per_kick": 0.09569,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.072732
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "NE",
+   "edge_per_kick": 0.25125,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.116665
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "NYG",
+   "edge_per_kick": 0.150111,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.075726
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.135251,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.048854
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "PHI",
+   "edge_per_kick": 0.161546,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.018296
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "PIT",
+   "edge_per_kick": 0.191358,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008011
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "SEA",
+   "edge_per_kick": 0.157442,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.146927
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "SF",
+   "edge_per_kick": 0.195887,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.141773
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "TB",
+   "edge_per_kick": 0.139452,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.020899
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "TEN",
+   "edge_per_kick": 0.176457,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.030466
+  },
+  {
+   "kicking_team": "NO",
+   "opponent": "WAS",
+   "edge_per_kick": 0.153832,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.108877
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "ARI",
+   "edge_per_kick": 0.163871,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.087119
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "ATL",
+   "edge_per_kick": 0.141451,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.120133
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "BAL",
+   "edge_per_kick": 0.256561,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.18936
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "BUF",
+   "edge_per_kick": 0.134508,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.08289
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "CAR",
+   "edge_per_kick": 0.197803,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.08685
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "CHI",
+   "edge_per_kick": 0.209178,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.062348
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "CIN",
+   "edge_per_kick": 0.232749,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.019259
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "CLE",
+   "edge_per_kick": 0.196166,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.020346
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "DAL",
+   "edge_per_kick": 0.150974,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.041462
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "DEN",
+   "edge_per_kick": 0.333176,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.235952
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "DET",
+   "edge_per_kick": 0.141297,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.011284
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "GB",
+   "edge_per_kick": 0.188298,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.093986
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "HOU",
+   "edge_per_kick": 0.229116,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.091476
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "IND",
+   "edge_per_kick": 0.202303,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.10996
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "JAX",
+   "edge_per_kick": 0.188025,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.005992
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "KC",
+   "edge_per_kick": 0.160532,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.028412
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "LA",
+   "edge_per_kick": 0.22449,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.089494
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "LAC",
+   "edge_per_kick": 0.275291,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.190507
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "LV",
+   "edge_per_kick": 0.137688,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.101408
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "MIA",
+   "edge_per_kick": 0.237477,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.099646
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "MIN",
+   "edge_per_kick": 0.079733,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.003202
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "NE",
+   "edge_per_kick": 0.23209,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.032523
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "NO",
+   "edge_per_kick": 0.169584,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.036856
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.151379,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.035289
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "PHI",
+   "edge_per_kick": 0.226528,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.102438
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "PIT",
+   "edge_per_kick": 0.24833,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.076132
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "SEA",
+   "edge_per_kick": 0.138282,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.062784
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "SF",
+   "edge_per_kick": 0.26087,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.225916
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "TB",
+   "edge_per_kick": 0.183536,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.063244
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "TEN",
+   "edge_per_kick": 0.241439,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.114608
+  },
+  {
+   "kicking_team": "NYG",
+   "opponent": "WAS",
+   "edge_per_kick": 0.134672,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.024735
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "ARI",
+   "edge_per_kick": 0.088758,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.02393
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "ATL",
+   "edge_per_kick": 0.066338,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.011612
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "BAL",
+   "edge_per_kick": 0.181449,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.10273
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "BUF",
+   "edge_per_kick": 0.122585,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.043632
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "CAR",
+   "edge_per_kick": 0.122691,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.02366
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "CHI",
+   "edge_per_kick": 0.134906,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000841
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "CIN",
+   "edge_per_kick": 0.220826,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.082448
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "CLE",
+   "edge_per_kick": 0.163897,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.042843
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "DAL",
+   "edge_per_kick": 0.097589,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021727
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "DEN",
+   "edge_per_kick": 0.258063,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.169906
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "DET",
+   "edge_per_kick": 0.129374,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.060068
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "GB",
+   "edge_per_kick": 0.113186,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.007236
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "HOU",
+   "edge_per_kick": 0.154004,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.028287
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "IND",
+   "edge_per_kick": 0.127191,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.046771
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "JAX",
+   "edge_per_kick": 0.176102,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.069181
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "KC",
+   "edge_per_kick": 0.120197,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.033859
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "LA",
+   "edge_per_kick": 0.149378,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.026305
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "LAC",
+   "edge_per_kick": 0.200178,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.109637
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "LV",
+   "edge_per_kick": 0.062576,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.014689
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "MIA",
+   "edge_per_kick": 0.162365,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.036457
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "MIN",
+   "edge_per_kick": 0.069306,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.004699
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "NE",
+   "edge_per_kick": 0.220167,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.095712
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "NO",
+   "edge_per_kick": 0.15766,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.07101
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "NYG",
+   "edge_per_kick": 0.119028,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.046132
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "PHI",
+   "edge_per_kick": 0.151416,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.039249
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "PIT",
+   "edge_per_kick": 0.173217,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.012943
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "SEA",
+   "edge_per_kick": 0.126359,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.07768
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "SF",
+   "edge_per_kick": 0.185757,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.1221
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "TB",
+   "edge_per_kick": 0.108424,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 5.5e-05
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "TEN",
+   "edge_per_kick": 0.166327,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.051419
+  },
+  {
+   "kicking_team": "NYJ",
+   "opponent": "WAS",
+   "edge_per_kick": 0.122749,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.067763
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "ARI",
+   "edge_per_kick": 0.148627,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.043774
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "ATL",
+   "edge_per_kick": 0.126207,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.076789
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "BAL",
+   "edge_per_kick": 0.241317,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.146015
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "BUF",
+   "edge_per_kick": 0.162609,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.112804
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "CAR",
+   "edge_per_kick": 0.182559,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.043505
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "CHI",
+   "edge_per_kick": 0.193934,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.019004
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "CIN",
+   "edge_per_kick": 0.26085,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.062604
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "CLE",
+   "edge_per_kick": 0.203921,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.022999
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "DAL",
+   "edge_per_kick": 0.137613,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.001883
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "DEN",
+   "edge_per_kick": 0.317932,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.192608
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "DET",
+   "edge_per_kick": 0.169398,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.054629
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "GB",
+   "edge_per_kick": 0.173055,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.050642
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "HOU",
+   "edge_per_kick": 0.213872,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.048131
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "IND",
+   "edge_per_kick": 0.187059,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.066615
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "JAX",
+   "edge_per_kick": 0.216126,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.049336
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "KC",
+   "edge_per_kick": 0.160221,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.014933
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "LA",
+   "edge_per_kick": 0.209246,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.04615
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "LAC",
+   "edge_per_kick": 0.260047,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.147162
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "LV",
+   "edge_per_kick": 0.122445,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.058063
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "MIA",
+   "edge_per_kick": 0.222233,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.056301
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "MIN",
+   "edge_per_kick": 0.104631,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.040142
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "NE",
+   "edge_per_kick": 0.260191,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.075867
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "NO",
+   "edge_per_kick": 0.197684,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.0802
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "NYG",
+   "edge_per_kick": 0.159052,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.034928
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.144191,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008056
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "PIT",
+   "edge_per_kick": 0.233086,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.032787
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "SEA",
+   "edge_per_kick": 0.166383,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.106129
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "SF",
+   "edge_per_kick": 0.245626,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.182571
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "TB",
+   "edge_per_kick": 0.168292,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.019899
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "TEN",
+   "edge_per_kick": 0.226196,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.071264
+  },
+  {
+   "kicking_team": "PHI",
+   "opponent": "WAS",
+   "edge_per_kick": 0.162773,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.068079
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "ARI",
+   "edge_per_kick": 0.153656,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012655
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "ATL",
+   "edge_per_kick": 0.118581,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.02036
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "BAL",
+   "edge_per_kick": 0.233691,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.089586
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "BUF",
+   "edge_per_kick": 0.211412,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.173815
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "CAR",
+   "edge_per_kick": 0.187857,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012924
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "CHI",
+   "edge_per_kick": 0.223733,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.037425
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "CIN",
+   "edge_per_kick": 0.309653,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.119033
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "CLE",
+   "edge_per_kick": 0.252725,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.079428
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "DAL",
+   "edge_per_kick": 0.186416,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.058312
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "DEN",
+   "edge_per_kick": 0.310306,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.136179
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "DET",
+   "edge_per_kick": 0.218201,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.111058
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "GB",
+   "edge_per_kick": 0.171216,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.005787
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "HOU",
+   "edge_per_kick": 0.214544,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008298
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "IND",
+   "edge_per_kick": 0.179433,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.010186
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "JAX",
+   "edge_per_kick": 0.264929,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.105765
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "KC",
+   "edge_per_kick": 0.209024,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.071362
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "LA",
+   "edge_per_kick": 0.2119,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.01028
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "LAC",
+   "edge_per_kick": 0.252421,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.090733
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "LV",
+   "edge_per_kick": 0.114819,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.001634
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "MIA",
+   "edge_per_kick": 0.214735,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000128
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "MIN",
+   "edge_per_kick": 0.153434,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.096571
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "NE",
+   "edge_per_kick": 0.308994,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.132296
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "NO",
+   "edge_per_kick": 0.246488,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.136629
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "NYG",
+   "edge_per_kick": 0.207855,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.091357
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.192994,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.064485
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "PHI",
+   "edge_per_kick": 0.203658,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.002665
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "SEA",
+   "edge_per_kick": 0.215186,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.162558
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "SF",
+   "edge_per_kick": 0.238,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.126142
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "TB",
+   "edge_per_kick": 0.197196,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.03653
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "TEN",
+   "edge_per_kick": 0.21857,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.014835
+  },
+  {
+   "kicking_team": "PIT",
+   "opponent": "WAS",
+   "edge_per_kick": 0.211576,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.124509
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "ARI",
+   "edge_per_kick": 0.184695,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.13793
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "ATL",
+   "edge_per_kick": 0.162275,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.153896
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "BAL",
+   "edge_per_kick": 0.277385,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.24017
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "BUF",
+   "edge_per_kick": 0.104522,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.032079
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "CAR",
+   "edge_per_kick": 0.218627,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.13766
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "CHI",
+   "edge_per_kick": 0.230002,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.113159
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "CIN",
+   "edge_per_kick": 0.234314,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.031552
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "CLE",
+   "edge_per_kick": 0.216991,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.071156
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "DAL",
+   "edge_per_kick": 0.171798,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.092272
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "DEN",
+   "edge_per_kick": 0.354,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.286763
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "DET",
+   "edge_per_kick": 0.150837,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.039526
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "GB",
+   "edge_per_kick": 0.209123,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.144797
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "HOU",
+   "edge_per_kick": 0.24994,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.142286
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "IND",
+   "edge_per_kick": 0.223127,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.16077
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "JAX",
+   "edge_per_kick": 0.202857,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.044819
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "KC",
+   "edge_per_kick": 0.181356,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.079223
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "LA",
+   "edge_per_kick": 0.245314,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.140305
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "LAC",
+   "edge_per_kick": 0.296115,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.241317
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "LV",
+   "edge_per_kick": 0.158513,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.152219
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "MIA",
+   "edge_per_kick": 0.258301,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.150456
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "MIN",
+   "edge_per_kick": 0.100557,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.054013
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "NE",
+   "edge_per_kick": 0.220392,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.018288
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "NO",
+   "edge_per_kick": 0.153552,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.013955
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "NYG",
+   "edge_per_kick": 0.160192,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.059227
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.172203,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.086099
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "PHI",
+   "edge_per_kick": 0.247352,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.153249
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "PIT",
+   "edge_per_kick": 0.269154,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.126942
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "SF",
+   "edge_per_kick": 0.281694,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.264383
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "TB",
+   "edge_per_kick": 0.20436,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.114054
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "TEN",
+   "edge_per_kick": 0.262264,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.165419
+  },
+  {
+   "kicking_team": "SEA",
+   "opponent": "WAS",
+   "edge_per_kick": 0.130762,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.026076
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "ARI",
+   "edge_per_kick": 0.117888,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.014744
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "ATL",
+   "edge_per_kick": 0.080724,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.01827
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "BAL",
+   "edge_per_kick": 0.195834,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.087497
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "BUF",
+   "edge_per_kick": 0.175644,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.121271
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "CAR",
+   "edge_per_kick": 0.152089,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.015013
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "CHI",
+   "edge_per_kick": 0.187965,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.039514
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "CIN",
+   "edge_per_kick": 0.273885,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.121122
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "CLE",
+   "edge_per_kick": 0.216957,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.081517
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "DAL",
+   "edge_per_kick": 0.150648,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.060401
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "DEN",
+   "edge_per_kick": 0.272449,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.134089
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "DET",
+   "edge_per_kick": 0.182433,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.113147
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "GB",
+   "edge_per_kick": 0.135448,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.007877
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "HOU",
+   "edge_per_kick": 0.178776,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.010387
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "IND",
+   "edge_per_kick": 0.141576,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.008097
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "JAX",
+   "edge_per_kick": 0.229161,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.107855
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "KC",
+   "edge_per_kick": 0.173256,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.073451
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "LA",
+   "edge_per_kick": 0.176132,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012369
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "LAC",
+   "edge_per_kick": 0.214564,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.088644
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "LV",
+   "edge_per_kick": 0.077416,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000455
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "MIA",
+   "edge_per_kick": 0.178967,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.002217
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "MIN",
+   "edge_per_kick": 0.117666,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.07294
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "NE",
+   "edge_per_kick": 0.273226,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.134386
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "NO",
+   "edge_per_kick": 0.21072,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.138719
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "NYG",
+   "edge_per_kick": 0.172087,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.093446
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.157226,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.066574
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "PHI",
+   "edge_per_kick": 0.165801,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.000575
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "PIT",
+   "edge_per_kick": 0.213333,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.025731
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "SEA",
+   "edge_per_kick": 0.179418,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.155319
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "TB",
+   "edge_per_kick": 0.161428,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.038619
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "TEN",
+   "edge_per_kick": 0.180712,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.012745
+  },
+  {
+   "kicking_team": "SF",
+   "opponent": "WAS",
+   "edge_per_kick": 0.175808,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.126598
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "ARI",
+   "edge_per_kick": 0.150335,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.012834
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "ATL",
+   "edge_per_kick": 0.115081,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.02018
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "BAL",
+   "edge_per_kick": 0.230191,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.089407
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "BUF",
+   "edge_per_kick": 0.208091,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.174223
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "CAR",
+   "edge_per_kick": 0.184536,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.013104
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "CHI",
+   "edge_per_kick": 0.220412,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.037605
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "CIN",
+   "edge_per_kick": 0.306332,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.119212
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "CLE",
+   "edge_per_kick": 0.249404,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.079607
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "DAL",
+   "edge_per_kick": 0.183095,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.058491
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "DEN",
+   "edge_per_kick": 0.306806,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.135999
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "DET",
+   "edge_per_kick": 0.21488,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.111237
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "GB",
+   "edge_per_kick": 0.167895,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.005967
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "HOU",
+   "edge_per_kick": 0.211224,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008477
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "IND",
+   "edge_per_kick": 0.175933,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.010007
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "JAX",
+   "edge_per_kick": 0.261608,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.105945
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "KC",
+   "edge_per_kick": 0.205703,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.071541
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "LA",
+   "edge_per_kick": 0.208579,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.010459
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "LAC",
+   "edge_per_kick": 0.248921,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.090554
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "LV",
+   "edge_per_kick": 0.111318,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.001455
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "MIA",
+   "edge_per_kick": 0.211415,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.000308
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "MIN",
+   "edge_per_kick": 0.150113,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.096751
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "NE",
+   "edge_per_kick": 0.305673,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.132476
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "NO",
+   "edge_per_kick": 0.243167,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.136809
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "NYG",
+   "edge_per_kick": 0.204534,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.091536
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.189674,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.064664
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "PHI",
+   "edge_per_kick": 0.200158,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.002485
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "PIT",
+   "edge_per_kick": 0.245781,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.023821
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "SEA",
+   "edge_per_kick": 0.211865,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.162737
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "SF",
+   "edge_per_kick": 0.2345,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.125963
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "TEN",
+   "edge_per_kick": 0.21507,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.014655
+  },
+  {
+   "kicking_team": "TB",
+   "opponent": "WAS",
+   "edge_per_kick": 0.208255,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.124688
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "ARI",
+   "edge_per_kick": 0.093393,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.094375
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "ATL",
+   "edge_per_kick": 0.070973,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.048913
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "BAL",
+   "edge_per_kick": 0.186083,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.14003
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "BUF",
+   "edge_per_kick": 0.053826,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.00754
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "CAR",
+   "edge_per_kick": 0.127325,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.097053
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "CHI",
+   "edge_per_kick": 0.1387,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.072552
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "CIN",
+   "edge_per_kick": 0.152067,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009055
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "CLE",
+   "edge_per_kick": 0.125688,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.030549
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "DAL",
+   "edge_per_kick": 0.080496,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.050546
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "DEN",
+   "edge_per_kick": 0.262698,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.207206
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "DET",
+   "edge_per_kick": 0.060615,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.001081
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "GB",
+   "edge_per_kick": 0.11782,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.044536
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "HOU",
+   "edge_per_kick": 0.158638,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.101679
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "IND",
+   "edge_per_kick": 0.131825,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.116749
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "JAX",
+   "edge_per_kick": 0.111555,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.004212
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "KC",
+   "edge_per_kick": 0.090054,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.036382
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "LA",
+   "edge_per_kick": 0.154012,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.099698
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "LAC",
+   "edge_per_kick": 0.204813,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.146937
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "LV",
+   "edge_per_kick": 0.06721,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.05199
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "MIA",
+   "edge_per_kick": 0.166999,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.076605
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "MIN",
+   "edge_per_kick": 0.03664,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.027385
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "NE",
+   "edge_per_kick": 0.151409,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.022319
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "NO",
+   "edge_per_kick": 0.088902,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.026652
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "NYG",
+   "edge_per_kick": 0.068889,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.01862
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.080901,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.045492
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "PHI",
+   "edge_per_kick": 0.15605,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.106656
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "PIT",
+   "edge_per_kick": 0.177851,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.086335
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "SEA",
+   "edge_per_kick": 0.057601,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.041588
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "SF",
+   "edge_per_kick": 0.190392,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.1594
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "TB",
+   "edge_per_kick": 0.113058,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.073447
+  },
+  {
+   "kicking_team": "TEN",
+   "opponent": "WAS",
+   "edge_per_kick": 0.053991,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.014531
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "ARI",
+   "edge_per_kick": 0.138644,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.024193
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "ATL",
+   "edge_per_kick": 0.092031,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.008821
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "BAL",
+   "edge_per_kick": 0.207141,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.078048
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "BUF",
+   "edge_per_kick": 0.1964,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.148094
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "CAR",
+   "edge_per_kick": 0.172846,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.024463
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "CHI",
+   "edge_per_kick": 0.208722,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.048964
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "CIN",
+   "edge_per_kick": 0.294641,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.130571
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "CLE",
+   "edge_per_kick": 0.237713,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.090967
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "DAL",
+   "edge_per_kick": 0.171404,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.069851
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "DEN",
+   "edge_per_kick": 0.283756,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.12464
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "DET",
+   "edge_per_kick": 0.203189,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.122596
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "GB",
+   "edge_per_kick": 0.156204,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.017326
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "HOU",
+   "edge_per_kick": 0.199533,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.019837
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "IND",
+   "edge_per_kick": 0.154236,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.001353
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "JAX",
+   "edge_per_kick": 0.249917,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.117304
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "KC",
+   "edge_per_kick": 0.194012,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.0829
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "LA",
+   "edge_per_kick": 0.196888,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.021818
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "LAC",
+   "edge_per_kick": 0.225871,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.079195
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "LV",
+   "edge_per_kick": 0.098173,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.009904
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "MIA",
+   "edge_per_kick": 0.199724,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.011667
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "MIN",
+   "edge_per_kick": 0.138423,
+   "runner_up_spot": "middle",
+   "runner_up_gap_per_kick": 0.099763
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "NE",
+   "edge_per_kick": 0.293982,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.143835
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "NO",
+   "edge_per_kick": 0.231476,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.148168
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "NYG",
+   "edge_per_kick": 0.192843,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.102896
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "NYJ",
+   "edge_per_kick": 0.177983,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.076024
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "PHI",
+   "edge_per_kick": 0.185982,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.008874
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "PIT",
+   "edge_per_kick": 0.23409,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.03518
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "SEA",
+   "edge_per_kick": 0.200174,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.174097
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "SF",
+   "edge_per_kick": 0.21145,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.114603
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "TB",
+   "edge_per_kick": 0.182185,
+   "runner_up_spot": "deep",
+   "runner_up_gap_per_kick": 0.048069
+  },
+  {
+   "kicking_team": "WAS",
+   "opponent": "TEN",
+   "edge_per_kick": 0.192019,
+   "runner_up_spot": "end_zone",
+   "runner_up_gap_per_kick": 0.003296
+  }
+ ]
+}

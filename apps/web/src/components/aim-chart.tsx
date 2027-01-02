@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useState } from "react";
 import { FootballLoader } from "@/components/football-loader";
 import { LandingSpotDiagram } from "@/components/landing-spot-diagram";
+import { Only3D } from "@/components/only-3d";
 import { Column } from "@/components/page";
 import { PillRadios } from "@/components/pill-radios";
 import { Stage } from "@/components/stage";
@@ -87,9 +88,11 @@ export function AimChart() {
 
       <Column className="mt-8">
         <p className="max-w-3xl text-mist">
-          Blue spots are legal targets. Orange spots cost the kicking team a penalty. In the 3D view, the
-          pale sleeve around each column is the 80% range of the average, and each arc shows a kick flying
-          to that spot. Pick a column to see its details, or drag to turn the field.
+          Blue spots are legal targets. Orange spots cost the kicking team a penalty.{" "}
+          <Only3D>
+            In the 3D view, the pale sleeve around each column is the 80% range of the average, and each arc shows a
+            kick flying to that spot. Pick a column to see its details, or drag to turn the field.
+          </Only3D>
         </p>
         <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="aim-table">
           <table className="w-full text-left sm:min-w-[34rem]">

@@ -12,13 +12,16 @@ export function situationResult({ score, quarter, weather }: Situation) {
     (each) => each.score_difference === score && String(each.quarter) === quarter && each.weather === weather,
   );
   if (!row) return undefined;
-  return {
-    best: row.best_landing_spot as LandingSpot,
-    spots: row.landing_spots.map(({ landing_spot, n, estimated_opponent_start_ep }) => ({
+  const spots = row.landing_spots.map(({ landing_spot, n, estimated_opponent_start_ep }) => ({
       spot: landing_spot as LandingSpot,
       opponentPoints: estimated_opponent_start_ep,
       kicks: n,
       lowSample: n < LOW_SAMPLE,
-    })),
+    }));
+  const solid = spots.filter(({ lowSample }) => !lowSample).toSorted((a, b) => a.opponentPoints - b.opponentPoints);
+  return {
+    /** The lowest estimate among spots with enough kicks. Missing when fewer than two have enough to compare. */
+    best: solid.length > 1 ? solid[0].spot : undefined,
+    spots,
   };
 }

@@ -84,3 +84,13 @@ Checked every number in `docs/submission/devpost.md` against `data/app/depth_cur
 - L12: `([X] pts/game)`
 - L18: `([X] automated tests)` (currently `39` total: `27` pipeline, `1` model, `11` web)
 - L38–L40: `[X] additional features`, `[X]+ yard explosive-return risk`, `[X] minutes after play-by-play publication` (3 placeholders)
+
+---
+
+## Matchup Edge Questions for Codex (2027-01-01)
+
+`pipeline/build_matchup_details.py` repeats the point estimate in `export_app.py` and matches all 992 edges. It adds kicks per game, edge per kick and the runner-up spot in `data/app/matchup_details.json`. No model output changed. **Run it after every `export_app.py` run**, or the web tests fail.
+
+1. **Baseline:** the edge compares a spot's average with a sure touchback to the 35 (`1.189` EP), not with a typical end-zone kick (about `1.07`, because 38% are returned). An average kick therefore already looks about `0.11` per kick better. Should the baseline be the league-average kick or the runner-up spot instead?
+2. **Scale:** the edge is then multiplied by 3.7 to 6.3 kickoffs a game, so it reaches `+2.2` points a game (`0.39` a kick). Is that believable when the team model did not beat league averages in the holdout?
+3. **Close calls:** `close_call` is true for 851 of 992 matchups (86%), including all 31 for Buffalo. The rule is that another spot wins in at least 10% of bootstrap draws. That may be too loose. Would 25%, or a gap per kick, separate real toss-ups better?
