@@ -22,3 +22,11 @@ Ranges use the 10th and 90th percentiles of 2,000 paired whole-game resamples wi
 Each kickoff has one observed spot. This holdout measures predictive accuracy at that spot. Alternate spots and matchup recommendation ranges cannot be validated from these outcomes.
 
 [Machine-readable results](../../data/app/validation.json)
+
+## Top-returner adjustment in app exports
+
+Matchups and opponent-specific situation estimates use rank-one returners from [returners.parquet](../../data/processed/returners.parquet) for the latest season. Within each receiving team and landing spot, the adjustment compares drive-start EP after the top player's returns with EP after other players' returns. It shrinks the difference with a 25-kick penalty based on the effective sample of the two groups, then weights it by the share of eligible kicks historically returned by other players. Touchbacks and other nonreturns dilute the adjustment. Missing comparisons use zero.
+
+Matchups recompute this adjustment in each whole-game bootstrap draw, with top-returner identities held fixed. Situation rows retain the league average and add opponent-specific EP and target rankings. Both estimates exclude plays without recorded drive-start EP. The adjustment is observational and can reflect differences in the kicks each player faced.
+
+The holdout above evaluates the team-only model. The latest-season top-returner rankings use games after the training cutoff, so they were excluded from holdout scoring.

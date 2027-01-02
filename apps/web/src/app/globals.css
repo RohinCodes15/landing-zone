@@ -162,3 +162,22 @@ h2 {
     animation-delay: 0s !important;
   }
 }
+
+/* With a matchup chosen, printing gives only the scouting sheet. */
+@page {
+  size: letter portrait;
+  margin: 0.5in;
+}
+
+@media print {
+  .prints-sheet {
+    color-scheme: light;
+    background: #fff;
+  }
+  .prints-sheet body > :not(main) {
+    display: none;
+  }
+  .scouting-sheet {
+    print-color-adjust: exact;
+  }
+}
