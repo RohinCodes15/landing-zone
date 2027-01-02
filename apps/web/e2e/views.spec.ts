@@ -14,7 +14,7 @@ async function labelAt(page: Page, text: string) {
   return { x: box.x + box.width / 2, bottom: box.y + box.height };
 }
 
-const panel = (page: Page) => page.locator("[aria-live=polite]");
+const panel = (page: Page) => page.locator("[aria-live=polite]").first();
 
 test("the season and landing spot can be changed from the keyboard", async ({ page }) => {
   await page.goto("/");
@@ -25,6 +25,21 @@ test("the season and landing spot can be changed from the keyboard", async ({ pa
   await page.getByRole("radio", { name: "Deep Landing Zone" }).focus();
   await page.keyboard.press("ArrowRight");
   await expect(panel(page).getByRole("heading")).toHaveText("Mid Landing Zone");
+});
+
+test("the game situation controls change the table", async ({ page }) => {
+  await page.goto("/matchup");
+  const table = page.getByRole("region", { name: "Game situation" }).getByRole("table");
+  const before = await table.innerText();
+  await page.getByRole("radio", { name: "1st" }).focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("radio", { name: "2nd" })).toBeChecked();
+  await expect.poll(() => table.innerText()).not.toBe(before);
+  for (const name of ["Ahead by 4+", "Wind 10+ mph"]) {
+    const last = await table.innerText();
+    await page.getByText(name, { exact: true }).click();
+    await expect.poll(() => table.innerText()).not.toBe(last);
+  }
 });
 
 test("clicking a column opens its details", async ({ page }) => {
