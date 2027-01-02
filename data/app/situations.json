@@ -1,110 +1,2051 @@
-[
-  {"score": "behind", "quarter": 1, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.274085, "n": 5, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.222297, "n": 11, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": null, "n": 0, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.250374, "n": 7, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 1.070428, "n": 7, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": null, "n": 0, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.649753, "n": 2, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.415886, "n": 4, "low_sample": true},
-  {"score": "behind", "quarter": 1, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.662631, "n": 1, "low_sample": true},
-  {"score": "behind", "quarter": 2, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.920832, "n": 18, "low_sample": true},
-  {"score": "behind", "quarter": 2, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.078607, "n": 43, "low_sample": false},
-  {"score": "behind", "quarter": 2, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 1.186097, "n": 3, "low_sample": true},
-  {"score": "behind", "quarter": 2, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.059671, "n": 24, "low_sample": false},
-  {"score": "behind", "quarter": 2, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 1.034071, "n": 39, "low_sample": false},
-  {"score": "behind", "quarter": 2, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.25784, "n": 1, "low_sample": true},
-  {"score": "behind", "quarter": 2, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.963144, "n": 8, "low_sample": true},
-  {"score": "behind", "quarter": 2, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 0.5566, "n": 10, "low_sample": true},
-  {"score": "behind", "quarter": 2, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": null, "n": 0, "low_sample": true},
-  {"score": "behind", "quarter": 3, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.284459, "n": 13, "low_sample": true},
-  {"score": "behind", "quarter": 3, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.139974, "n": 88, "low_sample": false},
-  {"score": "behind", "quarter": 3, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": null, "n": 0, "low_sample": true},
-  {"score": "behind", "quarter": 3, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.327649, "n": 22, "low_sample": false},
-  {"score": "behind", "quarter": 3, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 1.165975, "n": 75, "low_sample": false},
-  {"score": "behind", "quarter": 3, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.319237, "n": 3, "low_sample": true},
-  {"score": "behind", "quarter": 3, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.997073, "n": 6, "low_sample": true},
-  {"score": "behind", "quarter": 3, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.199197, "n": 21, "low_sample": false},
-  {"score": "behind", "quarter": 3, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 0.808139, "n": 1, "low_sample": true},
-  {"score": "behind", "quarter": 4, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.116637, "n": 20, "low_sample": false},
-  {"score": "behind", "quarter": 4, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.072482, "n": 41, "low_sample": false},
-  {"score": "behind", "quarter": 4, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 1.053292, "n": 3, "low_sample": true},
-  {"score": "behind", "quarter": 4, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.13099, "n": 19, "low_sample": true},
-  {"score": "behind", "quarter": 4, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.9366, "n": 51, "low_sample": false},
-  {"score": "behind", "quarter": 4, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.379027, "n": 3, "low_sample": true},
-  {"score": "behind", "quarter": 4, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.203192, "n": 6, "low_sample": true},
-  {"score": "behind", "quarter": 4, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.173425, "n": 10, "low_sample": true},
-  {"score": "behind", "quarter": 4, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.24964, "n": 1, "low_sample": true},
-  {"score": "close", "quarter": 1, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.15064, "n": 54, "low_sample": false},
-  {"score": "close", "quarter": 1, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.243261, "n": 202, "low_sample": false},
-  {"score": "close", "quarter": 1, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 0.9725, "n": 7, "low_sample": true},
-  {"score": "close", "quarter": 1, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.139234, "n": 61, "low_sample": false},
-  {"score": "close", "quarter": 1, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 1.151868, "n": 184, "low_sample": false},
-  {"score": "close", "quarter": 1, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.159446, "n": 15, "low_sample": true},
-  {"score": "close", "quarter": 1, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.161291, "n": 27, "low_sample": false},
-  {"score": "close", "quarter": 1, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.081912, "n": 56, "low_sample": false},
-  {"score": "close", "quarter": 1, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.45134, "n": 9, "low_sample": true},
-  {"score": "close", "quarter": 2, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.950726, "n": 46, "low_sample": false},
-  {"score": "close", "quarter": 2, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.051706, "n": 82, "low_sample": false},
-  {"score": "close", "quarter": 2, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 0.5344, "n": 1, "low_sample": true},
-  {"score": "close", "quarter": 2, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.890889, "n": 31, "low_sample": false},
-  {"score": "close", "quarter": 2, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.856739, "n": 67, "low_sample": false},
-  {"score": "close", "quarter": 2, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.63509, "n": 3, "low_sample": true},
-  {"score": "close", "quarter": 2, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.062952, "n": 13, "low_sample": true},
-  {"score": "close", "quarter": 2, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 0.988539, "n": 39, "low_sample": false},
-  {"score": "close", "quarter": 2, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 0.940437, "n": 3, "low_sample": true},
-  {"score": "close", "quarter": 3, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.186976, "n": 17, "low_sample": true},
-  {"score": "close", "quarter": 3, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.256551, "n": 87, "low_sample": false},
-  {"score": "close", "quarter": 3, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 1.368331, "n": 2, "low_sample": true},
-  {"score": "close", "quarter": 3, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.140122, "n": 24, "low_sample": false},
-  {"score": "close", "quarter": 3, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 1.007922, "n": 61, "low_sample": false},
-  {"score": "close", "quarter": 3, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.257107, "n": 6, "low_sample": true},
-  {"score": "close", "quarter": 3, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.435775, "n": 7, "low_sample": true},
-  {"score": "close", "quarter": 3, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.000906, "n": 39, "low_sample": false},
-  {"score": "close", "quarter": 3, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.147246, "n": 3, "low_sample": true},
-  {"score": "close", "quarter": 4, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.931511, "n": 25, "low_sample": false},
-  {"score": "close", "quarter": 4, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.019735, "n": 67, "low_sample": false},
-  {"score": "close", "quarter": 4, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 0.991983, "n": 3, "low_sample": true},
-  {"score": "close", "quarter": 4, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.011077, "n": 23, "low_sample": false},
-  {"score": "close", "quarter": 4, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.987765, "n": 61, "low_sample": false},
-  {"score": "close", "quarter": 4, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 0.969944, "n": 1, "low_sample": true},
-  {"score": "close", "quarter": 4, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.179446, "n": 10, "low_sample": true},
-  {"score": "close", "quarter": 4, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 0.967863, "n": 31, "low_sample": false},
-  {"score": "close", "quarter": 4, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.096204, "n": 3, "low_sample": true},
-  {"score": "ahead", "quarter": 1, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.154277, "n": 37, "low_sample": false},
-  {"score": "ahead", "quarter": 1, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.110662, "n": 102, "low_sample": false},
-  {"score": "ahead", "quarter": 1, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 1.138926, "n": 5, "low_sample": true},
-  {"score": "ahead", "quarter": 1, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.095719, "n": 46, "low_sample": false},
-  {"score": "ahead", "quarter": 1, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.9879, "n": 89, "low_sample": false},
-  {"score": "ahead", "quarter": 1, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 0.927503, "n": 6, "low_sample": true},
-  {"score": "ahead", "quarter": 1, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.136504, "n": 15, "low_sample": true},
-  {"score": "ahead", "quarter": 1, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.08931, "n": 24, "low_sample": false},
-  {"score": "ahead", "quarter": 1, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.252247, "n": 4, "low_sample": true},
-  {"score": "ahead", "quarter": 2, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.02768, "n": 65, "low_sample": false},
-  {"score": "ahead", "quarter": 2, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.001934, "n": 132, "low_sample": false},
-  {"score": "ahead", "quarter": 2, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 1.472544, "n": 6, "low_sample": true},
-  {"score": "ahead", "quarter": 2, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.911867, "n": 58, "low_sample": false},
-  {"score": "ahead", "quarter": 2, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.904999, "n": 136, "low_sample": false},
-  {"score": "ahead", "quarter": 2, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 0.996083, "n": 11, "low_sample": true},
-  {"score": "ahead", "quarter": 2, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 0.924613, "n": 20, "low_sample": false},
-  {"score": "ahead", "quarter": 2, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 0.965242, "n": 47, "low_sample": false},
-  {"score": "ahead", "quarter": 2, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 0.822755, "n": 4, "low_sample": true},
-  {"score": "ahead", "quarter": 3, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.250113, "n": 56, "low_sample": false},
-  {"score": "ahead", "quarter": 3, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.192923, "n": 157, "low_sample": false},
-  {"score": "ahead", "quarter": 3, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 1.269111, "n": 9, "low_sample": true},
-  {"score": "ahead", "quarter": 3, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.198407, "n": 58, "low_sample": false},
-  {"score": "ahead", "quarter": 3, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.941116, "n": 167, "low_sample": false},
-  {"score": "ahead", "quarter": 3, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 0.992401, "n": 10, "low_sample": true},
-  {"score": "ahead", "quarter": 3, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.138852, "n": 18, "low_sample": true},
-  {"score": "ahead", "quarter": 3, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 1.014021, "n": 52, "low_sample": false},
-  {"score": "ahead", "quarter": 3, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.523378, "n": 3, "low_sample": true},
-  {"score": "ahead", "quarter": 4, "conditions": "indoors", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.26706, "n": 76, "low_sample": false},
-  {"score": "ahead", "quarter": 4, "conditions": "indoors", "landing_spot": "deep", "avg_opponent_start_ep": 1.174623, "n": 113, "low_sample": false},
-  {"score": "ahead", "quarter": 4, "conditions": "indoors", "landing_spot": "middle", "avg_opponent_start_ep": 0.906107, "n": 2, "low_sample": true},
-  {"score": "ahead", "quarter": 4, "conditions": "light_wind", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.092232, "n": 73, "low_sample": false},
-  {"score": "ahead", "quarter": 4, "conditions": "light_wind", "landing_spot": "deep", "avg_opponent_start_ep": 0.999974, "n": 106, "low_sample": false},
-  {"score": "ahead", "quarter": 4, "conditions": "light_wind", "landing_spot": "middle", "avg_opponent_start_ep": 1.299451, "n": 5, "low_sample": true},
-  {"score": "ahead", "quarter": 4, "conditions": "windy", "landing_spot": "end_zone", "avg_opponent_start_ep": 1.123106, "n": 26, "low_sample": false},
-  {"score": "ahead", "quarter": 4, "conditions": "windy", "landing_spot": "deep", "avg_opponent_start_ep": 0.99776, "n": 37, "low_sample": false},
-  {"score": "ahead", "quarter": 4, "conditions": "windy", "landing_spot": "middle", "avg_opponent_start_ep": 1.195575, "n": 3, "low_sample": true}
-]
+{
+  "source": "data/processed/kickoffs.parquet",
+  "training_seasons": [
+    2025,
+    2026
+  ],
+  "prediction_season": 2026,
+  "method": "Score difference is kicking-team score minus receiving-team score. Dome includes closed roofs. Open roofs use outdoor wind bins. Missing wind outdoors stays separate. Quarter 5 is overtime. Only observed situations are shown. For standard 35-yard kickoffs with recorded first-scrimmage EP, adjust for season, landing spot, kicking team, and receiving team. Add each situation's mean residual for that spot to the prediction-season league estimate, shrinking the adjustment toward zero with 25 league-average kicks. The lowest predicted opponent EP wins. Low sample means at least one candidate spot has fewer than 20 observations. These estimates describe observed kickoffs and do not identify causal effects.",
+  "situations": [
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 1,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 43,
+          "estimated_opponent_start_ep": 1.092794
+        },
+        {
+          "landing_spot": "deep",
+          "n": 135,
+          "estimated_opponent_start_ep": 1.106108
+        },
+        {
+          "landing_spot": "middle",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.169178
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 1,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.011407
+        },
+        {
+          "landing_spot": "deep",
+          "n": 11,
+          "estimated_opponent_start_ep": 1.102081
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.13983
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 1,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 66,
+          "estimated_opponent_start_ep": 1.094455
+        },
+        {
+          "landing_spot": "deep",
+          "n": 139,
+          "estimated_opponent_start_ep": 1.087863
+        },
+        {
+          "landing_spot": "middle",
+          "n": 12,
+          "estimated_opponent_start_ep": 1.137646
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 1,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 23,
+          "estimated_opponent_start_ep": 1.091332
+        },
+        {
+          "landing_spot": "deep",
+          "n": 101,
+          "estimated_opponent_start_ep": 1.104955
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.157329
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 2,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 42,
+          "estimated_opponent_start_ep": 1.037777
+        },
+        {
+          "landing_spot": "deep",
+          "n": 84,
+          "estimated_opponent_start_ep": 1.016582
+        },
+        {
+          "landing_spot": "middle",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.164703
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 2,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.026741
+        },
+        {
+          "landing_spot": "deep",
+          "n": 12,
+          "estimated_opponent_start_ep": 1.128124
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.122042
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 2,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 45,
+          "estimated_opponent_start_ep": 0.979931
+        },
+        {
+          "landing_spot": "deep",
+          "n": 119,
+          "estimated_opponent_start_ep": 0.949236
+        },
+        {
+          "landing_spot": "middle",
+          "n": 7,
+          "estimated_opponent_start_ep": 1.172242
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 2,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 20,
+          "estimated_opponent_start_ep": 0.942998
+        },
+        {
+          "landing_spot": "deep",
+          "n": 61,
+          "estimated_opponent_start_ep": 1.021666
+        },
+        {
+          "landing_spot": "middle",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.153616
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 3,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 21,
+          "estimated_opponent_start_ep": 1.105612
+        },
+        {
+          "landing_spot": "deep",
+          "n": 85,
+          "estimated_opponent_start_ep": 1.146072
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.1998
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 3,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.113012
+        },
+        {
+          "landing_spot": "deep",
+          "n": 11,
+          "estimated_opponent_start_ep": 1.122805
+        },
+        {
+          "landing_spot": "middle",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.208074
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 3,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 31,
+          "estimated_opponent_start_ep": 1.139572
+        },
+        {
+          "landing_spot": "deep",
+          "n": 87,
+          "estimated_opponent_start_ep": 1.013765
+        },
+        {
+          "landing_spot": "middle",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.212601
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 3,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.119542
+        },
+        {
+          "landing_spot": "deep",
+          "n": 50,
+          "estimated_opponent_start_ep": 1.0821
+        },
+        {
+          "landing_spot": "middle",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.132635
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 4,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 25,
+          "estimated_opponent_start_ep": 1.001877
+        },
+        {
+          "landing_spot": "deep",
+          "n": 69,
+          "estimated_opponent_start_ep": 1.042753
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.139565
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 4,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.117204
+        },
+        {
+          "landing_spot": "deep",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.032425
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.155632
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 4,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 33,
+          "estimated_opponent_start_ep": 0.989727
+        },
+        {
+          "landing_spot": "deep",
+          "n": 69,
+          "estimated_opponent_start_ep": 1.02398
+        },
+        {
+          "landing_spot": "middle",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.160712
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 4,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.061295
+        },
+        {
+          "landing_spot": "deep",
+          "n": 41,
+          "estimated_opponent_start_ep": 1.003746
+        },
+        {
+          "landing_spot": "middle",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.125636
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 5,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.061514
+        },
+        {
+          "landing_spot": "deep",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.13276
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 5,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.090911
+        },
+        {
+          "landing_spot": "deep",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.060896
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 5,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.104786
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.057014
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_1_to_7",
+      "quarter": 5,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.099458
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 1,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.048314
+        },
+        {
+          "landing_spot": "deep",
+          "n": 22,
+          "estimated_opponent_start_ep": 1.024564
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 1,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 13,
+          "estimated_opponent_start_ep": 1.069446
+        },
+        {
+          "landing_spot": "deep",
+          "n": 18,
+          "estimated_opponent_start_ep": 1.008612
+        },
+        {
+          "landing_spot": "middle",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.139251
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 1,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.13589
+        },
+        {
+          "landing_spot": "deep",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.076689
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.187835
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 2,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 45,
+          "estimated_opponent_start_ep": 0.98469
+        },
+        {
+          "landing_spot": "deep",
+          "n": 77,
+          "estimated_opponent_start_ep": 0.991139
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.194507
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 2,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.08031
+        },
+        {
+          "landing_spot": "deep",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.07279
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 2,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 41,
+          "estimated_opponent_start_ep": 0.934459
+        },
+        {
+          "landing_spot": "deep",
+          "n": 94,
+          "estimated_opponent_start_ep": 0.917713
+        },
+        {
+          "landing_spot": "middle",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.105738
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 2,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 30,
+          "estimated_opponent_start_ep": 0.883614
+        },
+        {
+          "landing_spot": "deep",
+          "n": 83,
+          "estimated_opponent_start_ep": 0.905988
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.157592
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 3,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 42,
+          "estimated_opponent_start_ep": 1.168671
+        },
+        {
+          "landing_spot": "deep",
+          "n": 106,
+          "estimated_opponent_start_ep": 1.148406
+        },
+        {
+          "landing_spot": "middle",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.173527
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 3,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.090265
+        },
+        {
+          "landing_spot": "deep",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.022725
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 3,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 42,
+          "estimated_opponent_start_ep": 1.086881
+        },
+        {
+          "landing_spot": "deep",
+          "n": 148,
+          "estimated_opponent_start_ep": 0.974995
+        },
+        {
+          "landing_spot": "middle",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.096007
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 3,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.137012
+        },
+        {
+          "landing_spot": "deep",
+          "n": 93,
+          "estimated_opponent_start_ep": 1.023772
+        },
+        {
+          "landing_spot": "middle",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.177481
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 4,
+      "weather": "dome",
+      "best_landing_spot": "middle",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 62,
+          "estimated_opponent_start_ep": 1.203429
+        },
+        {
+          "landing_spot": "deep",
+          "n": 75,
+          "estimated_opponent_start_ep": 1.176982
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.165808
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 4,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.085158
+        },
+        {
+          "landing_spot": "deep",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.058211
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 4,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 69,
+          "estimated_opponent_start_ep": 1.095731
+        },
+        {
+          "landing_spot": "deep",
+          "n": 102,
+          "estimated_opponent_start_ep": 1.017675
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.181626
+        }
+      ]
+    },
+    {
+      "score_difference": "leading_8_plus",
+      "quarter": 4,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 24,
+          "estimated_opponent_start_ep": 1.105002
+        },
+        {
+          "landing_spot": "deep",
+          "n": 71,
+          "estimated_opponent_start_ep": 1.065735
+        },
+        {
+          "landing_spot": "middle",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.190826
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 1,
+      "weather": "dome",
+      "best_landing_spot": "middle",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 36,
+          "estimated_opponent_start_ep": 1.131518
+        },
+        {
+          "landing_spot": "deep",
+          "n": 139,
+          "estimated_opponent_start_ep": 1.229172
+        },
+        {
+          "landing_spot": "middle",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.121949
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 1,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.111084
+        },
+        {
+          "landing_spot": "deep",
+          "n": 12,
+          "estimated_opponent_start_ep": 1.069373
+        },
+        {
+          "landing_spot": "middle",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.221773
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 1,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 54,
+          "estimated_opponent_start_ep": 1.123828
+        },
+        {
+          "landing_spot": "deep",
+          "n": 168,
+          "estimated_opponent_start_ep": 1.140387
+        },
+        {
+          "landing_spot": "middle",
+          "n": 13,
+          "estimated_opponent_start_ep": 1.21127
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 1,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 28,
+          "estimated_opponent_start_ep": 1.122535
+        },
+        {
+          "landing_spot": "deep",
+          "n": 100,
+          "estimated_opponent_start_ep": 1.10616
+        },
+        {
+          "landing_spot": "middle",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.187861
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 2,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 17,
+          "estimated_opponent_start_ep": 1.032432
+        },
+        {
+          "landing_spot": "deep",
+          "n": 22,
+          "estimated_opponent_start_ep": 1.066985
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 2,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 7,
+          "estimated_opponent_start_ep": 1.021976
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.169492
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 2,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 20,
+          "estimated_opponent_start_ep": 1.018226
+        },
+        {
+          "landing_spot": "deep",
+          "n": 29,
+          "estimated_opponent_start_ep": 1.040466
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.131935
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 2,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.020066
+        },
+        {
+          "landing_spot": "deep",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.024854
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 3,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.090726
+        },
+        {
+          "landing_spot": "deep",
+          "n": 21,
+          "estimated_opponent_start_ep": 1.187587
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 3,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.058254
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.138292
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 3,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.077951
+        },
+        {
+          "landing_spot": "deep",
+          "n": 25,
+          "estimated_opponent_start_ep": 1.042091
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.152905
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 3,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.062719
+        },
+        {
+          "landing_spot": "deep",
+          "n": 13,
+          "estimated_opponent_start_ep": 1.064516
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.173909
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 4,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 7,
+          "estimated_opponent_start_ep": 0.992546
+        },
+        {
+          "landing_spot": "deep",
+          "n": 16,
+          "estimated_opponent_start_ep": 0.969446
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.140299
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 4,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.021201
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 4,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.068326
+        },
+        {
+          "landing_spot": "deep",
+          "n": 20,
+          "estimated_opponent_start_ep": 1.017066
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 4,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 7,
+          "estimated_opponent_start_ep": 1.048869
+        },
+        {
+          "landing_spot": "deep",
+          "n": 17,
+          "estimated_opponent_start_ep": 0.97136
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 5,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.079206
+        },
+        {
+          "landing_spot": "deep",
+          "n": 10,
+          "estimated_opponent_start_ep": 1.037675
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 5,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.032921
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 5,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.04184
+        },
+        {
+          "landing_spot": "deep",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.022504
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "tied",
+      "quarter": 5,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.068343
+        },
+        {
+          "landing_spot": "deep",
+          "n": 8,
+          "estimated_opponent_start_ep": 0.985992
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 1,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 10,
+          "estimated_opponent_start_ep": 1.045285
+        },
+        {
+          "landing_spot": "deep",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.100743
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 1,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.075125
+        },
+        {
+          "landing_spot": "deep",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.053823
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 1,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 10,
+          "estimated_opponent_start_ep": 1.063875
+        },
+        {
+          "landing_spot": "deep",
+          "n": 12,
+          "estimated_opponent_start_ep": 1.092012
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.180168
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 1,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.10817
+        },
+        {
+          "landing_spot": "deep",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.094347
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 2,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 15,
+          "estimated_opponent_start_ep": 0.99777
+        },
+        {
+          "landing_spot": "deep",
+          "n": 54,
+          "estimated_opponent_start_ep": 1.038584
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.172377
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 2,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.048451
+        },
+        {
+          "landing_spot": "deep",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.027382
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.160342
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 2,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 29,
+          "estimated_opponent_start_ep": 1.056117
+        },
+        {
+          "landing_spot": "deep",
+          "n": 41,
+          "estimated_opponent_start_ep": 0.921315
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.162705
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 2,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 14,
+          "estimated_opponent_start_ep": 0.955013
+        },
+        {
+          "landing_spot": "deep",
+          "n": 30,
+          "estimated_opponent_start_ep": 1.037117
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.12615
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 3,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.102798
+        },
+        {
+          "landing_spot": "deep",
+          "n": 71,
+          "estimated_opponent_start_ep": 1.095539
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 3,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.08223
+        },
+        {
+          "landing_spot": "deep",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.069856
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 3,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 29,
+          "estimated_opponent_start_ep": 1.149509
+        },
+        {
+          "landing_spot": "deep",
+          "n": 74,
+          "estimated_opponent_start_ep": 1.115681
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.15086
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 3,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.112551
+        },
+        {
+          "landing_spot": "deep",
+          "n": 55,
+          "estimated_opponent_start_ep": 1.075641
+        },
+        {
+          "landing_spot": "middle",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.187755
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 4,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 14,
+          "estimated_opponent_start_ep": 1.139001
+        },
+        {
+          "landing_spot": "deep",
+          "n": 36,
+          "estimated_opponent_start_ep": 1.101543
+        },
+        {
+          "landing_spot": "middle",
+          "n": 3,
+          "estimated_opponent_start_ep": 1.159458
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 4,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.077826
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.058067
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.170194
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 4,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 19,
+          "estimated_opponent_start_ep": 1.115416
+        },
+        {
+          "landing_spot": "deep",
+          "n": 42,
+          "estimated_opponent_start_ep": 1.091823
+        },
+        {
+          "landing_spot": "middle",
+          "n": 4,
+          "estimated_opponent_start_ep": 1.18893
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_1_to_7",
+      "quarter": 4,
+      "weather": "wind_unknown",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.080495
+        },
+        {
+          "landing_spot": "deep",
+          "n": 33,
+          "estimated_opponent_start_ep": 1.098754
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 1,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.07776
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 1,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.053059
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 1,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.068813
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 2,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 10,
+          "estimated_opponent_start_ep": 1.001723
+        },
+        {
+          "landing_spot": "deep",
+          "n": 17,
+          "estimated_opponent_start_ep": 1.059345
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.1574
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 2,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 6,
+          "estimated_opponent_start_ep": 1.023002
+        },
+        {
+          "landing_spot": "deep",
+          "n": 25,
+          "estimated_opponent_start_ep": 1.025768
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 2,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.0818
+        },
+        {
+          "landing_spot": "deep",
+          "n": 12,
+          "estimated_opponent_start_ep": 1.059591
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.159916
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 3,
+      "weather": "dome",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.096242
+        },
+        {
+          "landing_spot": "deep",
+          "n": 47,
+          "estimated_opponent_start_ep": 1.152987
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 3,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.07061
+        },
+        {
+          "landing_spot": "deep",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.048355
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 3,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "end_zone",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 13,
+          "estimated_opponent_start_ep": 1.114833
+        },
+        {
+          "landing_spot": "deep",
+          "n": 49,
+          "estimated_opponent_start_ep": 1.139316
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.144083
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 3,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 9,
+          "estimated_opponent_start_ep": 1.131174
+        },
+        {
+          "landing_spot": "deep",
+          "n": 37,
+          "estimated_opponent_start_ep": 1.128894
+        },
+        {
+          "landing_spot": "middle",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.155949
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 4,
+      "weather": "dome",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 11,
+          "estimated_opponent_start_ep": 1.040672
+        },
+        {
+          "landing_spot": "deep",
+          "n": 21,
+          "estimated_opponent_start_ep": 1.010855
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.159737
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 4,
+      "weather": "wind_15_plus_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.08946
+        },
+        {
+          "landing_spot": "deep",
+          "n": 2,
+          "estimated_opponent_start_ep": 1.059039
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 4,
+      "weather": "wind_under_15_mph",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 13,
+          "estimated_opponent_start_ep": 1.044816
+        },
+        {
+          "landing_spot": "deep",
+          "n": 35,
+          "estimated_opponent_start_ep": 0.972195
+        },
+        {
+          "landing_spot": "middle",
+          "n": 1,
+          "estimated_opponent_start_ep": 1.147552
+        }
+      ]
+    },
+    {
+      "score_difference": "trailing_8_plus",
+      "quarter": 4,
+      "weather": "wind_unknown",
+      "best_landing_spot": "deep",
+      "low_sample": true,
+      "landing_spots": [
+        {
+          "landing_spot": "end_zone",
+          "n": 5,
+          "estimated_opponent_start_ep": 1.089619
+        },
+        {
+          "landing_spot": "deep",
+          "n": 8,
+          "estimated_opponent_start_ep": 1.026332
+        },
+        {
+          "landing_spot": "middle",
+          "n": 0,
+          "estimated_opponent_start_ep": 1.161626
+        }
+      ]
+    }
+  ]
+}
