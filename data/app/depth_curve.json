@@ -1,12 +1,12 @@
 [
   {
     "landing_spot": "end_zone",
-    "avg_opponent_start_ep": 1.069077,
+    "avg_opponent_start_ep": 1.06905,
     "range_80": [
-      1.060406,
-      1.07796
+      1.059938,
+      1.077796
     ],
-    "n": 3487,
+    "n": 3488,
     "low_sample": false,
     "seasons": {
       "2024": {
@@ -28,24 +28,24 @@
         "low_sample": false
       },
       "2026": {
-        "avg_opponent_start_ep": 1.074969,
+        "avg_opponent_start_ep": 1.074776,
         "range_80": [
-          1.047681,
-          1.100475
+          1.047714,
+          1.099992
         ],
-        "n": 508,
+        "n": 509,
         "low_sample": false
       }
     }
   },
   {
     "landing_spot": "deep",
-    "avg_opponent_start_ep": 1.058069,
+    "avg_opponent_start_ep": 1.058024,
     "range_80": [
-      1.047876,
-      1.068704
+      1.047926,
+      1.067985
     ],
-    "n": 3987,
+    "n": 4002,
     "low_sample": false,
     "seasons": {
       "2024": {
@@ -67,12 +67,12 @@
         "low_sample": false
       },
       "2026": {
-        "avg_opponent_start_ep": 1.056156,
+        "avg_opponent_start_ep": 1.056064,
         "range_80": [
-          1.040196,
-          1.071117
+          1.04028,
+          1.071139
         ],
-        "n": 1663,
+        "n": 1678,
         "low_sample": false
       }
     }
@@ -81,8 +81,8 @@
     "landing_spot": "middle",
     "avg_opponent_start_ep": 1.174625,
     "range_80": [
-      1.1354,
-      1.210711
+      1.13684,
+      1.213383
     ],
     "n": 216,
     "low_sample": false,
@@ -108,8 +108,8 @@
       "2026": {
         "avg_opponent_start_ep": 1.188685,
         "range_80": [
-          1.127683,
-          1.247958
+          1.129936,
+          1.248449
         ],
         "n": 81,
         "low_sample": false
@@ -120,8 +120,8 @@
     "landing_spot": "short",
     "avg_opponent_start_ep": 1.523748,
     "range_80": [
-      1.477376,
-      1.569063
+      1.478785,
+      1.567504
     ],
     "n": 109,
     "low_sample": false,
@@ -147,8 +147,8 @@
       "2026": {
         "avg_opponent_start_ep": 1.487214,
         "range_80": [
-          1.397702,
-          1.568825
+          1.401862,
+          1.573904
         ],
         "n": 42,
         "low_sample": false
@@ -159,8 +159,8 @@
     "landing_spot": "out_of_bounds",
     "avg_opponent_start_ep": 1.453421,
     "range_80": [
-      1.387074,
-      1.515492
+      1.386739,
+      1.515024
     ],
     "n": 77,
     "low_sample": false,
@@ -186,8 +186,8 @@
       "2026": {
         "avg_opponent_start_ep": 1.650844,
         "range_80": [
-          1.586148,
-          1.716626
+          1.584831,
+          1.716206
         ],
         "n": 26,
         "low_sample": false
